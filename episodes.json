@@ -1,0 +1,4129 @@
+{
+ "updated": "2026-12-15",
+ "episodes": [
+  {
+   "n": 1,
+   "country": "Chile",
+   "internetPct": 95.6,
+   "accent": "#D52B1E",
+   "population": [
+    "20.2M",
+    "INE projection, June 2026"
+   ],
+   "gdp": [
+    "$17,995",
+    "World Bank, 2025"
+   ],
+   "gdpValue": 17995,
+   "headline": {
+    "exports": "Copper is king",
+    "imports": "Inputs first, then consumer goods",
+    "fintech": "Digital players, bank-grade rules",
+    "politics": "Steady institutions, restless voters"
+   },
+   "exports": {
+    "total": "$107B",
+    "note": "Goods and services, 2025. Copper concentrate alone is $36.3B, and fresh cherries bring in $3.4B.",
+    "items": [
+     [
+      "Mining",
+      63.3,
+      "$63.3B"
+     ],
+     [
+      "Food industry",
+      13.6,
+      "$13.6B"
+     ],
+     [
+      "Fresh fruit",
+      8.6,
+      "$8.6B"
+     ],
+     [
+      "Forestry",
+      5.9,
+      "$5.9B"
+     ],
+     [
+      "Bottled wine",
+      1.3,
+      "$1.3B"
+     ]
+    ]
+   },
+   "imports": {
+    "total": "$93.0B",
+    "note": "Capital goods rose 25%, led by generators and trucks.",
+    "items": [
+     [
+      "Intermediate goods",
+      46.9,
+      "$46.9B"
+     ],
+     [
+      "Consumer goods",
+      25.2,
+      "$25.2B"
+     ],
+     [
+      "Capital goods",
+      20.9,
+      "$20.9B"
+     ]
+    ]
+   },
+   "trade": "surplus",
+   "balance": "$23.8B goods trade surplus in 2025",
+   "fintech": [
+    [
+     "Digital bank",
+     "Tenpo Bank",
+     "Chile’s first all-digital bank, licensed in January 2026 after a two-year process. 2.6M customers in May 2026, up from 100,000 in 2020."
+    ],
+    [
+     "Wallet",
+     "Mercado Pago",
+     "Takes 72% of the money spent on prepaid cards, with 9.7M cards in force in late 2025."
+    ],
+    [
+     "Digital account",
+     "MACH (Bci)",
+     "An app account owned by a traditional bank, with about 4.2M clients in 2024. It left prepaid cards in 2023."
+    ],
+    [
+     "Robo-adviser",
+     "Fintual",
+     "Manages $2B for over 200,000 clients in Chile and Mexico, twice what it held two years earlier. Anyone can start with 1,000 pesos, about a dollar."
+    ],
+    [
+     "Instant payments",
+     "Bank-run transfers",
+     "Payments between accounts run on the banks’ TEF network. The central bank will write rules for instant payments but not build the rail itself."
+    ],
+    [
+     "Gaps",
+     "Open finance is late",
+     "It became law in 2023, but the start has slipped from July 2026 to July 2027."
+    ]
+   ],
+   "different": "Tenpo went for a full bank licence, not a lighter e-money permit. MACH belongs to an incumbent bank, unlike Revolut or Nubank.",
+   "regulation": {
+    "frac": 0.75,
+    "label": "7.5 out of 10",
+    "text": "The CMF licenses banks, funds and fintechs under the 2023 Fintec Law; the central bank sets the payment rules. Stablecoin rules are planned for 2027."
+   },
+   "stability": "José Antonio Kast took office on 11 March 2026 after a peaceful handover. His approval was 34% in September 2026 (Cadem). EIU Democracy Index 2025: 7.97 out of 10.",
+   "business": "74.3 out of 100 in the 2026 Index of Economic Freedom, 17th in the world. No World Bank B-READY score was found for Chile.",
+   "hub": {
+    "city": "Santiago",
+    "airport": "Santiago (SCL)",
+    "lon": -70.79,
+    "lat": -33.39
+   },
+   "airport": [
+    [
+     "26.5M",
+     "passengers in 2025"
+    ],
+    [
+     "12.5M",
+     "of them international"
+    ],
+    [
+     "371",
+     "aircraft in the LATAM group, end of 2025"
+    ]
+   ],
+   "flightsNote": "Cities as counted in the film, from the airport’s Wikipedia table in December 2026.",
+   "routes": [
+    {
+     "city": "Buenos Aires",
+     "lon": -58.54,
+     "lat": -34.8,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Mendoza",
+     "lon": -68.79,
+     "lat": -32.83,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Córdoba",
+     "lon": -64.21,
+     "lat": -31.32,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Neuquén",
+     "lon": -68.16,
+     "lat": -38.95,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Bariloche",
+     "lon": -71.16,
+     "lat": -41.15,
+     "region": "Latin America & Caribbean",
+     "seasonal": true
+    },
+    {
+     "city": "El Calafate",
+     "lon": -72.05,
+     "lat": -50.28,
+     "region": "Latin America & Caribbean",
+     "seasonal": true
+    },
+    {
+     "city": "Mexico City",
+     "lon": -99.07,
+     "lat": 19.44,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Cancún",
+     "lon": -86.87,
+     "lat": 21.04,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Punta Cana",
+     "lon": -68.36,
+     "lat": 18.57,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Bogotá",
+     "lon": -74.15,
+     "lat": 4.7,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Cartagena",
+     "lon": -75.51,
+     "lat": 10.44,
+     "region": "Latin America & Caribbean",
+     "seasonal": true
+    },
+    {
+     "city": "Cali",
+     "lon": -76.38,
+     "lat": 3.54,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Medellín",
+     "lon": -75.42,
+     "lat": 6.16,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "La Paz",
+     "lon": -68.19,
+     "lat": -16.51,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Santa Cruz",
+     "lon": -63.14,
+     "lat": -17.64,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Panama City",
+     "lon": -79.38,
+     "lat": 9.07,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Florianópolis",
+     "lon": -48.55,
+     "lat": -27.67,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Rio de Janeiro",
+     "lon": -43.25,
+     "lat": -22.81,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Curitiba",
+     "lon": -49.17,
+     "lat": -25.53,
+     "region": "Latin America & Caribbean",
+     "seasonal": true
+    },
+    {
+     "city": "Foz do Iguaçu",
+     "lon": -54.49,
+     "lat": -25.6,
+     "region": "Latin America & Caribbean",
+     "seasonal": true
+    },
+    {
+     "city": "Brasília",
+     "lon": -47.92,
+     "lat": -15.87,
+     "region": "Latin America & Caribbean",
+     "seasonal": true
+    },
+    {
+     "city": "Recife",
+     "lon": -34.92,
+     "lat": -8.13,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "São Paulo",
+     "lon": -46.47,
+     "lat": -23.43,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Belo Horizonte",
+     "lon": -43.97,
+     "lat": -19.63,
+     "region": "Latin America & Caribbean",
+     "seasonal": true
+    },
+    {
+     "city": "Porto Alegre",
+     "lon": -51.17,
+     "lat": -29.99,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Salvador",
+     "lon": -38.32,
+     "lat": -12.91,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Lima",
+     "lon": -77.11,
+     "lat": -12.02,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Trujillo",
+     "lon": -79.11,
+     "lat": -8.08,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Montevideo",
+     "lon": -56.03,
+     "lat": -34.84,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Punta del Este",
+     "lon": -55.09,
+     "lat": -34.86,
+     "region": "Latin America & Caribbean",
+     "seasonal": true
+    },
+    {
+     "city": "Quito",
+     "lon": -78.36,
+     "lat": -0.13,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Guayaquil",
+     "lon": -79.88,
+     "lat": -2.16,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Asunción",
+     "lon": -57.52,
+     "lat": -25.24,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Montréal",
+     "lon": -73.74,
+     "lat": 45.47,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Toronto",
+     "lon": -79.63,
+     "lat": 43.68,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Miami",
+     "lon": -80.29,
+     "lat": 25.79,
+     "region": "North America"
+    },
+    {
+     "city": "Dallas",
+     "lon": -97.04,
+     "lat": 32.9,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Atlanta",
+     "lon": -84.43,
+     "lat": 33.64,
+     "region": "North America"
+    },
+    {
+     "city": "Los Angeles",
+     "lon": -118.41,
+     "lat": 33.94,
+     "region": "North America"
+    },
+    {
+     "city": "New York",
+     "lon": -73.78,
+     "lat": 40.64,
+     "region": "North America"
+    },
+    {
+     "city": "Orlando",
+     "lon": -81.31,
+     "lat": 28.43,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Houston",
+     "lon": -95.34,
+     "lat": 29.98,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Paris",
+     "lon": 2.55,
+     "lat": 49.01,
+     "region": "Europe"
+    },
+    {
+     "city": "London",
+     "lon": -0.45,
+     "lat": 51.47,
+     "region": "Europe"
+    },
+    {
+     "city": "Madrid",
+     "lon": -3.57,
+     "lat": 40.47,
+     "region": "Europe"
+    },
+    {
+     "city": "Amsterdam",
+     "lon": 4.76,
+     "lat": 52.31,
+     "region": "Europe"
+    },
+    {
+     "city": "Barcelona",
+     "lon": 2.08,
+     "lat": 41.3,
+     "region": "Europe"
+    },
+    {
+     "city": "Istanbul",
+     "lon": 28.73,
+     "lat": 41.26,
+     "region": "Europe"
+    },
+    {
+     "city": "Auckland",
+     "lon": 174.79,
+     "lat": -37.01,
+     "region": "Oceania"
+    },
+    {
+     "city": "Melbourne",
+     "lon": 144.84,
+     "lat": -37.67,
+     "region": "Oceania"
+    },
+    {
+     "city": "Sydney",
+     "lon": 151.18,
+     "lat": -33.95,
+     "region": "Oceania"
+    }
+   ],
+   "takeaways": [
+    "2.6M customers at Tenpo, the first all-digital bank licensed in Chile.",
+    "$2B managed by Fintual, a robo-adviser that takes 1,000 pesos to start.",
+    "A $23.8B trade surplus in 2025, built on copper."
+   ],
+   "sources": [
+    [
+     "INE Chile (January 2026)"
+    ],
+    [
+     "World Bank WDI 2025"
+    ],
+    [
+     "Marca Chile / Subrei 2025 export report"
+    ],
+    [
+     "Banco Central de Chile via Diario Estrategia"
+    ],
+    [
+     "CMF"
+    ],
+    [
+     "Emol"
+    ],
+    [
+     "InvestChile"
+    ],
+    [
+     "Diario Financiero"
+    ],
+    [
+     "Chambers Fintech 2026"
+    ],
+    [
+     "Cadem via El Desconcierto"
+    ],
+    [
+     "EIU 2025"
+    ],
+    [
+     "Heritage 2026"
+    ],
+    [
+     "Wikipedia (SCL)"
+    ],
+    [
+     "Nuevo Pudahuel via Portal Innova"
+    ],
+    [
+     "LATAM via CNN Chile"
+    ],
+    [
+     "Rio Times, instant payments",
+     "https://www.riotimesonline.com/chile-instant-payments-tiro-2026/"
+    ],
+    [
+     "Ex-Ante, prepaid cards",
+     "https://www.ex-ante.cl/el-boom-silencioso-de-las-tarjetas-de-prepago-y-las-firmas-que-se-disputan-el-negocio/"
+    ],
+    [
+     "Chócale, Tenpo",
+     "https://chocale.cl/2026/01/el-recorrido-de-tenpo-los-casi-seis-anos-hasta-convertirse-en-banco/"
+    ],
+    [
+     "Descubre.vc, Fintual",
+     "https://www.descubre.vc/noticia/fintual-alcanza-los-2-000-millones-bajo-gesti-n-y-consolida-su-modelo-en-chile-y-m-xico-2026-09-04"
+    ],
+    [
+     "Banco Central de Chile, payments report 2026",
+     "https://www.bcentral.cl/contenido/-/detalle/resumen-informe-de-sistemas-de-pago-2026"
+    ],
+    [
+     "Diario Financiero, open finance",
+     "https://www.df.cl/mercados/banca-fintech/fintech-pierden-la-pulseada-cmf-aplaza-hasta-2027-la-entrada-en-vigencia"
+    ]
+   ],
+   "video": "videos/day01.mp4",
+   "thumb": "thumbs/day01.jpg",
+   "grid": {
+    "bank": {
+     "s": "y",
+     "t": "Tenpo Bank"
+    },
+    "rail": {
+     "s": "p",
+     "t": "Bank-run transfers (TEF); the central bank is writing the rules"
+    },
+    "wallet": {
+     "s": "y",
+     "t": "MACH, Mercado Pago"
+    },
+    "robo": {
+     "s": "y",
+     "t": "Fintual"
+    }
+   }
+  },
+  {
+   "n": 2,
+   "country": "Bahamas",
+   "internetPct": 92.5,
+   "accent": "#00778B",
+   "population": [
+    "401,283",
+    "World Bank, 2024"
+   ],
+   "gdp": [
+    "$39,455",
+    "World Bank, 2024"
+   ],
+   "gdpValue": 39455,
+   "headline": {
+    "exports": "Tourism is the real export",
+    "imports": "Fuel is the biggest bill",
+    "fintech": "Digital cash first",
+    "politics": "Calm politics, slower paperwork"
+   },
+   "exports": {
+    "total": "$701M",
+    "note": "Goods only, 2023; 80% go to the United States. Tourism generates about 70% of GDP, with a record 12.5M visitors in 2025.",
+    "items": [
+     [
+      "Refined petroleum",
+      173.0,
+      "$173M"
+     ],
+     [
+      "Stamps and banknotes",
+      137.0,
+      "$137M"
+     ],
+     [
+      "Dredgers",
+      88.0,
+      "$88M"
+     ],
+     [
+      "Frozen rock lobster",
+      61.0,
+      "$61M"
+     ],
+     [
+      "Polystyrene",
+      39.0,
+      "$39M"
+     ]
+    ]
+   },
+   "imports": {
+    "total": "$4.19B",
+    "note": "Goods, 2023; 85% come from the US. Counting services such as tourism, the gap shrinks to $142M.",
+    "items": [
+     [
+      "Refined petroleum",
+      600.0,
+      "$600M"
+     ],
+     [
+      "Precious jewellery",
+      64.0,
+      "$64M"
+     ],
+     [
+      "Cars",
+      52.0,
+      "$52M"
+     ],
+     [
+      "Bread and baked goods",
+      47.0,
+      "$47M"
+     ],
+     [
+      "Food preparations",
+      43.0,
+      "$43M"
+     ]
+    ]
+   },
+   "trade": "deficit",
+   "balance": "$3.49B goods trade deficit in 2023",
+   "fintech": [
+    [
+     "Central bank money",
+     "Sand Dollar",
+     "Live since October 2020 as the first nationwide digital currency from a central bank. Still under 1% of retail payments, the governor said in October 2026."
+    ],
+    [
+     "Mobile wallets",
+     "Kanoo, IslandPay, CBI Mobile",
+     "The three licensed e-money apps. IslandPay also holds Sand Dollars."
+    ],
+    [
+     "Instant payments",
+     "Due in early 2027",
+     "Montran was picked in March 2026 to build a 24/7 system for banks, credit unions and licensed payment firms."
+    ],
+    [
+     "How people pay",
+     "Banks still carry the money",
+     "Clearing-house payments were worth $11.4B in 2025, debit cards $3.6B and cash withdrawals $3.1B."
+    ],
+    [
+     "Digital assets",
+     "34 registered firms",
+     "OKX and Bitfinex are among them. Exchanges and custody need registration under the DARE Act 2024."
+    ],
+    [
+     "Gaps",
+     "No neobank, no robo-adviser",
+     "No all-digital bank holds a licence. Robo-advice firms ask the regulator for a no-objection letter."
+    ]
+   ],
+   "different": "Pix moves bank deposits and M-Pesa moves a telco’s e-money. The Sand Dollar is central-bank money that wallets only distribute.",
+   "regulation": {
+    "frac": 0.8,
+    "label": "8 out of 10",
+    "text": "The central bank covers payments, e-money and the Sand Dollar. The Securities Commission covers digital assets under the DARE Act 2024."
+   },
+   "stability": "The PLP won 33 of 41 seats in the snap election of 12 May 2026, giving Philip Davis a second straight term. World Bank political stability score: 84 out of 100 (2024).",
+   "business": "54 out of 100 for regulatory quality in the World Bank’s governance indicators (2025). Not yet in B-READY; it joins the 2027 edition.",
+   "hub": {
+    "city": "Nassau",
+    "airport": "Nassau, Lynden Pindling (NAS)",
+    "lon": -77.47,
+    "lat": 25.04
+   },
+   "airport": [
+    [
+     "4.06M",
+     "passengers in fiscal 2024, a record"
+    ],
+    [
+     "10",
+     "aircraft at Bahamasair"
+    ]
+   ],
+   "flightsNote": "Cities as counted in the film, from the airport’s Wikipedia table in November 2026. New York and Newark are counted separately.",
+   "routes": [
+    {
+     "city": "Cap-Haïtien",
+     "lon": -72.19,
+     "lat": 19.73,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Havana",
+     "lon": -82.41,
+     "lat": 22.99,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Providenciales",
+     "lon": -72.27,
+     "lat": 21.77,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Montego Bay",
+     "lon": -77.91,
+     "lat": 18.5,
+     "region": "Latin America & Caribbean",
+     "seasonal": true
+    },
+    {
+     "city": "Grand Cayman",
+     "lon": -81.36,
+     "lat": 19.29,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Kingston",
+     "lon": -76.79,
+     "lat": 17.94,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Panama City",
+     "lon": -79.38,
+     "lat": 9.07,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Montréal",
+     "lon": -73.74,
+     "lat": 45.47,
+     "region": "North America"
+    },
+    {
+     "city": "Toronto",
+     "lon": -79.63,
+     "lat": 43.68,
+     "region": "North America"
+    },
+    {
+     "city": "Halifax",
+     "lon": -63.51,
+     "lat": 44.88,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Ottawa",
+     "lon": -75.67,
+     "lat": 45.32,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Charlotte",
+     "lon": -80.94,
+     "lat": 35.21,
+     "region": "North America"
+    },
+    {
+     "city": "Miami",
+     "lon": -80.29,
+     "lat": 25.79,
+     "region": "North America"
+    },
+    {
+     "city": "Philadelphia",
+     "lon": -75.24,
+     "lat": 39.87,
+     "region": "North America"
+    },
+    {
+     "city": "Chicago",
+     "lon": -87.9,
+     "lat": 41.98,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Dallas",
+     "lon": -97.04,
+     "lat": 32.9,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Washington",
+     "lon": -77.46,
+     "lat": 38.94,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Fort Lauderdale",
+     "lon": -80.15,
+     "lat": 26.07,
+     "region": "North America"
+    },
+    {
+     "city": "Orlando",
+     "lon": -81.31,
+     "lat": 28.43,
+     "region": "North America"
+    },
+    {
+     "city": "Tampa",
+     "lon": -82.53,
+     "lat": 27.98,
+     "region": "North America"
+    },
+    {
+     "city": "Atlanta",
+     "lon": -84.43,
+     "lat": 33.64,
+     "region": "North America"
+    },
+    {
+     "city": "New York",
+     "lon": -73.78,
+     "lat": 40.64,
+     "region": "North America"
+    },
+    {
+     "city": "Newark",
+     "lon": -74.17,
+     "lat": 40.69,
+     "region": "North America"
+    },
+    {
+     "city": "Boston",
+     "lon": -71.01,
+     "lat": 42.36,
+     "region": "North America"
+    },
+    {
+     "city": "Detroit",
+     "lon": -83.35,
+     "lat": 42.21,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Minneapolis",
+     "lon": -93.22,
+     "lat": 44.88,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Baltimore",
+     "lon": -76.67,
+     "lat": 39.18,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Houston",
+     "lon": -95.34,
+     "lat": 29.98,
+     "region": "North America"
+    },
+    {
+     "city": "Denver",
+     "lon": -104.67,
+     "lat": 39.86,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Calgary",
+     "lon": -114.01,
+     "lat": 51.13,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "London",
+     "lon": -0.45,
+     "lat": 51.47,
+     "region": "Europe"
+    }
+   ],
+   "takeaways": [
+    "Under 1% of retail payments use the Sand Dollar, the world’s first nationwide digital currency.",
+    "Instant payments should arrive in 2027, open to banks and wallets alike.",
+    "About 70% of the economy is tourism, with 12.5 million visitors in 2025."
+   ],
+   "sources": [
+    [
+     "World Bank WDI 2024"
+    ],
+    [
+     "World Bank WITS 2023"
+    ],
+    [
+     "trade.gov"
+    ],
+    [
+     "Bahamas Ministry of Tourism"
+    ],
+    [
+     "Central Bank of The Bahamas"
+    ],
+    [
+     "sanddollar.bs"
+    ],
+    [
+     "Chambers Fintech 2026"
+    ],
+    [
+     "Securities Commission of The Bahamas"
+    ],
+    [
+     "World Bank WGI"
+    ],
+    [
+     "Wikipedia (NAS)"
+    ],
+    [
+     "NAD via Routes"
+    ],
+    [
+     "Tribune, Sand Dollar use",
+     "https://www.tribune242.com/news/2026/oct/30/sand-dollar-used-in-under-1-of-retail-transactions/"
+    ],
+    [
+     "HRF CBDC Tracker",
+     "https://cbdctracker.hrf.org/currency/the-bahamas"
+    ],
+    [
+     "EWN, fast payments",
+     "https://ewnews.com/central-bank-taps-montran-to-build-bahamas-fast-payment-system-targeting-2027-launch/"
+    ],
+    [
+     "Financial Stability Report 2025",
+     "https://www.centralbankbahamas.com/viewPDF/documents/2026-07-27-12-44-10-Financial-Stability-Report-2025.pdf"
+    ],
+    [
+     "Digital-asset register",
+     "https://scb.gov.bs/wp-content/uploads/2026/08/DARE-Firms-as-at-31-July-2026-1.pdf"
+    ]
+   ],
+   "video": "videos/day02.mp4",
+   "thumb": "thumbs/day02.jpg",
+   "grid": {
+    "bank": {
+     "s": "n",
+     "t": ""
+    },
+    "rail": {
+     "s": "y",
+     "t": "Sand Dollar, a digital currency"
+    },
+    "wallet": {
+     "s": "y",
+     "t": "Kanoo, IslandPay, CBI Mobile"
+    },
+    "robo": {
+     "s": "n",
+     "t": ""
+    }
+   }
+  },
+  {
+   "n": 3,
+   "country": "Uruguay",
+   "internetPct": 92.0,
+   "accent": "#0038A8",
+   "population": [
+    "3.39M",
+    "World Bank, 2024"
+   ],
+   "gdp": [
+    "$24,309",
+    "World Bank, 2024"
+   ],
+   "gdpValue": 24309,
+   "headline": {
+    "exports": "Beef leads a ten-year high",
+    "imports": "Machines, cars and chemicals",
+    "fintech": "Wallets, not neobanks",
+    "politics": "The region’s steadiest democracy"
+   },
+   "exports": {
+    "total": "$13.5B",
+    "note": "Goods, 2025. China bought $3.49B, about 26%, ahead of Brazil, the EU and the US.",
+    "items": [
+     [
+      "Beef",
+      2.68,
+      "$2.68B"
+     ],
+     [
+      "Cellulose pulp",
+      2.31,
+      "$2.31B"
+     ],
+     [
+      "Soybeans",
+      1.42,
+      "$1.42B"
+     ],
+     [
+      "Dairy",
+      0.93,
+      "$0.93B"
+     ],
+     [
+      "Beverage concentrate",
+      0.75,
+      "$0.75B"
+     ],
+     [
+      "Live cattle",
+      0.38,
+      "$0.38B"
+     ],
+     [
+      "Pharmaceuticals",
+      0.36,
+      "$0.36B"
+     ]
+    ]
+   },
+   "imports": {
+    "total": "$11.5B",
+    "note": "Shares of non-oil imports, 2025. With oil and electricity, imports were $13.0B. Top suppliers: China 26%, Brazil 24%.",
+    "items": [
+     [
+      "Machinery",
+      20.0,
+      "20%"
+     ],
+     [
+      "Vehicles",
+      17.0,
+      "17%"
+     ],
+     [
+      "Chemicals",
+      16.0,
+      "16%"
+     ],
+     [
+      "Wood, paper, plastics",
+      10.0,
+      "10%"
+     ],
+     [
+      "Other manufactures",
+      7.0,
+      "7%"
+     ]
+    ]
+   },
+   "trade": "surplus",
+   "balance": "$2.0B surplus in 2025, leaving out oil imports",
+   "fintech": [
+    [
+     "Cross-border payments",
+     "dLocal",
+     "A listed payments firm born in Montevideo. It processed $40.8B in 2025, and volume grew another 77% in the third quarter of 2026."
+    ],
+    [
+     "Wallet and prepaid card",
+     "Prex",
+     "Started here in 2015 and has 6M users across the region, 3.2M of them registered in Argentina. Cleared as a digital credit company in Peru in June 2026."
+    ],
+    [
+     "Digital account",
+     "Mercado Pago",
+     "Pays a daily yield through a supervised fund, with a free prepaid Mastercard."
+    ],
+    [
+     "Instant payments",
+     "34M in six months",
+     "Instant transfers doubled in a year in the second half of 2025. The QR brand, Toke, did not catch on and is being relaunched."
+    ],
+    [
+     "How people pay",
+     "Cards lead, e-money gains",
+     "298M debit-card payments in the second half of 2025, against 95M in e-money, which grew fastest (+39%)."
+    ],
+    [
+     "Gaps",
+     "No neobank, no robo-adviser",
+     "None was found. A draft open-finance law reached the finance ministry in June 2026."
+    ]
+   ],
+   "different": "Its biggest fintech, dLocal, works mostly abroad: it helps global firms get paid with local methods in more than 60 countries.",
+   "regulation": {
+    "frac": 0.7,
+    "label": "7 out of 10",
+    "text": "One regulator, the central bank, covers banks, e-money and now crypto firms, which must apply by 31 March 2027. Open finance is still a draft law."
+   },
+   "stability": "8.67 out of 10 in the EIU Democracy Index 2024, 15th in the world and the only full democracy in Latin America. A new government took over peacefully in March 2025.",
+   "business": "World Bank B-READY 2025 topic scores run from 74.4 (financial services) to 51.4 (business entry). 69.8 in the 2026 Index of Economic Freedom, 32nd in the world.",
+   "hub": {
+    "city": "Montevideo",
+    "airport": "Montevideo, Carrasco (MVD)",
+    "lon": -56.03,
+    "lat": -34.84
+   },
+   "airport": [
+    [
+     "2.08M",
+     "passengers in 2025"
+    ],
+    [
+     "0",
+     "national airlines: every route is flown by a foreign carrier"
+    ]
+   ],
+   "flightsNote": "Cities as counted in the film, from the airport’s Wikipedia table in December 2026.",
+   "routes": [
+    {
+     "city": "Buenos Aires",
+     "lon": -58.54,
+     "lat": -34.8,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Bogotá",
+     "lon": -74.15,
+     "lat": 4.7,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Belo Horizonte",
+     "lon": -43.97,
+     "lat": -19.63,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Porto Alegre",
+     "lon": -51.17,
+     "lat": -29.99,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Recife",
+     "lon": -34.92,
+     "lat": -8.13,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Panama City",
+     "lon": -79.38,
+     "lat": 9.07,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Rio de Janeiro",
+     "lon": -43.25,
+     "lat": -22.81,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "São Paulo",
+     "lon": -46.47,
+     "lat": -23.43,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Natal",
+     "lon": -35.37,
+     "lat": -5.77,
+     "region": "Latin America & Caribbean",
+     "seasonal": true
+    },
+    {
+     "city": "Santiago",
+     "lon": -70.79,
+     "lat": -33.39,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Asunción",
+     "lon": -57.52,
+     "lat": -25.24,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Lima",
+     "lon": -77.11,
+     "lat": -12.02,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Salvador",
+     "lon": -38.32,
+     "lat": -12.91,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Florianópolis",
+     "lon": -48.55,
+     "lat": -27.67,
+     "region": "Latin America & Caribbean",
+     "seasonal": true
+    },
+    {
+     "city": "Fortaleza",
+     "lon": -38.53,
+     "lat": -3.78,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Miami",
+     "lon": -80.29,
+     "lat": 25.79,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Madrid",
+     "lon": -3.57,
+     "lat": 40.47,
+     "region": "Europe"
+    }
+   ],
+   "takeaways": [
+    "dLocal, born in Montevideo, handles over $55B of payments a year.",
+    "6M people use Prex across the region, though Uruguay itself has no neobank.",
+    "8.67 out of 10 for democracy (EIU): the only full democracy in Latin America."
+   ],
+   "sources": [
+    [
+     "World Bank WDI 2024"
+    ],
+    [
+     "INE Uruguay"
+    ],
+    [
+     "Uruguay XXI 2025"
+    ],
+    [
+     "DG Trésor"
+    ],
+    [
+     "UCU-INI"
+    ],
+    [
+     "LatamFintech"
+    ],
+    [
+     "Montevideo Portal"
+    ],
+    [
+     "Fintech Times"
+    ],
+    [
+     "Ámbito / BCU"
+    ],
+    [
+     "ECIJA"
+    ],
+    [
+     "EIU via MercoPress"
+    ],
+    [
+     "World Bank B-READY 2025"
+    ],
+    [
+     "Heritage 2026"
+    ],
+    [
+     "Wikipedia (MVD)"
+    ],
+    [
+     "gub.uy"
+    ],
+    [
+     "dLocal, Q3 2026",
+     "https://www.financialcontent.com/article/gnwcq-2026-11-12-dlocal-reports-third-quarter-2026-financial-results"
+    ],
+    [
+     "dLocal, 2025 results",
+     "https://finviz.com/news/338467/dlocal-reports-2025-fourth-quarter-financial-results"
+    ],
+    [
+     "Ámbito, central bank payments report",
+     "https://www.ambito.com/uruguay/las-transferencias-instantaneas-baten-record-mientras-el-efectivo-y-los-cheques-pierden-terreno-n6260972"
+    ],
+    [
+     "InfoNegocios, Prex",
+     "https://infonegocios.info/plus/de-uruguay-a-la-region-el-plan-de-prex-para-liderar-las-finanzas-sin-fronteras-ya-tiene-1-3-millones-de-usuarios-activos-en-argentina"
+    ],
+    [
+     "El Observador, Toke",
+     "https://www.elobservador.com.uy/cafe-y-negocios/una-solucion-compartir-los-gastos-del-asado-o-el-colectivo-regalos-toke-quiso-ser-como-pix-brasil-fracaso-y-ahora-prepara-su-reposicionamiento-n6052463"
+    ]
+   ],
+   "video": "videos/day03.mp4",
+   "thumb": "thumbs/day03.jpg",
+   "grid": {
+    "bank": {
+     "s": "n",
+     "t": ""
+    },
+    "rail": {
+     "s": "p",
+     "t": "Instant transfers, no national brand yet"
+    },
+    "wallet": {
+     "s": "y",
+     "t": "Prex, Mercado Pago"
+    },
+    "robo": {
+     "s": "n",
+     "t": ""
+    }
+   }
+  },
+  {
+   "n": 4,
+   "country": "Dominican Republic",
+   "internetPct": 91.0,
+   "accent": "#CE1126",
+   "population": [
+    "11.43M",
+    "World Bank, 2024"
+   ],
+   "gdp": [
+    "$10,876",
+    "World Bank, 2024"
+   ],
+   "gdpValue": 10876,
+   "headline": {
+    "exports": "Gadgets, gold and cigars",
+    "imports": "Imports run at twice exports",
+    "fintech": "Fintech here is bank-led",
+    "politics": "Stable by regional standards"
+   },
+   "exports": {
+    "total": "$15.9B",
+    "note": "Goods, 2025, up 14.4%. Remittances ($11.9B) and tourism ($11.3B) each out-earn any single export. Gold is the 2025 figure; the others are 2024.",
+    "items": [
+     [
+      "Medical devices",
+      2.8,
+      "$2.80B"
+     ],
+     [
+      "Raw gold",
+      2.38,
+      "$2.38B"
+     ],
+     [
+      "Tobacco and cigars",
+      1.33,
+      "$1.33B"
+     ],
+     [
+      "Electrical products",
+      1.16,
+      "$1.16B"
+     ]
+    ]
+   },
+   "imports": {
+    "total": "$29.8B",
+    "note": "Goods, 2025. 39.6% come from the US and 18.0% from China.",
+    "items": [
+     [
+      "Petroleum products",
+      4.62,
+      "$4.62B"
+     ],
+     [
+      "Cars and vehicles",
+      1.36,
+      "$1.36B"
+     ],
+     [
+      "Petroleum gas",
+      1.22,
+      "$1.22B"
+     ],
+     [
+      "Medicines",
+      0.8,
+      "$0.80B"
+     ]
+    ]
+   },
+   "trade": "deficit",
+   "balance": "$13.9B goods trade deficit in 2025",
+   "fintech": [
+    [
+     "Instant payments",
+     "Pagos al Instante",
+     "A central bank service since 2014: 43.3M payments in 2025, up 29.4%. A 24/7 system open to non-banks is due in the first half of 2027."
+    ],
+    [
+     "Digital bank",
+     "Qik",
+     "Grupo Popular’s digital bank passed 1M customers in October 2026, with RD$17B in assets. Its average customer is 32."
+    ],
+    [
+     "Wallet",
+     "Toke",
+     "Banco Popular’s phone-number wallet signed up over 1M users and 30,000 small shops within about six months of its 2026 launch."
+    ],
+    [
+     "Phone wallets",
+     "Apple and Google",
+     "1.7M bank cards were loaded in Apple Wallet and 0.4M in Google Wallet in June 2026."
+    ],
+    [
+     "Ecosystem",
+     "About 110 fintechs",
+     "Mostly credit and payments, including around 25 digital lenders."
+    ],
+    [
+     "Gaps",
+     "No robo-adviser, no fintech law",
+     "Investing runs through brokers’ apps. The payments rulebook, revised in 2025, does part of the job of a law."
+    ]
+   ],
+   "different": "The two fastest-growing apps, Qik and Toke, come from the same banking group, not from challengers to it.",
+   "regulation": {
+    "frac": 0.65,
+    "label": "6.5 out of 10",
+    "text": "The Monetary Board and central bank rewrote the payments rulebook in August 2025: wallets must now register. The bank regulator licenses banks, Qik included."
+   },
+   "stability": "Luis Abinader was re-elected in May 2024 with 57.4% of the vote. Political stability: 76.5 out of 100 (World Bank, 2024).",
+   "business": "59.5 out of 100 for regulatory quality in the same indicators (2024). B-READY covers the country from its 2026 edition; no score was out when the film was made.",
+   "hub": {
+    "city": "Santo Domingo",
+    "airport": "Santo Domingo, Las Américas (SDQ)",
+    "lon": -69.67,
+    "lat": 18.43
+   },
+   "airport": [
+    [
+     "9.88M",
+     "passengers in 2025"
+    ],
+    [
+     "16",
+     "Boeing 737 MAX 8s at Arajet"
+    ]
+   ],
+   "flightsNote": "Cities as counted in the film, matched to its map and to FlightConnections. New York and Newark are counted separately.",
+   "routes": [
+    {
+     "city": "Mexico City",
+     "lon": -99.07,
+     "lat": 19.44,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Guatemala City",
+     "lon": -90.53,
+     "lat": 14.58,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "San José",
+     "lon": -84.21,
+     "lat": 9.99,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Havana",
+     "lon": -82.41,
+     "lat": 22.99,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Panama City",
+     "lon": -79.38,
+     "lat": 9.07,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Lima",
+     "lon": -77.11,
+     "lat": -12.02,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Kingston",
+     "lon": -76.79,
+     "lat": 17.94,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Medellín",
+     "lon": -75.42,
+     "lat": 6.16,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Cartagena",
+     "lon": -75.51,
+     "lat": 10.44,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Bogotá",
+     "lon": -74.15,
+     "lat": 4.7,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Santiago de Cuba",
+     "lon": -75.84,
+     "lat": 19.97,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Holguín",
+     "lon": -76.32,
+     "lat": 20.79,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Aruba",
+     "lon": -70.02,
+     "lat": 12.5,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Curaçao",
+     "lon": -68.96,
+     "lat": 12.19,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Bonaire",
+     "lon": -68.27,
+     "lat": 12.13,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Caracas",
+     "lon": -66.99,
+     "lat": 10.6,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "St. Maarten",
+     "lon": -63.11,
+     "lat": 18.04,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "St. Kitts",
+     "lon": -62.72,
+     "lat": 17.31,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Antigua",
+     "lon": -61.79,
+     "lat": 17.14,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Georgetown",
+     "lon": -58.25,
+     "lat": 6.5,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Paramaribo",
+     "lon": -55.19,
+     "lat": 5.45,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Buenos Aires",
+     "lon": -58.54,
+     "lat": -34.8,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "San Juan",
+     "lon": -66.0,
+     "lat": 18.44,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Guadeloupe",
+     "lon": -61.53,
+     "lat": 16.27,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Martinique",
+     "lon": -61.0,
+     "lat": 14.59,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Tortola",
+     "lon": -64.54,
+     "lat": 18.44,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "St. Thomas",
+     "lon": -64.97,
+     "lat": 18.34,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Anguilla",
+     "lon": -63.05,
+     "lat": 18.2,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Montréal",
+     "lon": -73.74,
+     "lat": 45.47,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Miami",
+     "lon": -80.29,
+     "lat": 25.79,
+     "region": "North America"
+    },
+    {
+     "city": "Philadelphia",
+     "lon": -75.24,
+     "lat": 39.87,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Boston",
+     "lon": -71.01,
+     "lat": 42.36,
+     "region": "North America"
+    },
+    {
+     "city": "Newark",
+     "lon": -74.17,
+     "lat": 40.69,
+     "region": "North America"
+    },
+    {
+     "city": "Atlanta",
+     "lon": -84.43,
+     "lat": 33.64,
+     "region": "North America"
+    },
+    {
+     "city": "New York",
+     "lon": -73.78,
+     "lat": 40.64,
+     "region": "North America"
+    },
+    {
+     "city": "Tampa",
+     "lon": -82.53,
+     "lat": 27.98,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Fort Lauderdale",
+     "lon": -80.15,
+     "lat": 26.07,
+     "region": "North America"
+    },
+    {
+     "city": "Orlando",
+     "lon": -81.31,
+     "lat": 28.43,
+     "region": "North America"
+    },
+    {
+     "city": "Paris",
+     "lon": 2.55,
+     "lat": 49.01,
+     "region": "Europe"
+    },
+    {
+     "city": "Madrid",
+     "lon": -3.57,
+     "lat": 40.47,
+     "region": "Europe"
+    },
+    {
+     "city": "Frankfurt",
+     "lon": 8.57,
+     "lat": 50.03,
+     "region": "Europe"
+    },
+    {
+     "city": "Rome",
+     "lon": 12.25,
+     "lat": 41.8,
+     "region": "Europe",
+     "seasonal": true
+    }
+   ],
+   "takeaways": [
+    "43.3M instant payments in 2025, and a new 24/7 system due in 2027.",
+    "Over a million users each for Qik and Toke, two apps from the same banking group.",
+    "$11.9B sent home from abroad in 2025, more than any single export earns."
+   ],
+   "sources": [
+    [
+     "World Bank WDI 2024"
+    ],
+    [
+     "Banco Central RD 2025"
+    ],
+    [
+     "ProDominicana"
+    ],
+    [
+     "Acento"
+    ],
+    [
+     "El Caribe / MICM"
+    ],
+    [
+     "ONE"
+    ],
+    [
+     "Fintech Times"
+    ],
+    [
+     "Revista Mercado"
+    ],
+    [
+     "elDinero"
+    ],
+    [
+     "ADOFINTECH via El Día"
+    ],
+    [
+     "Diario Libre"
+    ],
+    [
+     "World Bank WGI 2024"
+    ],
+    [
+     "Wikipedia (SDQ)"
+    ],
+    [
+     "FlightConnections"
+    ],
+    [
+     "CAPA"
+    ],
+    [
+     "elDinero, payments 2025",
+     "https://eldinero.com.do/351572/banco-central-sistema-lbtr-proceso-mas-de-43-9-millones-de-transacciones-en-2025-un-crecimiento-interanual-de-28-3/"
+    ],
+    [
+     "elDinero, Toke",
+     "https://eldinero.com.do/383146/banco-popular-destaca-el-impacto-de-toke-en-la-inclusion-financiera-con-mas-de-un-millon-de-usuarios-y-30000-microcomercios-incorporados/"
+    ],
+    [
+     "7días, Qik",
+     "https://7dias.com.do/2026/10/07/mas-de-un-millon-de-dominicanos-se-han-unido-a-qik-banco-digital/"
+    ],
+    [
+     "Diario Libre, payments rules",
+     "https://diariolibre.com/economia/macroeconomia/2025/10/20/jm-aprueba-modificacion-integral-del-reglamento-de-sistemas-de-pago/3284187"
+    ],
+    [
+     "Wikipedia, 2024 election",
+     "https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election"
+    ]
+   ],
+   "video": "videos/day04.mp4",
+   "thumb": "thumbs/day04.jpg",
+   "grid": {
+    "bank": {
+     "s": "y",
+     "t": "Qik"
+    },
+    "rail": {
+     "s": "p",
+     "t": "Pagos al Instante, 24/7 due in 2027"
+    },
+    "wallet": {
+     "s": "y",
+     "t": "Toke"
+    },
+    "robo": {
+     "s": "n",
+     "t": ""
+    }
+   }
+  },
+  {
+   "n": 5,
+   "country": "Jamaica",
+   "internetPct": 90.1,
+   "accent": "#009B3A",
+   "population": [
+    "2.77M",
+    "2022 census"
+   ],
+   "gdp": [
+    "$8,003",
+    "World Bank, 2025"
+   ],
+   "gdpValue": 8003,
+   "headline": {
+    "exports": "Alumina, fuel and rum",
+    "imports": "Imports are 4.6 times exports",
+    "fintech": "Wallets, not neobanks",
+    "politics": "Steady vote, stormy year"
+   },
+   "exports": {
+    "total": "$1.65B",
+    "note": "Goods, 2025. Tourism earned $4.3B in 2024, and remittances brought $3.49B in 2025.",
+    "items": [
+     [
+      "Alumina",
+      563.0,
+      "$563M"
+     ],
+     [
+      "Fuels and oils",
+      450.0,
+      "$450M"
+     ],
+     [
+      "Rum and other drinks",
+      174.0,
+      "$174M"
+     ],
+     [
+      "Bauxite and ores",
+      71.0,
+      "$71M"
+     ],
+     [
+      "Food preparations",
+      60.0,
+      "$60M"
+     ]
+    ]
+   },
+   "imports": {
+    "total": "$7.52B",
+    "note": "Goods, 2025.",
+    "items": [
+     [
+      "Fuels and oils",
+      1750.0,
+      "$1.75B"
+     ],
+     [
+      "Vehicles",
+      684.0,
+      "$684M"
+     ],
+     [
+      "Machinery",
+      595.0,
+      "$595M"
+     ],
+     [
+      "Electrical equipment",
+      395.0,
+      "$395M"
+     ],
+     [
+      "Plastics",
+      265.0,
+      "$265M"
+     ]
+    ]
+   },
+   "trade": "deficit",
+   "balance": "$5.87B goods trade deficit in 2025",
+   "fintech": [
+    [
+     "Central bank money",
+     "JAM-DEX",
+     "Legal tender since June 2022. J$51.7M was paid with it from January to July 2026, against J$19.3M in all of 2025, yet it is 0.09% of the currency in circulation."
+    ],
+    [
+     "Wallet",
+     "Lynk",
+     "Owned by the NCB banking group, with close to 300,000 users in April 2026. One of two wallets that carry JAM-DEX."
+    ],
+    [
+     "Wallet",
+     "JN Pay",
+     "JN Bank’s app, launched in January 2025, is the other JAM-DEX wallet. Two more providers are due in 2027."
+    ],
+    [
+     "How people pay",
+     "Cards and cash",
+     "91M card payments in shops in 2025 and 66M cash withdrawals. Debit-card spending rose 43% to J$1 trillion."
+    ],
+    [
+     "New entrant",
+     "Supreme Ventures",
+     "The lottery group has approval for its own wallet and a prepaid Mastercard."
+    ],
+    [
+     "Gaps",
+     "No neobank, no robo-adviser",
+     "JMMB Moneyline offers app investing, not automated advice. The bill to license payment firms is still a draft."
+    ]
+   ],
+   "different": "Jamaica issued a retail digital currency before any Nubank-style neobank arrived. Its wallets are bank-owned, unlike M-Pesa’s telco model.",
+   "regulation": {
+    "frac": 0.7,
+    "label": "7 out of 10",
+    "text": "The Bank of Jamaica oversees banks, wallets and JAM-DEX, with a sandbox since March 2020 and 29 applications in testing. Stablecoin rules were being drafted in December 2026."
+   },
+   "stability": "Andrew Holness won a third term on 3 September 2025 with 35 of 63 seats. Hurricane Melissa, in October 2025, did damage put at $8.8B, about 41% of 2024 GDP.",
+   "business": "World Bank B-READY 2025: regulatory framework 64.1, public services 57.1, operational efficiency 60.5.",
+   "hub": {
+    "city": "Montego Bay",
+    "airport": "Montego Bay, Sangster (MBJ)",
+    "lon": -77.91,
+    "lat": 18.5
+   },
+   "airport": [
+    [
+     "4.50M",
+     "passengers in 2025, after 5.11M in 2024"
+    ],
+    [
+     "0",
+     "national airlines since Air Jamaica folded in 2015"
+    ]
+   ],
+   "flightsNote": "Cities as counted in the film, from the airport’s Wikipedia table in November 2026. Some winter routes start in late December.",
+   "routes": [
+    {
+     "city": "Nassau",
+     "lon": -77.47,
+     "lat": 25.04,
+     "region": "Latin America & Caribbean",
+     "seasonal": true
+    },
+    {
+     "city": "Grand Cayman",
+     "lon": -81.36,
+     "lat": 19.29,
+     "region": "Latin America & Caribbean",
+     "seasonal": true
+    },
+    {
+     "city": "Panama City",
+     "lon": -79.38,
+     "lat": 9.07,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Lima",
+     "lon": -77.11,
+     "lat": -12.02,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Bogotá",
+     "lon": -74.15,
+     "lat": 4.7,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Medellín",
+     "lon": -75.42,
+     "lat": 6.16,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Toronto",
+     "lon": -79.63,
+     "lat": 43.68,
+     "region": "North America"
+    },
+    {
+     "city": "Halifax",
+     "lon": -63.51,
+     "lat": 44.88,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Montréal",
+     "lon": -73.74,
+     "lat": 45.47,
+     "region": "North America"
+    },
+    {
+     "city": "Ottawa",
+     "lon": -75.67,
+     "lat": 45.32,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Edmonton",
+     "lon": -113.58,
+     "lat": 53.31,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Calgary",
+     "lon": -114.01,
+     "lat": 51.13,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Winnipeg",
+     "lon": -97.24,
+     "lat": 49.91,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Québec City",
+     "lon": -71.39,
+     "lat": 46.79,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Hamilton",
+     "lon": -79.93,
+     "lat": 43.17,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "London (Ontario)",
+     "lon": -81.15,
+     "lat": 43.04,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Charlotte",
+     "lon": -80.94,
+     "lat": 35.21,
+     "region": "North America"
+    },
+    {
+     "city": "Chicago",
+     "lon": -87.9,
+     "lat": 41.98,
+     "region": "North America"
+    },
+    {
+     "city": "Dallas",
+     "lon": -97.04,
+     "lat": 32.9,
+     "region": "North America"
+    },
+    {
+     "city": "Miami",
+     "lon": -80.29,
+     "lat": 25.79,
+     "region": "North America"
+    },
+    {
+     "city": "New York",
+     "lon": -73.78,
+     "lat": 40.64,
+     "region": "North America"
+    },
+    {
+     "city": "Philadelphia",
+     "lon": -75.24,
+     "lat": 39.87,
+     "region": "North America"
+    },
+    {
+     "city": "Boston",
+     "lon": -71.01,
+     "lat": 42.36,
+     "region": "North America"
+    },
+    {
+     "city": "Tampa",
+     "lon": -82.53,
+     "lat": 27.98,
+     "region": "North America"
+    },
+    {
+     "city": "Atlanta",
+     "lon": -84.43,
+     "lat": 33.64,
+     "region": "North America"
+    },
+    {
+     "city": "Detroit",
+     "lon": -83.35,
+     "lat": 42.21,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Minneapolis",
+     "lon": -93.22,
+     "lat": 44.88,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Orlando",
+     "lon": -81.31,
+     "lat": 28.43,
+     "region": "North America"
+    },
+    {
+     "city": "St. Louis",
+     "lon": -90.37,
+     "lat": 38.75,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Fort Lauderdale",
+     "lon": -80.15,
+     "lat": 26.07,
+     "region": "North America"
+    },
+    {
+     "city": "Baltimore",
+     "lon": -76.67,
+     "lat": 39.18,
+     "region": "North America"
+    },
+    {
+     "city": "Houston",
+     "lon": -95.34,
+     "lat": 29.98,
+     "region": "North America"
+    },
+    {
+     "city": "Nashville",
+     "lon": -86.68,
+     "lat": 36.12,
+     "region": "North America"
+    },
+    {
+     "city": "Kansas City",
+     "lon": -94.71,
+     "lat": 39.3,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Milwaukee",
+     "lon": -87.9,
+     "lat": 42.95,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Denver",
+     "lon": -104.67,
+     "lat": 39.86,
+     "region": "North America"
+    },
+    {
+     "city": "Washington",
+     "lon": -77.46,
+     "lat": 38.94,
+     "region": "North America"
+    },
+    {
+     "city": "Frankfurt",
+     "lon": 8.57,
+     "lat": 50.03,
+     "region": "Europe",
+     "seasonal": true
+    },
+    {
+     "city": "Zurich",
+     "lon": 8.55,
+     "lat": 47.46,
+     "region": "Europe",
+     "seasonal": true
+    },
+    {
+     "city": "Milan",
+     "lon": 8.72,
+     "lat": 45.63,
+     "region": "Europe",
+     "seasonal": true
+    },
+    {
+     "city": "Verona",
+     "lon": 10.89,
+     "lat": 45.4,
+     "region": "Europe",
+     "seasonal": true
+    },
+    {
+     "city": "Birmingham",
+     "lon": -1.75,
+     "lat": 52.45,
+     "region": "Europe"
+    },
+    {
+     "city": "London",
+     "lon": -0.45,
+     "lat": 51.47,
+     "region": "Europe"
+    },
+    {
+     "city": "Manchester",
+     "lon": -2.27,
+     "lat": 53.35,
+     "region": "Europe"
+    },
+    {
+     "city": "Glasgow",
+     "lon": -4.43,
+     "lat": 55.87,
+     "region": "Europe",
+     "seasonal": true
+    },
+    {
+     "city": "Amsterdam",
+     "lon": 4.76,
+     "lat": 52.31,
+     "region": "Europe"
+    },
+    {
+     "city": "Lisbon",
+     "lon": -9.13,
+     "lat": 38.77,
+     "region": "Europe",
+     "seasonal": true
+    }
+   ],
+   "takeaways": [
+    "J$51.7M paid in JAM-DEX from January to July 2026, against J$19.3M in all of 2025.",
+    "About 300,000 people use Lynk, a wallet built by a bank, not a neobank.",
+    "47 cities nonstop from Montego Bay, 31 of them in North America."
+   ],
+   "sources": [
+    [
+     "STATIN 2022 census"
+    ],
+    [
+     "World Bank via FRED"
+    ],
+    [
+     "Bank of Jamaica via Gleaner"
+    ],
+    [
+     "Ministry of Tourism"
+    ],
+    [
+     "World Bank / IDB"
+    ],
+    [
+     "UN Comtrade via Trading Economics"
+    ],
+    [
+     "Jamaica Observer"
+    ],
+    [
+     "JMMB"
+    ],
+    [
+     "Electoral Commission of Jamaica"
+    ],
+    [
+     "World Bank B-READY 2025"
+    ],
+    [
+     "Wikipedia (MBJ)"
+    ],
+    [
+     "Jamaica Observer, JAM-DEX",
+     "https://www.jamaicaobserver.com/2026/08/23/jam-dex-transactions-climb-boj-expands-reach/"
+    ],
+    [
+     "NCB, Lynk",
+     "https://www.jncb.com/about-us/news-room/news/lynk-launches-virtual-card"
+    ],
+    [
+     "Bank of Jamaica, payments data",
+     "https://boj.org.jm/wp-content/uploads/2026/06/PAYMENT-SYSTEM-DATA-BULLETIN-FOR-PUBLICATION-DECEMBER-2025.pdf"
+    ],
+    [
+     "Jamaica Observer, Supreme Ventures",
+     "https://www.jamaicaobserver.com/2026/05/03/boj-approves-svl-digital-wallet/"
+    ]
+   ],
+   "video": "videos/day05.mp4",
+   "thumb": "thumbs/day05.jpg",
+   "grid": {
+    "bank": {
+     "s": "n",
+     "t": ""
+    },
+    "rail": {
+     "s": "y",
+     "t": "JAM-DEX, a digital currency"
+    },
+    "wallet": {
+     "s": "y",
+     "t": "Lynk, JN Pay"
+    },
+    "robo": {
+     "s": "n",
+     "t": ""
+    }
+   }
+  },
+  {
+   "n": 6,
+   "country": "Argentina",
+   "internetPct": 89.7,
+   "accent": "#74ACDF",
+   "population": [
+    "45.9M",
+    "World Bank, 2025"
+   ],
+   "gdp": [
+    "$14,898",
+    "World Bank, 2025"
+   ],
+   "gdpValue": 14898,
+   "headline": {
+    "exports": "Soy still rules the docks",
+    "imports": "Imports jump, surplus holds",
+    "fintech": "Wallets are turning into banks",
+    "politics": "Steadier politics, risky credit"
+   },
+   "exports": {
+    "total": "$87.1B",
+    "note": "Goods, 2025. Soy meal, oil and beans together earned $19.9B, about 23%.",
+    "items": [
+     [
+      "Soybean meal",
+      8.6,
+      "$8.6B"
+     ],
+     [
+      "Crude oil",
+      6.7,
+      "$6.7B"
+     ],
+     [
+      "Maize",
+      6.5,
+      "$6.5B"
+     ],
+     [
+      "Soybean oil",
+      6.4,
+      "$6.4B"
+     ],
+     [
+      "Pickup trucks",
+      5.0,
+      "$5.0B"
+     ],
+     [
+      "Soybeans",
+      4.9,
+      "$4.9B"
+     ],
+     [
+      "Gold",
+      4.1,
+      "$4.1B"
+     ],
+     [
+      "Wheat",
+      3.2,
+      "$3.2B"
+     ]
+    ]
+   },
+   "imports": {
+    "total": "$75.8B",
+    "note": "Shares by use, 2025, up 24.7%. Passenger cars made the biggest jump, adding $2.9B.",
+    "items": [
+     [
+      "Intermediate goods",
+      32.1,
+      "32.1%"
+     ],
+     [
+      "Capital goods",
+      19.9,
+      "19.9%"
+     ],
+     [
+      "Parts for capital goods",
+      19.9,
+      "19.9%"
+     ],
+     [
+      "Consumer goods",
+      15.0,
+      "15.0%"
+     ],
+     [
+      "Passenger vehicles",
+      7.5,
+      "7.5%"
+     ],
+     [
+      "Fuels",
+      4.3,
+      "4.3%"
+     ]
+    ]
+   },
+   "trade": "surplus",
+   "balance": "$11.3B surplus in 2025, down from $18.9B in 2024",
+   "fintech": [
+    [
+     "Instant payments",
+     "Transferencias 3.0",
+     "A central bank scheme since 2020. 838M instant transfers were sent in October 2026, five times the figure four years earlier, and 74.8% involved a wallet account."
+    ],
+    [
+     "Wallet turned bank",
+     "Mercado Pago",
+     "About 25M users and 3.2M merchants. The central bank approved its bank licence in late 2026; opening is expected in late 2027 at the earliest."
+    ],
+    [
+     "Neobank",
+     "Ualá",
+     "Runs a licensed bank. Over 11M customers in three countries, and over 20% of Argentines have an account."
+    ],
+    [
+     "Wallets",
+     "Personal Pay, Prex",
+     "4.7M and 3.2M users. Banco Macro bought half of Personal Pay in 2026."
+    ],
+    [
+     "New licences",
+     "Revolut, Cocos",
+     "Revolut bought Banco Cetelem and the investing app Cocos, with about 2M users, bought Banco Voii."
+    ],
+    [
+     "Gaps",
+     "Robo-advisers are thin",
+     "Fully automated advice is still limited. Open finance was decreed in May 2025, with wide use expected around 2027."
+    ]
+   ],
+   "different": "Wallets are buying or winning their way into banking: Ualá, Revolut and Cocos bought banks, and Mercado Pago was granted a licence of its own.",
+   "regulation": {
+    "frac": 0.65,
+    "label": "6.5 out of 10",
+    "text": "The central bank had registered 205 payment-account firms by November 2025; the CNV covers investing and crypto. In April 2026 wallets run through third parties got new duties."
+   },
+   "stability": "Milei’s La Libertad Avanza won the October 2025 midterms with over 40% of the vote. The next presidential election is in 2027. World Bank political stability score: 68.4 out of 100 (2025).",
+   "business": "Coface grades the business climate B and country risk D, very high (December 2025). World Bank B-READY covers Argentina from its 2026 edition.",
+   "hub": {
+    "city": "Buenos Aires",
+    "airport": "Buenos Aires, Ezeiza (EZE)",
+    "lon": -58.54,
+    "lat": -34.8
+   },
+   "airport": [
+    [
+     "About 12M",
+     "passengers at Ezeiza in 2025"
+    ],
+    [
+     "About 80",
+     "jets at Aerolíneas Argentinas"
+    ]
+   ],
+   "flightsNote": "Cities as counted in the film, from the airport’s Wikipedia table in December 2026. Ezeiza only, and same-plane one-stops such as Dubai via Rio are not counted.",
+   "routes": [
+    {
+     "city": "Cancún",
+     "lon": -86.87,
+     "lat": 21.04,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Punta Cana",
+     "lon": -68.36,
+     "lat": 18.57,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Rio de Janeiro",
+     "lon": -43.25,
+     "lat": -22.81,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Mexico City",
+     "lon": -99.07,
+     "lat": 19.44,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "São Paulo",
+     "lon": -46.47,
+     "lat": -23.43,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Florianópolis",
+     "lon": -48.55,
+     "lat": -27.67,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Porto Seguro",
+     "lon": -39.08,
+     "lat": -16.44,
+     "region": "Latin America & Caribbean",
+     "seasonal": true
+    },
+    {
+     "city": "Recife",
+     "lon": -34.92,
+     "lat": -8.13,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Santo Domingo",
+     "lon": -69.67,
+     "lat": 18.43,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Bogotá",
+     "lon": -74.15,
+     "lat": 4.7,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Medellín",
+     "lon": -75.42,
+     "lat": 6.16,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Guayaquil",
+     "lon": -79.88,
+     "lat": -2.16,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Quito",
+     "lon": -78.36,
+     "lat": -0.13,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Cochabamba",
+     "lon": -66.18,
+     "lat": -17.42,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Santa Cruz",
+     "lon": -63.14,
+     "lat": -17.64,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Santiago",
+     "lon": -70.79,
+     "lat": -33.39,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Panama City",
+     "lon": -79.38,
+     "lat": 9.07,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "João Pessoa",
+     "lon": -34.95,
+     "lat": -7.15,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Maceió",
+     "lon": -35.79,
+     "lat": -9.51,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Fortaleza",
+     "lon": -38.53,
+     "lat": -3.78,
+     "region": "Latin America & Caribbean",
+     "seasonal": true
+    },
+    {
+     "city": "Lima",
+     "lon": -77.11,
+     "lat": -12.02,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Natal",
+     "lon": -35.37,
+     "lat": -5.77,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Salvador",
+     "lon": -38.32,
+     "lat": -12.91,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Miami",
+     "lon": -80.29,
+     "lat": 25.79,
+     "region": "North America"
+    },
+    {
+     "city": "New York",
+     "lon": -73.78,
+     "lat": 40.64,
+     "region": "North America"
+    },
+    {
+     "city": "Dallas",
+     "lon": -97.04,
+     "lat": 32.9,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Atlanta",
+     "lon": -84.43,
+     "lat": 33.64,
+     "region": "North America"
+    },
+    {
+     "city": "Houston",
+     "lon": -95.34,
+     "lat": 29.98,
+     "region": "North America"
+    },
+    {
+     "city": "Madrid",
+     "lon": -3.57,
+     "lat": 40.47,
+     "region": "Europe"
+    },
+    {
+     "city": "Rome",
+     "lon": 12.25,
+     "lat": 41.8,
+     "region": "Europe"
+    },
+    {
+     "city": "Paris",
+     "lon": 2.55,
+     "lat": 49.01,
+     "region": "Europe"
+    },
+    {
+     "city": "London",
+     "lon": -0.45,
+     "lat": 51.47,
+     "region": "Europe"
+    },
+    {
+     "city": "Amsterdam",
+     "lon": 4.76,
+     "lat": 52.31,
+     "region": "Europe"
+    },
+    {
+     "city": "Frankfurt",
+     "lon": 8.57,
+     "lat": 50.03,
+     "region": "Europe"
+    },
+    {
+     "city": "Tel Aviv",
+     "lon": 34.89,
+     "lat": 32.01,
+     "region": "Middle East"
+    },
+    {
+     "city": "Auckland",
+     "lon": 174.79,
+     "lat": -37.01,
+     "region": "Oceania"
+    }
+   ],
+   "takeaways": [
+    "838M instant transfers in October 2026, against 163M four years earlier.",
+    "About 25M people use Mercado Pago, which has now won a bank licence.",
+    "An $11.3B trade surplus in 2025, with soy still the top earner."
+   ],
+   "sources": [
+    [
+     "World Bank WDI 2025"
+    ],
+    [
+     "INDEC via Cancillería Argentina"
+    ],
+    [
+     "BCRA via Fintech Futures"
+    ],
+    [
+     "iProfesional"
+    ],
+    [
+     "Bloomberg Línea"
+    ],
+    [
+     "Chambers Fintech 2026"
+    ],
+    [
+     "CNV registry"
+    ],
+    [
+     "The Fintech Times"
+    ],
+    [
+     "World Bank WGI 2025"
+    ],
+    [
+     "AP / NPR"
+    ],
+    [
+     "Coface"
+    ],
+    [
+     "Wikipedia (EZE)"
+    ],
+    [
+     "Avianca"
+    ],
+    [
+     "El Al"
+    ],
+    [
+     "Aeropuertos Argentina"
+    ],
+    [
+     "ch-aviation"
+    ],
+    [
+     "BCRA, payments October 2026",
+     "https://www.bcra.gob.ar/en/publications/report-on-retail-payments-october-2026/"
+    ],
+    [
+     "BCRA, October 2022",
+     "https://www.bcra.gob.ar/publicaciones/informe-mensual-de-pagos-minoristas-octubre-2022/"
+    ],
+    [
+     "The Paypers, Mercado Pago",
+     "https://thepaypers.com/fintech/news/mercado-pago-secures-argentina-banking-licence"
+    ],
+    [
+     "iProUP, users",
+     "https://www.iproup.com/finanzas/71535-bancos-billeteras-alianzas-ecosistemas-financieros-usuarios-argentina-septiembre-2026"
+    ],
+    [
+     "Bloomberg Línea, Ualá",
+     "https://www.bloomberglinea.com/latinoamerica/argentina/uala-levanta-us195-millones-en-ronda-liderada-por-allianz-y-apunta-a-ser-rentable-en-2027/"
+    ]
+   ],
+   "video": "videos/day06.mp4",
+   "thumb": "thumbs/day06.jpg",
+   "grid": {
+    "bank": {
+     "s": "y",
+     "t": "Ualá, Mercado Pago"
+    },
+    "rail": {
+     "s": "y",
+     "t": "Transferencias 3.0"
+    },
+    "wallet": {
+     "s": "y",
+     "t": "Mercado Pago"
+    },
+    "robo": {
+     "s": "p",
+     "t": "Thin, no clear leader"
+    }
+   }
+  },
+  {
+   "n": 7,
+   "country": "Suriname",
+   "internetPct": 87.4,
+   "accent": "#B40A2D",
+   "population": [
+    "639,850",
+    "UN estimate, 2025"
+   ],
+   "gdp": [
+    "$7,070",
+    "World Bank, 2025"
+   ],
+   "gdpValue": 7070,
+   "headline": {
+    "exports": "A gold economy",
+    "imports": "Fuel, ships, machines",
+    "fintech": "Wallets built by banks",
+    "politics": "Calm politics, slow paperwork"
+   },
+   "exports": {
+    "total": "$2.31B",
+    "note": "Goods, 2023. About 80% is gold, most of it shipped to Switzerland and the UAE.",
+    "items": [
+     [
+      "Gold",
+      1870.0,
+      "$1.87B"
+     ],
+     [
+      "Refined petroleum",
+      109.0,
+      "$109M"
+     ],
+     [
+      "Rough wood",
+      67.0,
+      "$67.0M"
+     ],
+     [
+      "Frozen fish",
+      49.9,
+      "$49.9M"
+     ],
+     [
+      "Rolled tobacco",
+      41.1,
+      "$41.1M"
+     ]
+    ]
+   },
+   "imports": {
+    "total": "$1.70B",
+    "note": "Goods, 2023.",
+    "items": [
+     [
+      "Refined petroleum",
+      160.0,
+      "$160M"
+     ],
+     [
+      "Special-purpose ships",
+      147.0,
+      "$147M"
+     ],
+     [
+      "Excavation machinery",
+      76.1,
+      "$76.1M"
+     ],
+     [
+      "Delivery trucks",
+      64.9,
+      "$64.9M"
+     ],
+     [
+      "Rolled tobacco",
+      63.5,
+      "$63.5M"
+     ]
+    ]
+   },
+   "trade": "surplus",
+   "balance": "$614M goods trade surplus in 2023",
+   "fintech": [
+    [
+     "Central bank rail",
+     "SNEPS Fast",
+     "Live since June 2026. Over 90% of transfers between banks now clear within an hour, and 24/7 service is due by the end of March 2027."
+    ],
+    [
+     "Mobile wallet",
+     "Uni5Pay+",
+     "Over 100,000 users and 600 shops. It is built on UnionPay’s standards and linked to Southern Commercial Bank."
+    ],
+    [
+     "Mobile wallet",
+     "Mopé",
+     "Hakrinbank’s app from 2019 for QR payments and transfers, built with the Dutch fintech Move4Mobile."
+    ],
+    [
+     "Digital banking",
+     "DSB",
+     "Its customers made over 17M online payments in 2025, up from 9M in 2022, and 9.7M card payments."
+    ],
+    [
+     "Gaps",
+     "No neobank, no robo-adviser",
+     "Neither was found. A bill to supervise payment firms is waiting in the National Assembly."
+    ]
+   ],
+   "different": "Its wallets come from banks, while Nubank and Revolut grew outside them. “Fast” here means under an hour; Pix settles in seconds.",
+   "regulation": {
+    "frac": 0.4,
+    "label": "4 out of 10, tightening",
+    "text": "The Centrale Bank van Suriname licenses banks and will supervise crypto firms under a law passed in August 2026."
+   },
+   "stability": "President Jennifer Geerlings-Simons, in office since July 2025, leads a six-party coalition with 34 of 51 seats. World Bank political stability: +0.48 on a scale from −2.5 to +2.5 (2024). S&P raised the country to B− in November 2026.",
+   "business": "53.0 out of 100 in the 2026 Index of Economic Freedom, 128th in the world. B-READY adds Suriname in its 2026 edition.",
+   "hub": {
+    "city": "Paramaribo",
+    "airport": "Paramaribo, Johan Adolf Pengel (PBM)",
+    "lon": -55.19,
+    "lat": 5.45
+   },
+   "airport": [
+    [
+     "519,171",
+     "passengers in 2025"
+    ],
+    [
+     "1",
+     "leased Boeing 777 at Surinam Airways, for Amsterdam"
+    ]
+   ],
+   "flightsNote": "Cities as counted in the film, from the airport’s Wikipedia table checked against airline schedules. Miami, Barbados and Cuba take one stop.",
+   "routes": [
+    {
+     "city": "Kingston",
+     "lon": -76.79,
+     "lat": 17.94,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Aruba",
+     "lon": -70.02,
+     "lat": 12.5,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Curaçao",
+     "lon": -68.96,
+     "lat": 12.19,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Santo Domingo",
+     "lon": -69.67,
+     "lat": 18.43,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Panama City",
+     "lon": -79.38,
+     "lat": 9.07,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Port of Spain",
+     "lon": -61.34,
+     "lat": 10.6,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Georgetown",
+     "lon": -58.25,
+     "lat": 6.5,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Belém",
+     "lon": -48.48,
+     "lat": -1.38,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Amsterdam",
+     "lon": 4.76,
+     "lat": 52.31,
+     "region": "Europe"
+    }
+   ],
+   "takeaways": [
+    "Over 90% of bank transfers now clear in an hour, on the central bank’s SNEPS Fast.",
+    "Over 100,000 people use Uni5Pay+, in a country with no neobank.",
+    "About 80% of goods exports are gold, with oil due to follow in 2028."
+   ],
+   "sources": [
+    [
+     "UN World Population Prospects"
+    ],
+    [
+     "World Bank WDI 2025"
+    ],
+    [
+     "OEC 2023"
+    ],
+    [
+     "World Bank WITS 2023"
+    ],
+    [
+     "Hakrinbank / Finextra"
+    ],
+    [
+     "Uni5Pay+"
+    ],
+    [
+     "Centrale Bank van Suriname"
+    ],
+    [
+     "IDB"
+    ],
+    [
+     "IBTimes"
+    ],
+    [
+     "World Bank WGI 2024"
+    ],
+    [
+     "Reuters / CRS"
+    ],
+    [
+     "Government of Suriname (S&P)"
+    ],
+    [
+     "Heritage 2026"
+    ],
+    [
+     "TotalEnergies"
+    ],
+    [
+     "Wikipedia (PBM)"
+    ],
+    [
+     "JAPI 2025"
+    ],
+    [
+     "Fintech Times, Suriname",
+     "https://thefintechtimes.com/suriname-can-fintech-prepare-the-country-for-an-oil-boom/"
+    ],
+    [
+     "Starnieuws, SNEPS",
+     "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/94990"
+    ],
+    [
+     "Starnieuws, DSB",
+     "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/92679"
+    ],
+    [
+     "Key News Suriname, crypto law",
+     "https://keynews.sr/en/suriname-introduces-oversight-of-cryptocurrencies-around-ten-providers-have-registered-with-the-central-bank/"
+    ]
+   ],
+   "video": "videos/day07.mp4",
+   "thumb": "thumbs/day07.jpg",
+   "grid": {
+    "bank": {
+     "s": "n",
+     "t": ""
+    },
+    "rail": {
+     "s": "p",
+     "t": "SNEPS Fast, within an hour"
+    },
+    "wallet": {
+     "s": "y",
+     "t": "Mopé, Uni5Pay+"
+    },
+    "robo": {
+     "s": "n",
+     "t": ""
+    }
+   }
+  },
+  {
+   "n": 8,
+   "country": "Costa Rica",
+   "internetPct": 87.2,
+   "accent": "#CE1126",
+   "population": [
+    "5.15M",
+    "World Bank, 2025"
+   ],
+   "gdp": [
+    "$19,970",
+    "World Bank, 2025"
+   ],
+   "gdpValue": 19970,
+   "headline": {
+    "exports": "Medical devices lead",
+    "imports": "Fuel tops the import bill",
+    "fintech": "Pay by phone number",
+    "politics": "Stable, with a new majority"
+   },
+   "exports": {
+    "total": "$35.2B",
+    "note": "Goods and services without travel, 2025. Goods alone hit a record $22.9B, and medical equipment was 48% of that.",
+    "items": [
+     [
+      "Medical devices",
+      31.0,
+      "31%"
+     ],
+     [
+      "Business services",
+      25.0,
+      "25%"
+     ],
+     [
+      "IT and telecom",
+      8.0,
+      "8%"
+     ],
+     [
+      "Pineapple",
+      4.0,
+      "4%"
+     ],
+     [
+      "Bananas",
+      3.0,
+      "3%"
+     ]
+    ]
+   },
+   "imports": {
+    "total": "$27.4B",
+    "note": "Goods, 2025. Petrol and diesel cost $1.84B from January to November. The other three are ranked in order; their values were not published.",
+    "items": [
+     [
+      "Petrol and diesel",
+      1.84,
+      "$1.84B"
+     ],
+     [
+      "Integrated circuits",
+      null,
+      ""
+     ],
+     [
+      "Medicines",
+      null,
+      ""
+     ],
+     [
+      "Containers",
+      null,
+      ""
+     ]
+    ]
+   },
+   "trade": "deficit",
+   "balance": "$0.86B goods trade deficit in 2025",
+   "fintech": [
+    [
+     "Instant payments",
+     "SINPE Móvil",
+     "The central bank’s transfers to a phone number: 745.5M payments in 2025, three times the 2021 figure, by 3.2M active users. QR codes are due in 2028."
+    ],
+    [
+     "Who carries it",
+     "State banks",
+     "They handled 65% of SINPE Móvil payments in 2024; private banks 27%, co-ops and others 8%."
+    ],
+    [
+     "Wallet",
+     "Wink",
+     "The app of the credit co-op Coopenae. It had 160,000 members in April 2025, with an average age of 28."
+    ],
+    [
+     "On the rails",
+     "20 fintechs",
+     "Allowed to use SINPE for payments only, with no lending or deposit-taking. Kash is among the best known."
+    ],
+    [
+     "Gaps",
+     "No neobank, no robo-adviser",
+     "No licensed digital-only bank and no local robo-adviser was found. There is no fintech law yet."
+    ]
+   ],
+   "different": "Payments go to a phone number on the central bank’s own system, so it does much of the work neobanks do elsewhere.",
+   "regulation": {
+    "frac": 0.7,
+    "label": "7 out of 10",
+    "text": "SUGEF and CONASSIF supervise banks, and the central bank runs the payment rails. A law published in June 2026 makes crypto firms register."
+   },
+   "stability": "Laura Fernández took office on 8 May 2026 after winning 48.5% in the first round; her party holds 31 of 57 seats. World Bank political stability: +1.22 on a scale from −2.5 to +2.5 (2025). Crime linked to drug routes is the main worry.",
+   "business": "World Bank B-READY 2024: regulatory framework 71.4, public services 63.6, operational efficiency 53.7.",
+   "hub": {
+    "city": "San José",
+    "airport": "San José, Juan Santamaría (SJO)",
+    "lon": -84.21,
+    "lat": 9.99
+   },
+   "airport": [
+    [
+     "6.71M",
+     "passengers in 2025, up 3.2%"
+    ],
+    [
+     "15",
+     "international routes by Avianca Costa Rica"
+    ]
+   ],
+   "flightsNote": "Cities as counted in the film, from the airport’s Wikipedia table in December 2026.",
+   "routes": [
+    {
+     "city": "Mexico City",
+     "lon": -99.07,
+     "lat": 19.44,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Santo Domingo",
+     "lon": -69.67,
+     "lat": 18.43,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Bogotá",
+     "lon": -74.15,
+     "lat": 4.7,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Buenos Aires",
+     "lon": -58.54,
+     "lat": -34.8,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Cartagena",
+     "lon": -75.51,
+     "lat": 10.44,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Guatemala City",
+     "lon": -90.53,
+     "lat": 14.58,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Guayaquil",
+     "lon": -79.88,
+     "lat": -2.16,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Medellín",
+     "lon": -75.42,
+     "lat": 6.16,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Panama City",
+     "lon": -79.38,
+     "lat": 9.07,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Quito",
+     "lon": -78.36,
+     "lat": -0.13,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "San Salvador",
+     "lon": -89.06,
+     "lat": 13.44,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "San Pedro Sula",
+     "lon": -87.92,
+     "lat": 15.45,
+     "region": "Latin America & Caribbean",
+     "seasonal": true
+    },
+    {
+     "city": "Managua",
+     "lon": -86.17,
+     "lat": 12.14,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Lima",
+     "lon": -77.11,
+     "lat": -12.02,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Bocas del Toro",
+     "lon": -82.25,
+     "lat": 9.34,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Monterrey",
+     "lon": -100.11,
+     "lat": 25.78,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Cancún",
+     "lon": -86.87,
+     "lat": 21.04,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Guadalajara",
+     "lon": -103.31,
+     "lat": 20.52,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Montréal",
+     "lon": -73.74,
+     "lat": 45.47,
+     "region": "North America"
+    },
+    {
+     "city": "Toronto",
+     "lon": -79.63,
+     "lat": 43.68,
+     "region": "North America"
+    },
+    {
+     "city": "Québec City",
+     "lon": -71.39,
+     "lat": 46.79,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Los Angeles",
+     "lon": -118.41,
+     "lat": 33.94,
+     "region": "North America"
+    },
+    {
+     "city": "San Francisco",
+     "lon": -122.38,
+     "lat": 37.62,
+     "region": "North America"
+    },
+    {
+     "city": "Las Vegas",
+     "lon": -115.15,
+     "lat": 36.08,
+     "region": "North America"
+    },
+    {
+     "city": "Charlotte",
+     "lon": -80.94,
+     "lat": 35.21,
+     "region": "North America"
+    },
+    {
+     "city": "Dallas",
+     "lon": -97.04,
+     "lat": 32.9,
+     "region": "North America"
+    },
+    {
+     "city": "Miami",
+     "lon": -80.29,
+     "lat": 25.79,
+     "region": "North America"
+    },
+    {
+     "city": "Chicago",
+     "lon": -87.9,
+     "lat": 41.98,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "New York",
+     "lon": -73.78,
+     "lat": 40.64,
+     "region": "North America"
+    },
+    {
+     "city": "Washington",
+     "lon": -77.46,
+     "lat": 38.94,
+     "region": "North America"
+    },
+    {
+     "city": "Tampa",
+     "lon": -82.53,
+     "lat": 27.98,
+     "region": "North America"
+    },
+    {
+     "city": "Atlanta",
+     "lon": -84.43,
+     "lat": 33.64,
+     "region": "North America"
+    },
+    {
+     "city": "Orlando",
+     "lon": -81.31,
+     "lat": 28.43,
+     "region": "North America"
+    },
+    {
+     "city": "Fort Lauderdale",
+     "lon": -80.15,
+     "lat": 26.07,
+     "region": "North America"
+    },
+    {
+     "city": "Houston",
+     "lon": -95.34,
+     "lat": 29.98,
+     "region": "North America"
+    },
+    {
+     "city": "Baltimore",
+     "lon": -76.67,
+     "lat": 39.18,
+     "region": "North America"
+    },
+    {
+     "city": "Denver",
+     "lon": -104.67,
+     "lat": 39.86,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Nashville",
+     "lon": -86.68,
+     "lat": 36.12,
+     "region": "North America"
+    },
+    {
+     "city": "Paris",
+     "lon": 2.55,
+     "lat": 49.01,
+     "region": "Europe"
+    },
+    {
+     "city": "London",
+     "lon": -0.45,
+     "lat": 51.47,
+     "region": "Europe",
+     "seasonal": true
+    },
+    {
+     "city": "Zurich",
+     "lon": 8.55,
+     "lat": 47.46,
+     "region": "Europe"
+    },
+    {
+     "city": "Madrid",
+     "lon": -3.57,
+     "lat": 40.47,
+     "region": "Europe"
+    },
+    {
+     "city": "Amsterdam",
+     "lon": 4.76,
+     "lat": 52.31,
+     "region": "Europe"
+    },
+    {
+     "city": "Frankfurt",
+     "lon": 8.57,
+     "lat": 50.03,
+     "region": "Europe"
+    }
+   ],
+   "takeaways": [
+    "745.5M payments by SINPE Móvil in 2025, run by the central bank and sent to a phone number.",
+    "20 fintechs use those rails, without a neobank or a fintech law so far.",
+    "$10.9B of medical devices sold in 2025, almost half of all goods exports."
+   ],
+   "sources": [
+    [
+     "World Bank WDI 2025"
+    ],
+    [
+     "PROCOMER via Delfino.cr"
+    ],
+    [
+     "INEC via Infobae"
+    ],
+    [
+     "BCCR via El Financiero"
+    ],
+    [
+     "La Nación"
+    ],
+    [
+     "CRHoy"
+    ],
+    [
+     "World Bank WGI 2025"
+    ],
+    [
+     "Al Jazeera"
+    ],
+    [
+     "World Bank B-READY 2024"
+    ],
+    [
+     "Wikipedia (SJO)"
+    ],
+    [
+     "DGAC"
+    ],
+    [
+     "La Nación, SINPE Móvil",
+     "https://www.nacion.com/economia/sinpe-movil-cambiara-bccr-prepara-una-nueva/UN4SPSK2FVCQDFSRTD3ZVMP2YA/story/"
+    ],
+    [
+     "La Nación, who carries it",
+     "https://www.nacion.com/economia/quien-manda-en-sinpe-movil-asi-se-reparten-el/BTKQR4EEVBG6JA3ZBPFQERN3GU/story/"
+    ],
+    [
+     "El Financiero, Wink",
+     "https://www.elfinancierocr.com/tecnologia/coopenae-y-wink-asi-avanza-la-combinacion-de-una/Y263KLX6HZDJHITAEC3U4QJQIY/story/"
+    ],
+    [
+     "Consortium Legal, crypto law",
+     "https://consortiumlegal.com/2026/06/24/regulacion-activos-virtuales-costa-rica/"
+    ]
+   ],
+   "video": "videos/day08.mp4",
+   "thumb": "thumbs/day08.jpg",
+   "grid": {
+    "bank": {
+     "s": "n",
+     "t": ""
+    },
+    "rail": {
+     "s": "y",
+     "t": "SINPE Móvil"
+    },
+    "wallet": {
+     "s": "y",
+     "t": "Wink, Kash"
+    },
+    "robo": {
+     "s": "n",
+     "t": ""
+    }
+   }
+  },
+  {
+   "n": 9,
+   "country": "Brazil",
+   "internetPct": 84.5,
+   "accent": "#009739",
+   "population": [
+    "214.2M",
+    "IBGE estimate, 2026"
+   ],
+   "gdp": [
+    "$10,713",
+    "World Bank, 2025"
+   ],
+   "gdpValue": 10713,
+   "headline": {
+    "exports": "Oil edges out soybeans",
+    "imports": "Machines, fuel and fertilizer",
+    "fintech": "Pix plus the neobanks",
+    "politics": "A close vote, still contested"
+   },
+   "exports": {
+    "total": "$348.7B",
+    "note": "A record year. China bought close to 29%. The US has charged a 25% tariff on many goods since July 2026; beef and coffee are exempt.",
+    "items": [
+     [
+      "Crude oil",
+      44.7,
+      "$44.7B"
+     ],
+     [
+      "Soybeans",
+      43.5,
+      "$43.5B"
+     ],
+     [
+      "Iron ore",
+      29,
+      "$29.0B"
+     ],
+     [
+      "Beef",
+      16.6,
+      "$16.6B"
+     ],
+     [
+      "Coffee",
+      14.9,
+      "$14.9B"
+     ],
+     [
+      "Sugar",
+      14.1,
+      "$14.1B"
+     ]
+    ]
+   },
+   "imports": {
+    "total": "$280.4B",
+    "note": "Imports grew faster (+6.7%) than exports (+3.5%).",
+    "items": [
+     [
+      "Machinery",
+      47.1,
+      "$47.1B"
+     ],
+     [
+      "Fuels",
+      30.6,
+      "$30.6B"
+     ],
+     [
+      "Electrical gear",
+      30.1,
+      "$30.1B"
+     ],
+     [
+      "Vehicles",
+      23.1,
+      "$23.1B"
+     ],
+     [
+      "Fertilizers",
+      15.5,
+      "$15.5B"
+     ]
+    ]
+   },
+   "trade": "surplus",
+   "balance": "$68.3B surplus in 2025, down 7.9% on 2024",
+   "fintech": [
+    [
+     "Instant payments",
+     "Pix",
+     "Run by the central bank. 154M people, 89% of adults, October 2026."
+    ],
+    [
+     "Neobank",
+     "Nubank",
+     "About 120M customers in Brazil. Cleared in November 2026 to buy a bank and its licence."
+    ],
+    [
+     "Neobank",
+     "Inter",
+     "46.8M customers, 27.1M of them active."
+    ],
+    [
+     "Wallets and credit",
+     "Mercado Pago, PicPay",
+     "Mercado Pago has 88M monthly users across Latin America. PicPay lends R$35B."
+    ],
+    [
+     "Robo-advisers",
+     "Warren, Magnetis",
+     "Warren starts at about R$100 and charges roughly 0.5% a year."
+    ],
+    [
+     "Gaps",
+     "No robo-adviser licence",
+     "They follow ordinary CVM rules, and the sandboxes are closed to newcomers."
+    ]
+   ],
+   "different": "Pix is a public network, free between people; Kenya’s M-Pesa belongs to a phone company. Open Finance has 128M active consents, reported as the most of any country.",
+   "regulation": {
+    "frac": 0.8,
+    "label": "8 out of 10",
+    "text": "The central bank licenses payments and lenders; CVM covers investing. Crypto firms came under the central bank in February 2026, and minimum capital keeps rising to 2028."
+   },
+   "stability": "Lula won the 25 October 2026 runoff with 51.79%. The electoral court certified it on 10 December; Flávio Bolsonaro says he has sued to void it. Political stability: 28th percentile (World Bank, 2023).",
+   "business": "52.4 out of 100 in the 2026 Index of Economic Freedom, 134th in the world. The World Bank’s B-READY 2025 leaves Brazil out.",
+   "hub": {
+    "city": "São Paulo",
+    "airport": "São Paulo/Guarulhos (GRU)",
+    "lon": -46.47,
+    "lat": -23.43
+   },
+   "airport": [
+    [
+     "47.2M",
+     "passengers in 2025"
+    ],
+    [
+     "16.8M",
+     "of them international"
+    ],
+    [
+     "371",
+     "aircraft in the LATAM group, end of 2025"
+    ]
+   ],
+   "flightsNote": "Counts only cities listed by both Wikipedia and FlightConnections on 14 December 2026.",
+   "routes": [
+    {
+     "city": "Buenos Aires",
+     "lon": -58.54,
+     "lat": -34.7,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Mendoza",
+     "lon": -68.79,
+     "lat": -32.83,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Córdoba",
+     "lon": -64.21,
+     "lat": -31.32,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Rosario",
+     "lon": -60.78,
+     "lat": -32.9,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Bariloche",
+     "lon": -71.16,
+     "lat": -41.15,
+     "region": "Latin America & Caribbean",
+     "seasonal": true
+    },
+    {
+     "city": "El Calafate",
+     "lon": -72.05,
+     "lat": -50.28,
+     "region": "Latin America & Caribbean",
+     "seasonal": true
+    },
+    {
+     "city": "Ushuaia",
+     "lon": -68.3,
+     "lat": -54.84,
+     "region": "Latin America & Caribbean",
+     "seasonal": true
+    },
+    {
+     "city": "Montevideo",
+     "lon": -56.03,
+     "lat": -34.84,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Punta del Este",
+     "lon": -55.09,
+     "lat": -34.86,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Santiago",
+     "lon": -70.79,
+     "lat": -33.39,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Asunción",
+     "lon": -57.52,
+     "lat": -25.24,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Santa Cruz",
+     "lon": -63.14,
+     "lat": -17.64,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Lima",
+     "lon": -77.11,
+     "lat": -12.02,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Bogotá",
+     "lon": -74.15,
+     "lat": 4.7,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Caracas",
+     "lon": -66.99,
+     "lat": 10.6,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Panama City",
+     "lon": -79.38,
+     "lat": 9.07,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Punta Cana",
+     "lon": -68.36,
+     "lat": 18.57,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Mexico City",
+     "lon": -99.07,
+     "lat": 19.44,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Miami",
+     "lon": -80.29,
+     "lat": 25.79,
+     "region": "North America"
+    },
+    {
+     "city": "Orlando",
+     "lon": -81.31,
+     "lat": 28.43,
+     "region": "North America"
+    },
+    {
+     "city": "Atlanta",
+     "lon": -84.43,
+     "lat": 33.64,
+     "region": "North America"
+    },
+    {
+     "city": "Houston",
+     "lon": -95.34,
+     "lat": 29.98,
+     "region": "North America"
+    },
+    {
+     "city": "Dallas",
+     "lon": -97.04,
+     "lat": 32.9,
+     "region": "North America"
+    },
+    {
+     "city": "Washington",
+     "lon": -77.46,
+     "lat": 38.94,
+     "region": "North America"
+    },
+    {
+     "city": "New York",
+     "lon": -73.78,
+     "lat": 40.64,
+     "region": "North America"
+    },
+    {
+     "city": "Boston",
+     "lon": -71.01,
+     "lat": 42.36,
+     "region": "North America"
+    },
+    {
+     "city": "Chicago",
+     "lon": -87.9,
+     "lat": 41.98,
+     "region": "North America"
+    },
+    {
+     "city": "Los Angeles",
+     "lon": -118.41,
+     "lat": 33.94,
+     "region": "North America"
+    },
+    {
+     "city": "Toronto",
+     "lon": -79.63,
+     "lat": 43.68,
+     "region": "North America"
+    },
+    {
+     "city": "Montréal",
+     "lon": -73.74,
+     "lat": 45.47,
+     "region": "North America"
+    },
+    {
+     "city": "Calgary",
+     "lon": -114.01,
+     "lat": 51.13,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Lisbon",
+     "lon": -9.13,
+     "lat": 38.77,
+     "region": "Europe"
+    },
+    {
+     "city": "Porto",
+     "lon": -8.68,
+     "lat": 41.24,
+     "region": "Europe"
+    },
+    {
+     "city": "Madrid",
+     "lon": -3.57,
+     "lat": 40.47,
+     "region": "Europe"
+    },
+    {
+     "city": "Barcelona",
+     "lon": 2.08,
+     "lat": 41.3,
+     "region": "Europe"
+    },
+    {
+     "city": "Paris",
+     "lon": 2.55,
+     "lat": 49.01,
+     "region": "Europe"
+    },
+    {
+     "city": "London",
+     "lon": -0.45,
+     "lat": 51.47,
+     "region": "Europe"
+    },
+    {
+     "city": "Brussels",
+     "lon": 4.48,
+     "lat": 50.9,
+     "region": "Europe"
+    },
+    {
+     "city": "Amsterdam",
+     "lon": 4.76,
+     "lat": 52.31,
+     "region": "Europe"
+    },
+    {
+     "city": "Frankfurt",
+     "lon": 8.57,
+     "lat": 50.03,
+     "region": "Europe"
+    },
+    {
+     "city": "Munich",
+     "lon": 11.79,
+     "lat": 48.35,
+     "region": "Europe",
+     "seasonal": true
+    },
+    {
+     "city": "Zürich",
+     "lon": 8.55,
+     "lat": 47.46,
+     "region": "Europe"
+    },
+    {
+     "city": "Milan",
+     "lon": 8.72,
+     "lat": 45.63,
+     "region": "Europe"
+    },
+    {
+     "city": "Rome",
+     "lon": 12.25,
+     "lat": 41.8,
+     "region": "Europe"
+    },
+    {
+     "city": "Istanbul",
+     "lon": 28.73,
+     "lat": 41.26,
+     "region": "Europe"
+    },
+    {
+     "city": "Casablanca",
+     "lon": -7.59,
+     "lat": 33.37,
+     "region": "Africa"
+    },
+    {
+     "city": "Luanda",
+     "lon": 13.5,
+     "lat": -9.05,
+     "region": "Africa"
+    },
+    {
+     "city": "Johannesburg",
+     "lon": 28.24,
+     "lat": -26.13,
+     "region": "Africa"
+    },
+    {
+     "city": "Cape Town",
+     "lon": 18.6,
+     "lat": -33.97,
+     "region": "Africa"
+    },
+    {
+     "city": "Addis Ababa",
+     "lon": 38.8,
+     "lat": 8.98,
+     "region": "Africa"
+    },
+    {
+     "city": "Dubai",
+     "lon": 55.36,
+     "lat": 25.25,
+     "region": "Middle East"
+    },
+    {
+     "city": "Doha",
+     "lon": 51.61,
+     "lat": 25.27,
+     "region": "Middle East"
+    }
+   ],
+   "takeaways": [
+    "89% of adults use Pix, a payment network the central bank runs.",
+    "About 120M Nubank customers in Brazil, and it is now cleared to own a bank.",
+    "A $68.3B trade surplus in 2025, built on oil, soy and iron ore."
+   ],
+   "sources": [
+    [
+     "World Bank, internet use",
+     "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    ],
+    [
+     "IBGE via Agência Brasil",
+     "https://agenciabrasil.ebc.com.br/en/economia/noticia/2026-08/brazils-population-growth-sinks-037-2026"
+    ],
+    [
+     "World Bank, Brazil",
+     "https://www.worldbank.org/en/country/brazil/overview"
+    ],
+    [
+     "Agência Brasil, trade 2025",
+     "https://agenciabrasil.ebc.com.br/en/economia/noticia/2026-01/brazil-trade-surplus-hits-record-december-shrinks-2025"
+    ],
+    [
+     "InvestNews",
+     "https://investnews.com.br/economia/balanca-comercial-2025/"
+    ],
+    [
+     "World’s Top Exports",
+     "https://www.worldstopexports.com/brazils-top-10-exports/2951"
+    ],
+    [
+     "Agência Gov, Pix",
+     "https://agenciagov.ebc.com.br/noticias/202611/pix-celebra-6-anos-como-motor-de-inclusao-e-eficiencia-financeira-em-todo-o-brasil"
+    ],
+    [
+     "Nu Holdings, Q3 2026",
+     "https://nu.com/en/newsroom/company/nu-holdings-ltd-reports-third-quarter-2026-financial-results"
+    ],
+    [
+     "Chambers Fintech 2026",
+     "https://chambers.com/practice-guides/guides/fintech-2026/brazil/law-and-practice"
+    ],
+    [
+     "Rio Times, runoff",
+     "https://www.riotimesonline.com/brazil-runoff-results-start-time-where-to-follow-october-25-2026/"
+    ],
+    [
+     "Heritage Foundation",
+     "https://static.heritage.org/index/pdf/2026/2026_indexofeconomicfreedom_brazil.pdf"
+    ],
+    [
+     "Wikipedia, GRU airport",
+     "https://en.wikipedia.org/wiki/São_Paulo/Guarulhos_International_Airport"
+    ],
+    [
+     "FlightConnections",
+     "https://www.flightconnections.com/flights-from-sao-paulo-gru"
+    ],
+    [
+     "PANROTAS",
+     "https://www.panrotas.com.br/aviacao/aeroportos/2026/02/guarulhos-retoma-posto-de-maior-aeroporto-da-america-latina-diz-concessionaria_225902.html"
+    ]
+   ],
+   "video": "videos/day09.mp4",
+   "thumb": "thumbs/day09.jpg",
+   "grid": {
+    "bank": {
+     "s": "y",
+     "t": "Nubank, Inter"
+    },
+    "rail": {
+     "s": "y",
+     "t": "Pix"
+    },
+    "wallet": {
+     "s": "y",
+     "t": "Mercado Pago, PicPay"
+    },
+    "robo": {
+     "s": "y",
+     "t": "Warren, Magnetis"
+    }
+   }
+  }
+ ]
+}

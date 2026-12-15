@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Latin America &amp; the Caribbean, one a day</title>
+<meta name="description" content="How 33 countries move money: a short film a day on the fintech of Latin America and the Caribbean, with trade, politics and flights for context.">
+<style>
+@font-face { font-family: Fraunces; font-weight: 800; src: url(fonts/fraunces-latin-800-normal.woff2) format("woff2"); font-display: swap }
+@font-face { font-family: Fraunces; font-weight: 800; font-style: italic; src: url(fonts/fraunces-latin-800-italic.woff2) format("woff2"); font-display: swap }
+@font-face { font-family: Inter; font-weight: 400; src: url(fonts/inter-latin-400-normal.woff2) format("woff2"); font-display: swap }
+@font-face { font-family: Inter; font-weight: 400; font-style: italic; src: url(fonts/inter-latin-400-italic.woff2) format("woff2"); font-display: swap }
+@font-face { font-family: Inter; font-weight: 500; src: url(fonts/inter-latin-500-normal.woff2) format("woff2"); font-display: swap }
+@font-face { font-family: Inter; font-weight: 600; src: url(fonts/inter-latin-600-normal.woff2) format("woff2"); font-display: swap }
+@font-face { font-family: PlexMono; font-weight: 600; src: url(fonts/ibm-plex-mono-latin-600-normal.woff2) format("woff2"); font-display: swap }
+:root { color-scheme: light; --ink: #111; --mute: #565656; --line: #D4D4CF; --land: #E6E6E1; --pub: #8B8B86; --ep: #111; --ep-text: #111; --m: clamp(16px, 4.4vw, 64px);
+  --serif: Fraunces, Georgia, serif; --sans: Inter, system-ui, sans-serif }
+* { box-sizing: border-box }
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap }
+.skip { position: absolute; left: 12px; top: -60px; background: var(--ink); color: #fff; padding: 10px 16px; z-index: 5 } .skip:focus { top: 20px }
+html { scroll-behavior: smooth; background: #fff }
+body { margin: 0; background: #fff; color: var(--ink); font: 400 16px/1.5 var(--sans); border-top: 14px solid var(--ep); transition: border-color .4s }
+h1, h2, h3, p, ul, ol { margin: 0; padding: 0 }
+ul, ol { list-style: none }
+h1, h2, h3 { font-family: var(--serif); font-weight: 800; letter-spacing: -.012em; text-wrap: balance }
+button, input, select { font: inherit; color: inherit }
+button { cursor: pointer }
+:is(button, a, input, select, [tabindex]):focus-visible { outline: 3px solid var(--ep-text); outline-offset: 2px }
+.wrap { max-width: 1400px; margin: 0 auto; padding: 0 var(--m); background: #fff }
+.mute { color: var(--mute) }
+.num { font-variant-numeric: tabular-nums }
+
+/* masthead */
+.mast { display: grid; grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); gap: 16px 48px; align-items: end; padding: 44px 0 26px }
+.mast h1 { font-size: clamp(38px, 6vw, 80px); line-height: .98 }
+.mast p { max-width: 46ch }
+.ladder { display: grid; grid-template-columns: repeat(33, 1fr); gap: 3px; align-items: end; height: 72px }
+.ladder i[data-n] { cursor: pointer } .ladder i { display: block; border: 0; padding: 0; background: var(--land); min-width: 0; position: relative }
+.ladder i.on::after { content: ""; position: absolute; left: 0; right: 0; bottom: -7px; height: 4px; background: var(--ink) }
+.key { display: flex; justify-content: space-between; gap: 12px; font-size: 14px; color: var(--mute); padding: 12px 0 0 }
+
+/* film + region map */
+.stage { display: grid; grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); gap: 24px 48px; margin-top: 30px; border-top: 1.5px solid var(--ink); padding-top: 22px; align-items: start }
+.titlebar { grid-column: 1 / -1; display: flex; justify-content: space-between; align-items: center; gap: 10px 24px; flex-wrap: wrap }
+.titlebar h2 { font-size: clamp(42px, 5.6vw, 72px); line-height: 1 }
+.pill { font: 600 15px/1 PlexMono, monospace; border: 1.5px solid var(--ink); border-radius: 99px; padding: 8px 15px; white-space: nowrap }
+.screen { aspect-ratio: 16/9; border: 1px solid var(--line); background: #fff }
+.screen video { width: 100%; height: 100%; display: block }
+.ctrls { display: flex; flex-wrap: wrap; gap: 10px 12px; align-items: center; margin-top: 14px }
+.btn { border: 1.5px solid var(--ink); background: #fff; border-radius: 99px; padding: 8px 18px; font-weight: 600; min-height: 42px }
+.btn:hover:not(:disabled) { background: var(--ink); color: #fff }
+.btn:disabled { border-color: var(--line); color: var(--mute); cursor: default }
+.toggle { display: inline-flex; gap: 9px; align-items: center; margin-left: 6px; font-size: 15px; cursor: pointer; min-height: 42px }
+.toggle input { width: 18px; height: 18px; accent-color: var(--ep-text); margin: 0 }
+/* region map */
+.meter { background: var(--land); margin: 4px 0 6px } .meter i { display: block; height: 12px; background: var(--ep) }
+
+/* fintech, the main event */
+.fintech { margin-top: 52px; border-top: 1.5px solid var(--ink); padding-top: 22px }
+.fintech > h2 { margin-bottom: 24px }
+.fin { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 30px 48px }
+.fin li { border-top: 1.5px solid var(--ink); padding-top: 12px } .fin h3 { font-size: 28px; line-height: 1.15; margin: 2px 0 7px } .fin p { font-size: 17px; line-height: 1.5 }
+.fin .k { font-size: 15px; color: var(--mute) } .fin .gap { border-top-style: dashed } .fin .gap h3 { color: var(--mute) }
+.why { display: grid; grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); gap: 28px 48px; margin-top: 40px }
+.why h3 { font: 600 16px/1.4 var(--sans); letter-spacing: 0; margin-bottom: 6px }
+.why .big { font: 800 clamp(22px, 2.3vw, 29px)/1.32 var(--serif); max-width: 34em } .why p.s { font-size: 16px }
+
+.region svg { display: block; width: 100%; max-height: 500px }
+.region .land { fill: #F3F3F0 } .region .c { fill: var(--land); stroke: #fff; stroke-width: .8 }
+.region .c.pub { fill: var(--pub); cursor: pointer } .region .c.pub:hover { fill: var(--ink) } .region .c.cur { fill: var(--ep) } .region .c.dim { fill: var(--land) }
+.region .box { fill: none; stroke: var(--ink); stroke-width: 1 } .region .lead { stroke: var(--ink); stroke-width: .7; fill: none }
+.region text { font: 500 15px var(--sans); fill: var(--mute) }
+.legend { display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: 14px; margin-top: 8px } .legend span { display: flex; gap: 8px; align-items: center } .legend i { width: 12px; height: 12px }
+
+/* the rest of the picture */
+.index > h2, .fintech > h2, .context > h2 { font-size: clamp(27px, 3.06vw, 39.6px); line-height: 1.15; font-style: italic; color: var(--ep-text) }
+.context { margin-top: 64px; border-top: 1.5px solid var(--ink); padding-top: 22px }
+.stats { display: flex; flex-wrap: wrap; gap: 12px 48px; margin: 18px 0 0 } .stats b { font: 800 26px/1.2 var(--serif); display: block } .stats small { font-size: 14px; color: var(--mute) }
+.three { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px 48px; margin-top: 32px }
+.three h3, .fly h3 { font-size: 22px; line-height: 1.2; margin: 1px 0 10px } .three .note { font-size: 14px; color: var(--mute); margin-top: 10px }
+.three p.s { font-size: 15px } .three p.s + p.s { margin-top: 10px }
+.bars { display: grid; gap: 6px } .bars li { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr) 54px; gap: 10px; align-items: center; font-size: 14px; line-height: 1.3 }
+.bars i { display: block; height: 12px; background: var(--line) } .bars li:first-child i { background: var(--ep) } .bars span:last-child { text-align: right; font-weight: 600 }
+.fly { display: grid; grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); gap: 20px 48px; align-items: center; margin-top: 40px }
+.fly p { font-size: 15px } .fly p + p { margin-top: 10px }
+.rmap { aspect-ratio: 1.8; overflow: hidden } .rmap svg { display: block; width: 100% }
+.rmap .land { fill: var(--land) } .rmap .home { fill: var(--ep) }
+.rmap .arc { fill: none; stroke: var(--ink); vector-effect: non-scaling-stroke; stroke-width: 1.1; opacity: .5 }
+.rmap .dot2 { fill: var(--ink); stroke: #fff; vector-effect: non-scaling-stroke; stroke-width: .8 } .rmap .dot2.s { fill: #fff; stroke: var(--ink); stroke-width: 1.4 }
+.rmap .hub { fill: #fff; stroke: var(--ink); vector-effect: non-scaling-stroke; stroke-width: 2.5 }
+.rmap text { font-family: var(--sans); font-weight: 600; paint-order: stroke; stroke: #fff; stroke-linejoin: round; fill: var(--ink) }
+.take { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px 48px; margin-top: 40px } .take li { font-weight: 600; line-height: 1.4; border-top: 4px solid var(--ep); padding-top: 10px }
+.src { font-style: italic; margin-top: 26px; font-size: 14px; color: var(--mute); line-height: 1.7 } .src a { color: inherit; text-underline-offset: 3px }
+
+/* index */
+.index { margin-top: 44px; border-top: 1.5px solid var(--ink); padding-top: 22px }
+.tools { display: flex; flex-wrap: wrap; gap: 10px 12px; margin: 22px 0 8px; align-items: center }
+.tools input { flex: 1 1 260px; max-width: 420px; min-width: 0; border: 1.5px solid var(--ink); border-radius: 99px; padding: 9px 18px; font-size: 16px; background: #fff }
+.tools select { border: 1.5px solid var(--ink); border-radius: 99px; padding: 9px 14px; background: #fff; max-width: 100% }
+.under { display: flex; align-items: center; gap: 8px 20px; margin-top: 4px }
+.quick { display: flex; flex-wrap: nowrap; gap: 8px; overflow-x: auto; flex: none; max-width: 100%; padding: 4px 3px; margin-left: -3px; scrollbar-width: none } .quick::-webkit-scrollbar { display: none }
+.quick button { white-space: nowrap; flex: none;  border: 1px solid var(--pub); border-radius: 99px; background: #fff; padding: 7px 14px; font-size: 14px; min-height: 36px }
+.quick button[aria-pressed=true] { background: var(--ink); border-color: var(--ink); color: #fff }
+.say { margin: 0; font-size: 15px; color: var(--mute) }
+.strip { min-height: 219px; display: grid; grid-auto-flow: column; grid-auto-columns: 232px; gap: 14px; overflow-x: auto; scroll-snap-type: x proximity; padding: 6px 3px 14px; overscroll-behavior-x: contain }
+.strip::-webkit-scrollbar { height: 8px } .strip::-webkit-scrollbar-thumb { background: var(--pub); border-radius: 99px }
+@supports not selector(::-webkit-scrollbar) { .strip { scrollbar-width: thin; scrollbar-color: var(--pub) transparent } }
+.card { scroll-snap-align: start; border: 1px solid var(--line); background: #fff; padding: 0; text-align: left; display: grid; grid-template-rows: auto 1fr; overflow: hidden }
+.card img { width: 100%; height: auto; aspect-ratio: 16/9; object-fit: cover; display: block }
+.card .meta { border-top: 5px solid var(--c, var(--line)); padding: 9px 12px 12px; display: grid; gap: 2px; align-content: start }
+.card b { font: 800 16px/1.25 var(--serif); white-space: nowrap } .card small { font-size: 14px; line-height: 1.35; color: var(--mute) }
+button.card:hover { border-color: var(--ink) } .card.cur { outline: 3px solid var(--ink); outline-offset: -3px }
+.card.soon { border-style: dashed; cursor: default } .card.soon .ph { aspect-ratio: 16/9; display: grid; place-items: center; background: #F6F6F4; font: 800 38px var(--serif); color: var(--pub) }
+mark { background: #FFE98A; color: inherit }
+.foot { margin-top: 64px; border-top: 1px solid var(--line); padding: 18px 0 40px; display: flex; justify-content: space-between; gap: 6px 28px; font-size: 14px; color: var(--mute); white-space: nowrap }
+.foot .r { display: flex; gap: 16px } .foot a { color: inherit; text-underline-offset: 3px }
+@media (max-width: 1020px) { .foot { font-size: 12.5px; gap: 6px 18px } .foot .r { gap: 12px } }
+@media (max-width: 960px) {
+  .mast, .stage, .why, .fly { grid-template-columns: minmax(0, 1fr) } .region { max-width: 420px }
+  .fin, .three { grid-template-columns: repeat(2, minmax(0, 1fr)) } .take { grid-template-columns: minmax(0, 1fr) }
+}
+@media (max-width: 880px) { .foot { flex-wrap: wrap; white-space: normal } }
+@media (max-width: 640px) {
+  .under { flex-direction: column; align-items: stretch } .quick { margin-right: calc(-1 * var(--m)); max-width: none; gap: 6px } .quick button { padding: 7px 11px } .strip { min-height: 214px }
+  .mast { padding-top: 28px } .ladder { gap: 1px; height: 54px } .key span:nth-child(2) { display: none } .toggle { margin-left: 0 }
+  .fin, .three { grid-template-columns: minmax(0, 1fr) } .fintech, .context, .index { margin-top: 48px } .rmap { aspect-ratio: 1.25 } .strip { grid-auto-columns: 222px }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important } }
+</style>
+</head>
+<body>
+<a class="skip" href="#player">Skip to the film</a>
+<div class="wrap">
+  <header>
+    <div class="mast">
+      <h1>Latin America &amp; the Caribbean, one a day</h1>
+      <p>How 33 countries move money, in 33 short films. Each one looks at who runs payments, which neobanks and robo-advisers exist, and how tightly they are regulated.</p>
+    </div>
+    <div class="ladder" id="ladder" role="img" aria-label="Bar chart of internet use in all 33 countries, from Chile at 95.6% down to Haiti at 47.9%"></div>
+    <div class="key"><span>Chile, 95.6% online</span><span>Regional average 81.7%</span><span>Haiti, 47.9%</span></div>
+  </header>
+
+  <main>
+    <section class="stage" id="player" tabindex="-1" aria-label="Film">
+      <div class="titlebar"><h2 id="name">Loading</h2><span class="pill" id="pill">DAY – / 33</span></div>
+      <div>
+        <div class="screen"><video id="vid" controls playsinline preload="metadata" aria-describedby="vnote"><track kind="captions" srclang="en" label="English" src="captions.vtt"></video></div>
+        <p class="vh" id="vnote">The film has music and no narration. Its facts are written out further down this page.</p><p class="vh" role="status" id="now"></p>
+        <div class="ctrls"><button class="btn" id="prev" type="button">Previous</button><button class="btn" id="next" type="button">Next</button>
+          <label class="toggle"><input type="checkbox" id="auto" checked>Play the next film automatically</label></div>
+      </div>
+      <aside class="region"><div id="region"></div>
+        <div class="legend"><span><i style="background:var(--ep)"></i>Now showing</span><span><i style="background:var(--pub)"></i>Film ready</span><span><i style="background:var(--land)"></i>Still to come</span></div></aside>
+    </section>
+    <section class="index" id="films">
+      <h2>All films</h2>
+      <div class="tools"><input id="q" type="search" aria-label="Search the films" placeholder="Try Nubank, sandbox, open finance, crypto" autocomplete="off">
+        <select id="sort" aria-label="Order by"><option value="rank">Most online first</option><option value="reg">Tightest fintech rules</option><option value="gdp">Highest GDP per person</option><option value="fly">Most nonstop cities</option></select></div>
+      <div class="strip" id="list" role="group" aria-label="Film list" tabindex="0"></div>
+      <div class="under"><div class="quick" id="quick" role="group" aria-label="Filter the films"></div><p class="say" id="say" role="status"></p></div>
+    </section>
+    <article id="fintech"></article>
+    <article id="file"></article>
+    
+  </main>
+  <footer class="foot"><p>Researched and produced with AI (Claude). Internet use: World Bank, 2024. Maps: Natural Earth.</p>
+    <p class="r"><span id="updated"></span><a href="https://github.com/kettypoinen">GitHub</a><a href="https://www.linkedin.com/in/kettypoinen/">LinkedIn</a></p></footer>
+</div>
+<script>
+const ALL = [['Chile',95.6],['Bahamas',92.5],['Uruguay',92.0],['Dominican Republic',91.0],['Jamaica',90.1],['Argentina',89.7],['Suriname',87.4],['Costa Rica',87.2],['Brazil',84.5],['Mexico',83.1],['Guyana',83.0],['Trinidad and Tobago',82.2],['Dominica',82.0],['Peru',82.0],['Paraguay',81.6],['Belize',80.0],['Bolivia',79.7],['Colombia',79.3],['Ecuador',77.2],['Saint Kitts and Nevis',76.9],['Venezuela',76.7],['Saint Vincent and the Grenadines',76.2],['Panama',72.8],['Antigua and Barbuda',72.7],['Cuba',70.5],['Barbados',70.4],['Grenada',70.2],['Saint Lucia',68.2],['El Salvador',66.5],['Nicaragua',61.4],['Guatemala',60.2],['Honduras',58.6],['Haiti',47.9]].map(([name, pct], i) => ({ n: i + 1, name, pct }));
+const LAC = 81.7, WORLD = 71.2, START = Date.UTC(2026, 11, 7), REGS = ['Latin America & Caribbean', 'North America', 'Europe', 'Africa', 'Middle East', 'Asia', 'Oceania'];
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const norm = (s) => String(s ?? '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+const slug = (s) => norm(s).replace(/[^a-z0-9]+/g, '-');
+const day = (n) => new Date(START + (n - 1) * 864e5).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', timeZone: 'UTC' });
+// headings use the accent colour; a pale one (light blue, yellow) is darkened until it reads on white
+function readable(hex) {
+  let c = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16));
+  const lum = () => { const [r, g, b] = c.map((v) => (v /= 255) <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4); return .2126 * r + .7152 * g + .0722 * b };
+  while (1.05 / (lum() + .05) < 3.5) c = c.map((v) => v * .94);
+  return `rgb(${c.map(Math.round).join(',')})`;
+}
+const short = (name) => esc(name === 'Saint Vincent and the Grenadines' ? 'St Vincent & Grenadines' : name); // fits one line on a card
+const two = (n) => String(n).padStart(2, '0');
+const load = (f) => window.INLINE ? Promise.resolve(window.INLINE[f]) : fetch(f).then((r) => { if (!r.ok) throw r; return r.json() });
+const store = { get(k) { try { return localStorage.getItem(k) } catch { return null } }, set(k, v) { try { localStorage.setItem(k, v) } catch {} } };
+let EP = [], by = new Map(), cur = null, quick = null, REG = null, WORLDMAP = null;
+const WORLDS = {};
+
+const cities = (e) => e.routes ? e.routes.length : e.regionCounts ? Object.values(e.regionCounts).reduce((a, b) => a + b, 0) : null;
+const inReg = (e, r) => e.routes ? e.routes.filter((x) => x.region === r).length : (e.regionCounts || {})[r] || 0;
+const named = (e, k) => e.grid[k].t;
+const QUICK = [
+  ['Has digital bank', (e) => e.grid.bank.s === 'y', (e) => named(e, 'bank')],
+  ['Has robo-adviser', (e) => e.grid.robo.s === 'y', (e) => named(e, 'robo')],
+  ['Has wallet', (e) => e.grid.wallet.s === 'y', (e) => named(e, 'wallet')],
+  ['Trade surplus', (e) => e.trade === 'surplus', (e) => e.balance],
+];
+function facts(e) {
+  const o = [e.country, ...Object.values(e.headline || {}), e.exports?.note, e.imports?.note, e.balance, e.different, ...Object.values(e.grid).map((g) => g.t), e.regulation?.text, e.stability, e.business, ...(e.takeaways || [])];
+  for (const k of ['exports', 'imports']) if (e[k]) o.push((k === 'exports' ? 'Sells ' : 'Buys ') + e[k].items.map((x) => x[0].toLowerCase()).join(', '));
+  (e.fintech || []).forEach(([k, n, t]) => o.push(`${k}: ${n}. ${t}`));
+  if (e.routes) REGS.forEach((r) => { const c = e.routes.filter((x) => x.region === r).map((x) => x.city); if (c.length) o.push('Nonstop to ' + c.join(', ')) });
+  return o.filter(Boolean);
+}
+function ladder() {
+  $('ladder').innerHTML = ALL.map(({ n, name, pct }) => { const e = by.get(n);
+    return `<i ${e ? `data-n="${n}"` : ''} class="${cur?.n === n ? 'on' : ''}" style="height:${pct}%;${e ? 'background:' + e.accent : ''}" title="${esc(name)}, ${pct.toFixed(1)}% online"></i>` }).join('');
+}
+function regionMap() {
+  const m = REG, c = m.c, b = m.inset, f = m.from;
+  const shape = (n, d, x, y, r) => `<path class="c" data-n="${n}" d="${d}"><title>${esc(ALL[n - 1].name)}</title></path>` + (r ? `<circle class="c" data-n="${n}" cx="${x}" cy="${y}" r="${r}"><title>${esc(ALL[n - 1].name)}</title></circle>` : '');
+  let s = `<svg viewBox="0 0 ${m.w} ${m.h}" role="img" aria-label="Map of Latin America and the Caribbean. The same films are listed under All films."><path class="land" d="${m.land}"/>`, ins = '';
+  for (const { n } of ALL) { const k = c[n]; if (!k) continue; s += shape(n, k.d, k.x, k.y, [2, 5].includes(n) ? 5 : 0); if (k.inset) ins += shape(n, k.inset.d, k.inset.x, k.inset.y, 8) }
+  s += `<rect class="box" x="${f[0]}" y="${f[1]}" width="${f[2] - f[0]}" height="${f[3] - f[1]}"/><path class="lead" d="M${f[0]},${f[3]}L${b.x + b.w},${b.y}"/><rect x="${b.x}" y="${b.y}" width="${b.w}" height="${b.h}" fill="#fff"/><path class="land" d="${m.insetLand}"/>${ins}<rect class="box" x="${b.x + .5}" y="${b.y}" width="${b.w}" height="${b.h}"/><text x="${b.x}" y="${b.y + b.h + 18}">Eastern Caribbean, enlarged</text></svg>`;
+  $('region').innerHTML = s;
+  const go = (ev) => { const n = +ev.target.dataset?.n; if (by.has(n)) select(n, true) };
+  $('region').onclick = go;
+}
+let hits = null; // countries matching the current search or pill, or null when nothing is filtered
+function paint() {
+  document.querySelectorAll('#region .c').forEach((el) => { const n = +el.dataset.n, e = by.get(n); el.setAttribute('class', 'c' + (e ? ' pub' : '') + (hits && !hits.has(n) ? ' dim' : '') + (cur?.n === n ? ' cur' : '')); });
+}
+
+// Natural Earth projection, matching world.json
+function proj(lon, lat) { const l = (((lon + (WORLDMAP.rot || 0)) % 360 + 540) % 360 - 180) * Math.PI / 180, p = lat * Math.PI / 180, a = p * p, b = a * a, s = WORLDMAP.s;
+  return [1000 + s * l * (0.8707 - 0.131979 * a + b * (-0.013791 + b * (0.003971 * a - 0.001529 * b))), 520 - s * p * (1.007226 + a * (0.015085 + b * (-0.044475 + 0.028874 * a - 0.005916 * b)))] }
+function routeMap(play) {
+  const e = cur, box = $('rmap'); if (!box || !e.routes) return;
+  // routes that cross the Pacific need a map centred on the Americas
+  const f = e.routes.some((r) => r.lon - e.hub.lon > 180) ? 'world-pacific.json' : 'world.json'; WORLDMAP = WORLDS[f];
+  if (!WORLDMAP) { load(f).then((m) => { WORLDS[f] = m; if (cur === e) routeMap(play) }).catch(() => {}); return }
+  const [hx, hy] = proj(e.hub.lon, e.hub.lat), P = e.routes.map((r) => { const [x, y] = proj(r.lon, r.lat); return { ...r, x, y, dist: Math.hypot(x - hx, y - hy) } });
+  const W = box.clientWidth, small = innerWidth < 641, xs = [hx, ...P.map((p) => p.x)], ys = [hy, ...P.map((p) => p.y)];
+  let x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
+  const px = Math.max(30, (x1 - x0) * (small ? .16 : .1)), py = Math.max(24, (y1 - y0) * .07); x0 -= px; x1 += px; y0 -= py * 1.3; y1 += py;
+  let w = x1 - x0, h = y1 - y0; const ratio = small ? 1.25 : 1.8;
+  if (w / h < ratio) { const nw = h * ratio; x0 -= (nw - w) / 2; w = nw } else { const nh = w / ratio; y0 -= (nh - h) / 2; h = nh }
+  const k = w / W, order = [...P].sort((a, b) => REGS.indexOf(a.region) - REGS.indexOf(b.region) || a.dist - b.dist);
+  // labels: farthest first, skipped when they would collide
+  const used = P.map((p) => [p.x - 4 * k, p.y - 4 * k, p.x + 4 * k, p.y + 4 * k]), lab = new Map(), fs = 12.5 * k;
+  [...P].sort((a, b) => b.dist - a.dist).forEach((p) => { const tw = p.city.length * fs * .58;
+    for (const side of p.x >= hx ? [1, -1] : [-1, 1]) { const r = side > 0 ? [p.x + 8 * k, p.y - fs * .6, p.x + 8 * k + tw, p.y + fs * .6] : [p.x - 8 * k - tw, p.y - fs * .6, p.x - 8 * k, p.y + fs * .6];
+      if (r[0] < x0 + 4 * k || r[2] > x0 + w - 4 * k || used.some((u) => u !== r && r[0] < u[2] && r[2] > u[0] && r[1] < u[3] && r[3] > u[1])) continue; used.push(r); lab.set(p.city, side); return } });
+  let arcs = '', dots = '', labs = '';
+  order.forEach((p, i) => { const d = (i * 1.9 / order.length).toFixed(2), id = slug(p.city), side = lab.get(p.city) || (p.x >= hx ? 1 : -1);
+    arcs += `<path class="arc" pathLength="1" data-c="${id}" style="--d:${d}s" d="M${hx},${hy}Q${(p.x + hx) / 2},${(p.y + hy) / 2 - p.dist * .2} ${p.x},${p.y}"/>`;
+    dots += `<circle class="dot2 ${p.seasonal ? 's' : ''}" data-c="${id}" style="--d:${d}s" cx="${p.x}" cy="${p.y}" r="${3 * k}"/>`;
+    labs += `<text class="lab" data-c="${id}" style="--d:${d}s;${lab.has(p.city) ? '' : 'display:none'}" data-hidden="${lab.has(p.city) ? '' : 1}" x="${p.x + side * 8 * k}" y="${p.y + fs * .35}" font-size="${fs}" stroke-width="${4 * k}" text-anchor="${side > 0 ? 'start' : 'end'}">${esc(p.city)}</text>` });
+  box.innerHTML = `<svg viewBox="${x0} ${y0} ${w} ${h}" role="img" aria-label="Nonstop routes from ${esc(e.hub.city)} to ${P.length} cities"><path class="land" d="${WORLDMAP.land}"/><path class="home" d="${WORLDMAP.c[e.n] || ''}"/>${arcs}${dots}<circle class="hub" cx="${hx}" cy="${hy}" r="${5 * k}"/>${labs}</svg>`;
+
+}
+function bars(t) { const mx = Math.max(...t.items.map((x) => x[1] || 0)); return `<ul class="bars">${t.items.map(([l, v, d]) => `<li><span>${esc(l)}</span><i style="width:${v ? v / mx * 100 : 0}%"></i><span class="num">${esc(d)}</span></li>`).join('')}</ul>` }
+function file(e) {
+  const tot = cities(e), regs = REGS.map((r) => [r, inReg(e, r)]).filter((x) => x[1]);
+  const inWords = regs.map(([r, n]) => `${n} in ${/Caribbean/.test(r) ? 'Latin America & the Caribbean' : r === 'Middle East' ? 'the Middle East' : r}`).join(', ').replace(/, (?=[^,]*$)/, ' and ');
+  $('fintech').innerHTML = `<section class="fintech"><h2>Fintech in ${esc(/^(Bahamas|Dominican Republic)$/.test(e.country) ? 'the ' + e.country : e.country)}</h2>
+    <ul class="fin">${e.fintech.map(([k, n, t]) => `<li class="${k === 'Gaps' ? 'gap' : ''}"><span class="k">${k === 'Gaps' ? 'What is missing' : esc(k)}</span><h3>${esc(n)}</h3><p>${esc(t)}</p></li>`).join('')}</ul>
+    <div class="why"><div><h3>What sets it apart</h3><p class="big">${esc(e.different)}</p></div><div><h3>How tightly regulated</h3><div class="meter"><i style="width:${e.regulation.frac * 100}%"></i></div><p class="s"><b style="font-weight:600">${esc(e.regulation.label)}, our read.</b> ${esc(e.regulation.text)}</p></div></div></section>`;
+  $('file').innerHTML = `<section class="context"><h2>The rest of the picture</h2>
+    <div class="stats"><div><b class="num">${esc(e.population[0])}</b><small>people (${esc(e.population[1])})</small></div><div><b class="num">${esc(e.gdp[0])}</b><small>GDP per person (${esc(e.gdp[1])})</small></div><div><b class="num">${e.internetPct.toFixed(1)}%</b><small>online${e.n === 7 ? ' in 2023' : ''}, against ${LAC}% for the region</small></div></div>
+    <div class="three">
+      <div><span class="mute">What it sells</span><h3>${esc(e.headline.exports)}</h3>${bars(e.exports)}<p class="note">${esc(e.exports.total)} in total. ${esc(e.exports.note || '')}</p></div>
+      <div><span class="mute">What it buys</span><h3>${esc(e.headline.imports)}</h3>${bars(e.imports)}<p class="note">${esc(e.imports.total)} in total. ${esc(e.imports.note || '')} ${esc(e.balance || '')}.</p></div>
+      <div><span class="mute">Politics and business</span><h3>${esc(e.headline.politics)}</h3><p class="s">${esc(e.stability)}</p><p class="s">${esc(e.business)}</p></div>
+    </div>
+    <div class="fly"><div class="rmap" id="rmap"></div><div><span class="mute">Direct flights</span><h3>${tot} cities, nonstop from ${esc(e.hub.city)}</h3><p>${esc(inWords)}.</p><p class="mute">${(e.airport || []).filter(([b]) => b !== '0').map(([b, t]) => `${esc(b)} ${esc(t)}`).join('; ')}.</p></div></div>
+    <ol class="take" aria-label="Three takeaways">${e.takeaways.map((t) => `<li>${esc(t)}</li>`).join('')}</ol>
+    <p class="src">Sources: ${e.sources.map(([t, u]) => u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>` : esc(t)).join(', ')}.</p></section>`;
+  routeMap(false);
+}
+function select(n, play) {
+  const e = by.get(n); if (!e) return; const again = cur === e; cur = e;
+  document.documentElement.style.setProperty('--ep', e.accent); document.documentElement.style.setProperty('--ep-text', readable(e.accent));
+  $('name').textContent = e.country; $('pill').textContent = `DAY ${two(n)} / 33`;
+  const v = $('vid'); if (!again) { v.src = e.video; v.poster = e.thumb; file(e) }
+  const i = EP.indexOf(e); const was = document.activeElement; $('prev').disabled = !i; $('next').disabled = i === EP.length - 1;
+  if (was === $('next') && $('next').disabled) $('prev').focus(); if (was === $('prev') && $('prev').disabled) $('next').focus();
+  v.setAttribute('aria-label', 'Film: ' + e.country); if (play) $('now').textContent = 'Now showing ' + e.country;
+  ladder(); list(); try { history.replaceState(null, '', '#' + slug(e.country)) } catch {}
+  if (play) { v.play().catch(() => {}); document.querySelector('.stage').scrollIntoView({ block: 'start' }) }
+}
+function list() {
+  const a = document.activeElement, key = a?.closest?.('#list') && a.dataset.n ? `#list [data-n="${a.dataset.n}"]` : a?.closest?.('#quick') ? `#quick [data-i="${a.dataset.i}"]` : null;
+  drawList();
+  if (key) document.querySelector(key)?.focus({ preventScroll: true });
+}
+function drawList() {
+  const q = norm($('q').value.trim()), Q = quick == null ? null : QUICK[quick], on = q || Q, s = $('sort').value;
+  const words = q.split(/\s+/).filter(Boolean);
+  let L = ALL.map((a) => ({ ...a, e: by.get(a.n) }));
+  if (on) L = L.filter(({ e, name }) => e ? (!Q || Q[1](e)) && words.every((w) => e.hay.includes(w)) : !Q && norm(name).includes(q));
+  if (s !== 'rank') { const val = (x) => x.e ? (s === 'gdp' ? x.e.gdpValue : s === 'reg' ? x.e.regulation.frac : cities(x.e)) ?? -1 : -2; L.sort((a, b) => val(b) - val(a) || a.n - b.n) }
+  const today = Date.now();
+  $('list').innerHTML = L.map(({ n, name, pct, e }) => e
+    ? `<button type="button" class="card ${cur === e ? 'cur' : ''}" ${cur === e ? 'aria-current="true"' : ''} data-n="${n}" style="--c:${e.accent}"><img src="${e.thumb}" alt="" width="640" height="360"><span class="meta"><b>${n}. ${short(name)}</b></span></button>`
+    : `<div class="card soon"><div class="ph num">${n}</div><span class="meta"><b>${short(name)}</b><small>${START + (n - 1) * 864e5 + 864e5 < today ? 'film not added yet' : day(n)}</small></span></div>`).join('');
+  const now = $('list').querySelector('.cur'); if (now) $('list').scrollLeft = Math.max(0, now.offsetLeft - $('list').offsetLeft - ($('list').clientWidth - now.clientWidth) / 2);
+  hits = on ? new Set(L.filter((x) => x.e).map((x) => x.n)) : null; paint();
+  const films = L.filter((x) => x.e).length;
+  $('say').textContent = on ? (films ? `Found in ${films} of ${EP.length} ${EP.length === 1 ? 'film' : 'films'}.` : `None of the ${EP.length === 1 ? 'films so far mention' : EP.length + ' films mention'} that yet. Try a city, a company or a product.`) : 'Search everything said in the films, or pick a filter.';
+  $('quick').innerHTML = QUICK.map((x, i) => `<button type="button" data-i="${i}" aria-pressed="${quick === i}">${x[0]}</button>`).join('');
+}
+async function boot() {
+  ladder();
+  let d; try { d = await load('episodes.json') } catch { $('name').textContent = 'The films could not load. Refresh to try again.'; return }
+  EP = d.episodes.sort((a, b) => a.n - b.n); EP.forEach((e) => { e.hay = norm(facts(e).join(' ')); by.set(e.n, e) });
+  $('updated').textContent = 'Updated: ' + new Date(d.updated + 'T00:00:00Z').toLocaleDateString('en-GB', { month: 'short', year: 'numeric', timeZone: 'UTC' });
+  const s = store.get('latam-auto'); if (s) $('auto').checked = s === '1'; $('auto').onchange = () => store.set('latam-auto', $('auto').checked ? '1' : '0');
+  const step = (k, p) => { const e = EP[EP.indexOf(cur) + k]; if (e) select(e.n, p) };
+  $('prev').onclick = () => step(-1, true); $('next').onclick = () => step(1, true); $('vid').onended = () => { if ($('auto').checked) step(1, true) };
+  $('ladder').onclick = $('list').onclick = (ev) => { const b = ev.target.closest('[data-n]'); if (b) select(+b.dataset.n, true) };
+  $('q').oninput = list; $('sort').onchange = list; $('quick').onclick = (ev) => { const b = ev.target.closest('button'); if (b) { quick = quick === +b.dataset.i ? null : +b.dataset.i; list() } };
+  const h = location.hash.slice(1); select((EP.find((e) => slug(e.country) === h) || EP[EP.length - 1]).n);
+  load('region.json').then((m) => { REG = m; regionMap(); paint() }).catch(() => { $('region').textContent = 'The map could not load.' });
+  let W = innerWidth; addEventListener('resize', () => { if (innerWidth !== W) { W = innerWidth; routeMap(false) } });
+}
+boot();
+</script>
+</body>
+</html>
