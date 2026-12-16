@@ -1,4 +1,7 @@
-import { chromium } from 'playwright';
+import { createRequire } from 'module';
+const req = createRequire(import.meta.url);
+let pw; try { pw = req('playwright'); } catch { pw = req('/opt/node-tools/node_modules/playwright'); }
+const { chromium } = pw; process.env.PLAYWRIGHT_BROWSERS_PATH ||= '/opt/pw-browsers';
 const b = await chromium.launch(), p = await b.newPage(); const bad = [];
 p.on('response', (r) => r.status() >= 400 && bad.push(r.status() + ' ' + r.url()));
 await p.goto('https://kettypoinen.github.io/discover-latam/', { waitUntil: 'networkidle' }); await p.waitForTimeout(2000);
