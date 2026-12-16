@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "episodes": [
   {
    "n": 1,
@@ -4122,6 +4122,602 @@
     "robo": {
      "s": "y",
      "t": "Warren, Magnetis"
+    }
+   }
+  },
+  {
+   "n": 10,
+   "country": "Mexico",
+   "internetPct": 83.1,
+   "accent": "#006847",
+   "population": [
+    "130.9M",
+    "World Bank, 2024"
+   ],
+   "gdp": [
+    "$14,186",
+    "World Bank, 2024"
+   ],
+   "gdpValue": 14186,
+   "headline": {
+    "exports": "Factories far beyond cars",
+    "imports": "Parts in, finished goods out",
+    "fintech": "Transfers lead the way",
+    "politics": "A popular president, a strong majority"
+   },
+   "exports": {
+    "total": "$664.8B",
+    "note": "Goods, 2025, a record. Manufactures other than cars rose 17.3%; cars and parts fell 4.2% and oil fell 26.4%.",
+    "items": [
+     [
+      "Other manufactures",
+      423.0,
+      "$423.0B"
+     ],
+     [
+      "Cars and parts",
+      185.8,
+      "$185.8B"
+     ],
+     [
+      "Oil",
+      21.2,
+      "$21.2B"
+     ],
+     [
+      "Farm and fishing",
+      21.0,
+      "$21.0B"
+     ],
+     [
+      "Mining",
+      13.8,
+      "$13.8B"
+     ]
+    ]
+   },
+   "imports": {
+    "total": "$664.1B",
+    "note": "Goods, 2025. Intermediate goods, mostly parts and inputs for factories, were 76.8% of the total.",
+    "items": [
+     [
+      "Intermediate goods",
+      509.8,
+      "$509.8B"
+     ],
+     [
+      "Consumer goods",
+      98.0,
+      "$98.0B"
+     ],
+     [
+      "Capital goods",
+      56.2,
+      "$56.2B"
+     ]
+    ]
+   },
+   "trade": "surplus",
+   "balance": "$0.77B goods trade surplus in 2025, after an $18.5B deficit in 2024",
+   "fintech": [
+    [
+     "Instant payments",
+     "SPEI",
+     "The central bank’s transfer system: 7.3 billion transfers between end users in 2025, up from 2.0 billion in 2021. About 81% of people over 15 used it in late 2025."
+    ],
+    [
+     "Digital bank",
+     "Nu México",
+     "16.6M customers in Q3 2026, 17% of adults. Licensed in April 2025, it began operating as a bank in August 2026."
+    ],
+    [
+     "Wallets",
+     "Mercado Pago, Spin by OXXO",
+     "Mercado Pago had 18M monthly users in Mexico and Spin 11.7M active users in Q3 2026."
+    ],
+    [
+     "New bank",
+     "Revolut",
+     "Opened as a full bank in January 2026 and reached 1M customers in September."
+    ],
+    [
+     "Gaps",
+     "QR payments, robo-advisers",
+     "CoDi had 23.2M validated accounts in July 2026 against a 37M goal. There is no robo-adviser licence; Fintual and GBM work as investment advisers."
+    ]
+   ],
+   "different": "Mexico’s instant transfers run on the central bank’s own system, SPEI, and wallets and neobanks compete on top of it rather than building their own rails.",
+   "regulation": {
+    "frac": 0.7,
+    "label": "7 out of 10",
+    "text": "The CNBV licenses banks and fintechs under the 2018 Fintech Law; Banxico runs SPEI and in June 2026 ordered banks to make transfers in their apps simpler and alike."
+   },
+   "stability": "Claudia Sheinbaum took office on 1 October 2024 after winning 59.8% of the vote; her coalition won 364 of 500 seats in the lower house. 64% approved of her in November 2026 (AtlasIntel for Bloomberg). US tariffs and organised crime are the main worries.",
+   "business": "World Bank B-READY 2024: regulatory framework 75.1, public services 76.8, operational efficiency 61.7; financial services, its best topic, 84.3.",
+   "hub": {
+    "city": "Mexico City",
+    "airport": "Mexico City, Benito Juárez (MEX)",
+    "lon": -99.07,
+    "lat": 19.44
+   },
+   "airport": [
+    [
+     "44.6M",
+     "passengers in 2025, down 2.7%"
+    ],
+    [
+     "46",
+     "domestic cities also served (August 2026)"
+    ]
+   ],
+   "flightsNote": "Cities as counted in the film, from the airport’s Wikipedia table in December 2026; routes due to start in 2027 are left out.",
+   "routes": [
+    {
+     "city": "Austin",
+     "lon": -97.67,
+     "lat": 30.19,
+     "region": "North America"
+    },
+    {
+     "city": "Boston",
+     "lon": -71.01,
+     "lat": 42.36,
+     "region": "North America"
+    },
+    {
+     "city": "Chicago",
+     "lon": -87.9,
+     "lat": 41.98,
+     "region": "North America"
+    },
+    {
+     "city": "Dallas/Fort Worth",
+     "lon": -97.04,
+     "lat": 32.9,
+     "region": "North America"
+    },
+    {
+     "city": "Denver",
+     "lon": -104.67,
+     "lat": 39.86,
+     "region": "North America"
+    },
+    {
+     "city": "Houston",
+     "lon": -95.34,
+     "lat": 29.98,
+     "region": "North America"
+    },
+    {
+     "city": "Las Vegas",
+     "lon": -115.15,
+     "lat": 36.08,
+     "region": "North America"
+    },
+    {
+     "city": "Los Angeles",
+     "lon": -118.41,
+     "lat": 33.94,
+     "region": "North America"
+    },
+    {
+     "city": "Miami",
+     "lon": -80.29,
+     "lat": 25.8,
+     "region": "North America"
+    },
+    {
+     "city": "Montréal",
+     "lon": -73.74,
+     "lat": 45.47,
+     "region": "North America"
+    },
+    {
+     "city": "New York",
+     "lon": -73.78,
+     "lat": 40.64,
+     "region": "North America"
+    },
+    {
+     "city": "Orlando",
+     "lon": -81.31,
+     "lat": 28.43,
+     "region": "North America"
+    },
+    {
+     "city": "Philadelphia",
+     "lon": -75.24,
+     "lat": 39.87,
+     "region": "North America"
+    },
+    {
+     "city": "Phoenix",
+     "lon": -112.01,
+     "lat": 33.43,
+     "region": "North America"
+    },
+    {
+     "city": "San Antonio",
+     "lon": -98.47,
+     "lat": 29.53,
+     "region": "North America"
+    },
+    {
+     "city": "San Francisco",
+     "lon": -122.38,
+     "lat": 37.62,
+     "region": "North America"
+    },
+    {
+     "city": "Seattle",
+     "lon": -122.31,
+     "lat": 47.45,
+     "region": "North America"
+    },
+    {
+     "city": "Tampa",
+     "lon": -82.53,
+     "lat": 27.98,
+     "region": "North America"
+    },
+    {
+     "city": "Toronto",
+     "lon": -79.63,
+     "lat": 43.68,
+     "region": "North America"
+    },
+    {
+     "city": "Vancouver",
+     "lon": -123.18,
+     "lat": 49.19,
+     "region": "North America"
+    },
+    {
+     "city": "Washington",
+     "lon": -77.46,
+     "lat": 38.94,
+     "region": "North America"
+    },
+    {
+     "city": "Raleigh/Durham",
+     "lon": -78.79,
+     "lat": 35.88,
+     "region": "North America"
+    },
+    {
+     "city": "Charlotte",
+     "lon": -80.94,
+     "lat": 35.21,
+     "region": "North America"
+    },
+    {
+     "city": "Atlanta",
+     "lon": -84.43,
+     "lat": 33.64,
+     "region": "North America"
+    },
+    {
+     "city": "Detroit",
+     "lon": -83.35,
+     "lat": 42.21,
+     "region": "North America"
+    },
+    {
+     "city": "Minneapolis",
+     "lon": -93.22,
+     "lat": 44.88,
+     "region": "North America"
+    },
+    {
+     "city": "Salt Lake City",
+     "lon": -111.98,
+     "lat": 40.79,
+     "region": "North America"
+    },
+    {
+     "city": "Calgary",
+     "lon": -114.01,
+     "lat": 51.13,
+     "region": "North America"
+    },
+    {
+     "city": "Oakland",
+     "lon": -122.22,
+     "lat": 37.72,
+     "region": "North America"
+    },
+    {
+     "city": "Sacramento",
+     "lon": -121.59,
+     "lat": 38.7,
+     "region": "North America"
+    },
+    {
+     "city": "Bogotá",
+     "lon": -74.15,
+     "lat": 4.7,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Buenos Aires",
+     "lon": -58.54,
+     "lat": -34.82,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Cali",
+     "lon": -76.38,
+     "lat": 3.54,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Cartagena",
+     "lon": -75.51,
+     "lat": 10.44,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Guatemala City",
+     "lon": -90.53,
+     "lat": 14.58,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Havana",
+     "lon": -82.41,
+     "lat": 22.99,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Lima",
+     "lon": -77.11,
+     "lat": -12.02,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Medellín",
+     "lon": -75.42,
+     "lat": 6.16,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Panama City",
+     "lon": -79.38,
+     "lat": 9.07,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Punta Cana",
+     "lon": -68.36,
+     "lat": 18.57,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Quito",
+     "lon": -78.36,
+     "lat": -0.13,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "San José",
+     "lon": -84.21,
+     "lat": 9.99,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "San Salvador",
+     "lon": -89.06,
+     "lat": 13.44,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Santiago de Chile",
+     "lon": -70.79,
+     "lat": -33.39,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Santo Domingo",
+     "lon": -69.67,
+     "lat": 18.43,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "São Paulo",
+     "lon": -46.47,
+     "lat": -23.43,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Managua",
+     "lon": -86.17,
+     "lat": 12.14,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "San Pedro Sula",
+     "lon": -87.92,
+     "lat": 15.45,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Tegucigalpa",
+     "lon": -87.62,
+     "lat": 14.38,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Amsterdam",
+     "lon": 4.76,
+     "lat": 52.31,
+     "region": "Europe"
+    },
+    {
+     "city": "Barcelona",
+     "lon": 2.08,
+     "lat": 41.3,
+     "region": "Europe"
+    },
+    {
+     "city": "London",
+     "lon": -0.45,
+     "lat": 51.47,
+     "region": "Europe"
+    },
+    {
+     "city": "Madrid",
+     "lon": -3.57,
+     "lat": 40.47,
+     "region": "Europe"
+    },
+    {
+     "city": "Paris",
+     "lon": 2.55,
+     "lat": 49.01,
+     "region": "Europe"
+    },
+    {
+     "city": "Rome",
+     "lon": 12.24,
+     "lat": 41.8,
+     "region": "Europe"
+    },
+    {
+     "city": "Frankfurt",
+     "lon": 8.57,
+     "lat": 50.03,
+     "region": "Europe"
+    },
+    {
+     "city": "Munich",
+     "lon": 11.79,
+     "lat": 48.35,
+     "region": "Europe"
+    },
+    {
+     "city": "Istanbul",
+     "lon": 28.75,
+     "lat": 41.26,
+     "region": "Europe"
+    },
+    {
+     "city": "Seoul",
+     "lon": 126.45,
+     "lat": 37.46,
+     "region": "Asia"
+    },
+    {
+     "city": "Tokyo",
+     "lon": 140.39,
+     "lat": 35.77,
+     "region": "Asia"
+    },
+    {
+     "city": "Shenzhen",
+     "lon": 113.81,
+     "lat": 22.64,
+     "region": "Asia"
+    },
+    {
+     "city": "Beijing",
+     "lon": 116.6,
+     "lat": 40.08,
+     "region": "Asia"
+    },
+    {
+     "city": "Dubai",
+     "lon": 55.36,
+     "lat": 25.25,
+     "region": "Middle East"
+    }
+   ],
+   "takeaways": [
+    "7.3B SPEI transfers in 2025, run by Banxico and used by 81% of adults.",
+    "16.6M customers at Nu México, a licensed bank since August 2026.",
+    "$664.8B of goods sold in 2025, a record, with a small trade surplus."
+   ],
+   "sources": [
+    [
+     "World Bank WDI 2024"
+    ],
+    [
+     "World Bank / ITU 2024"
+    ],
+    [
+     "Banco de México 2025",
+     "https://www.banxico.org.mx/publicaciones-y-prensa/informe-anual-sobre-las-infraestructuras-de-los-me/%7BDF8FE964-F97C-1B2D-777B-B026EF74C9CF%7D.pdf"
+    ],
+    [
+     "INEGI, trade balance, January 2026",
+     "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/comext_o/balcom_o2026_01.pdf"
+    ],
+    [
+     "Nu México, 16.6M customers",
+     "https://elceo.com/negocios/nu-suma-16-6-millones-de-clientes-en-mexico-ley-de-economia-digital-impulsaria-su-crecimiento/"
+    ],
+    [
+     "Nu, starts as a bank",
+     "https://thepaypers.com/fintech/news/nu-mexico-to-begin-operating-as-a-bank-from-6-august"
+    ],
+    [
+     "Revolut, 1M customers",
+     "https://expansion.mx/economia/2026/09/21/revolut-alcanza-un-millon-de-clientes-en-mexico"
+    ],
+    [
+     "Mercado Pago, Q3 2026",
+     "https://dplnews.com/mercado-libre-ingresos-usuarios-fintech/"
+    ],
+    [
+     "FEMSA, Q3 2026 (Spin)",
+     "https://www.sec.gov/Archives/edgar/data/0001061736/000110465926119381/tm2628435d1_ex99-1.htm"
+    ],
+    [
+     "Expansión, CoDi and DiMo",
+     "https://expansion.mx/economia/2026/09/29/mexico-quiere-emular-a-brasil-y-masificar-en-un-ano-los-pagos-digitales"
+    ],
+    [
+     "El Financiero, Banxico payment rules",
+     "https://www.elfinanciero.com.mx/economia/2026/06/18/banxico-publica-nuevas-reglas-para-pagos-digitales-como-te-afectan-y-que-cambia-en-tus-transferencias/"
+    ],
+    [
+     "ENIF 2024",
+     "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/enif/ENIF2024_CP.pdf"
+    ],
+    [
+     "Bloomberg, Sheinbaum approval",
+     "https://news.bgov.com/international-trade/sheinbaum-approval-hits-one-year-high-amid-tensions-with-us"
+    ],
+    [
+     "AméricaEconomía, B-READY",
+     "https://americaeconomia.com/en/node/289491"
+    ],
+    [
+     "Wikipedia (MEX)",
+     "https://en.wikipedia.org/wiki/Mexico_City_International_Airport"
+    ],
+    [
+     "AICM, 2025 passengers",
+     "https://www.milenio.com/negocios/el-aicm-tuvo-baja-actividad-de-vuelos-en-2025"
+    ]
+   ],
+   "video": "videos/day10.mp4",
+   "thumb": "thumbs/day10.jpg",
+   "grid": {
+    "bank": {
+     "s": "y",
+     "t": "Nu, Revolut"
+    },
+    "rail": {
+     "s": "y",
+     "t": "SPEI"
+    },
+    "wallet": {
+     "s": "y",
+     "t": "Mercado Pago, Spin"
+    },
+    "robo": {
+     "s": "p",
+     "t": "Fintual, GBM"
     }
    }
   }
