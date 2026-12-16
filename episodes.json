@@ -580,27 +580,27 @@
     "items": [
      [
       "Refined petroleum",
-      173.0,
+      173,
       "$173M"
      ],
      [
       "Stamps and banknotes",
-      137.0,
+      137,
       "$137M"
      ],
      [
       "Dredgers",
-      88.0,
+      88,
       "$88M"
      ],
      [
       "Frozen rock lobster",
-      61.0,
+      61,
       "$61M"
      ],
      [
       "Polystyrene",
-      39.0,
+      39,
       "$39M"
      ]
     ]
@@ -611,27 +611,27 @@
     "items": [
      [
       "Refined petroleum",
-      600.0,
+      600,
       "$600M"
      ],
      [
       "Precious jewellery",
-      64.0,
+      64,
       "$64M"
      ],
      [
       "Cars",
-      52.0,
+      52,
       "$52M"
      ],
      [
       "Bread and baked goods",
-      47.0,
+      47,
       "$47M"
      ],
      [
       "Food preparations",
-      43.0,
+      43,
       "$43M"
      ]
     ]
@@ -978,7 +978,7 @@
   {
    "n": 3,
    "country": "Uruguay",
-   "internetPct": 92.0,
+   "internetPct": 92,
    "accent": "#0038A8",
    "population": [
     "3.39M",
@@ -1042,27 +1042,27 @@
     "items": [
      [
       "Machinery",
-      20.0,
+      20,
       "20%"
      ],
      [
       "Vehicles",
-      17.0,
+      17,
       "17%"
      ],
      [
       "Chemicals",
-      16.0,
+      16,
       "16%"
      ],
      [
       "Wood, paper, plastics",
-      10.0,
+      10,
       "10%"
      ],
      [
       "Other manufactures",
-      7.0,
+      7,
       "7%"
      ]
     ]
@@ -1329,7 +1329,7 @@
   {
    "n": 4,
    "country": "Dominican Republic",
-   "internetPct": 91.0,
+   "internetPct": 91,
    "accent": "#CE1126",
    "population": [
     "11.43M",
@@ -1592,7 +1592,7 @@
     },
     {
      "city": "San Juan",
-     "lon": -66.0,
+     "lon": -66,
      "lat": 18.44,
      "region": "Latin America & Caribbean"
     },
@@ -1604,7 +1604,7 @@
     },
     {
      "city": "Martinique",
-     "lon": -61.0,
+     "lon": -61,
      "lat": 14.59,
      "region": "Latin America & Caribbean"
     },
@@ -1834,27 +1834,27 @@
     "items": [
      [
       "Alumina",
-      563.0,
+      563,
       "$563M"
      ],
      [
       "Fuels and oils",
-      450.0,
+      450,
       "$450M"
      ],
      [
       "Rum and other drinks",
-      174.0,
+      174,
       "$174M"
      ],
      [
       "Bauxite and ores",
-      71.0,
+      71,
       "$71M"
      ],
      [
       "Food preparations",
-      60.0,
+      60,
       "$60M"
      ]
     ]
@@ -1865,27 +1865,27 @@
     "items": [
      [
       "Fuels and oils",
-      1750.0,
+      1750,
       "$1.75B"
      ],
      [
       "Vehicles",
-      684.0,
+      684,
       "$684M"
      ],
      [
       "Machinery",
-      595.0,
+      595,
       "$595M"
      ],
      [
       "Electrical equipment",
-      395.0,
+      395,
       "$395M"
      ],
      [
       "Plastics",
-      265.0,
+      265,
       "$265M"
      ]
     ]
@@ -2377,7 +2377,7 @@
      ],
      [
       "Pickup trucks",
-      5.0,
+      5,
       "$5.0B"
      ],
      [
@@ -2418,7 +2418,7 @@
      ],
      [
       "Consumer goods",
-      15.0,
+      15,
       "15.0%"
      ],
      [
@@ -2835,17 +2835,17 @@
     "items": [
      [
       "Gold",
-      1870.0,
+      1870,
       "$1.87B"
      ],
      [
       "Refined petroleum",
-      109.0,
+      109,
       "$109M"
      ],
      [
       "Rough wood",
-      67.0,
+      67,
       "$67.0M"
      ],
      [
@@ -2866,12 +2866,12 @@
     "items": [
      [
       "Refined petroleum",
-      160.0,
+      160,
       "$160M"
      ],
      [
       "Special-purpose ships",
-      147.0,
+      147,
       "$147M"
      ],
      [
@@ -3119,27 +3119,27 @@
     "items": [
      [
       "Medical devices",
-      31.0,
+      31,
       "31%"
      ],
      [
       "Business services",
-      25.0,
+      25,
       "25%"
      ],
      [
       "IT and telecom",
-      8.0,
+      8,
       "8%"
      ],
      [
       "Pineapple",
-      4.0,
+      4,
       "4%"
      ],
      [
       "Bananas",
-      3.0,
+      3,
       "3%"
      ]
     ]
@@ -4151,7 +4151,7 @@
     "items": [
      [
       "Other manufactures",
-      423.0,
+      423,
       "$423.0B"
      ],
      [
@@ -4166,7 +4166,7 @@
      ],
      [
       "Farm and fishing",
-      21.0,
+      21,
       "$21.0B"
      ],
      [
@@ -4187,7 +4187,7 @@
      ],
      [
       "Consumer goods",
-      98.0,
+      98,
       "$98.0B"
      ],
      [
