@@ -1,9 +1,10 @@
 #!/usr/bin/env bash
-# Builds the work folder for the film template: bash film/setup.sh [/path/to/repo] [/path/to/workdir]
+# Builds the work folder (set REEL=/path/to/render-scripts if the motion-reel skill is not installed) for the film template: bash film/setup.sh [/path/to/repo] [/path/to/workdir]
 # Afterwards: cd WORK && node build.mjs N && node lint.mjs cNN && bash render.sh N
 set -e
 R=$(cd "${1:-$(dirname "$0")/..}" && pwd); W=${2:-/home/user/dias}
-SK=$(dirname "$(find / -path '*motion-reel/scripts/render.mjs' -not -path '/proc/*' 2>/dev/null | head -1)")
+# render scripts: $REEL (a folder holding render.mjs, sfx.mjs, mix.mjs, pw.mjs) or the installed motion-reel skill
+SK=${REEL:-$(dirname "$(find / -path '*motion-reel/scripts/render.mjs' -not -path '/proc/*' 2>/dev/null | head -1)")}
 [ -f "$SK/render.mjs" ] || { echo "motion-reel skill scripts not found"; exit 1; }
 mkdir -p "$W" && cd "$W"
 ln -sfn "$R/film" tpl
