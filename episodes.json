@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "episodes": [
   {
    "n": 1,
@@ -4718,6 +4718,335 @@
     "robo": {
      "s": "p",
      "t": "Fintual, GBM"
+    }
+   }
+  },
+  {
+   "n": 11,
+   "country": "Guyana",
+   "internetPct": 83,
+   "accent": "#009E49",
+   "population": [
+    "831,087",
+    "World Bank, 2024"
+   ],
+   "gdp": [
+    "$29,675",
+    "World Bank, 2024"
+   ],
+   "gdpValue": 29675,
+   "headline": {
+    "exports": "An oil economy",
+    "imports": "An oil ship tops the bill",
+    "fintech": "Mobile money first, rails next",
+    "politics": "A big win, an old border row"
+   },
+   "exports": {
+    "total": "$20.14B",
+    "note": "Goods, 2025. Crude oil alone earned $17.80B; output reached 900,000 barrels a day in November 2025.",
+    "items": [
+     [
+      "Crude oil",
+      17797.2,
+      "$17.80B"
+     ],
+     [
+      "Gold",
+      1617.9,
+      "$1.62B"
+     ],
+     [
+      "Rice",
+      237.5,
+      "$238M"
+     ],
+     [
+      "Bauxite",
+      144.1,
+      "$144M"
+     ],
+     [
+      "Sugar",
+      18.1,
+      "$18M"
+     ]
+    ]
+   },
+   "imports": {
+    "total": "$10.25B",
+    "note": "Goods, 2025. Capital goods more than doubled, led by the One Guyana oil production ship.",
+    "items": [
+     [
+      "One Guyana oil ship (FPSO)",
+      2534.1,
+      "$2.53B"
+     ],
+     [
+      "Fuel and lubricants",
+      1320.9,
+      "$1.32B"
+     ],
+     [
+      "Consumer goods",
+      1284.2,
+      "$1.28B"
+     ],
+     [
+      "Other intermediate goods",
+      789.7,
+      "$790M"
+     ]
+    ]
+   },
+   "trade": "surplus",
+   "balance": "$9.88B goods trade surplus in 2025, down from $12.96B in 2024 as imports rose 50.2%",
+   "fintech": [
+    [
+     "Central bank rail",
+     "Fast Pay / GUYPAY",
+     "Fast Pay, the Bank of Guyana’s instant transfers between banks, was due on 2 June 2026; no usage figures are published. GUYPAY, announced on 3 December 2026 and modelled on India’s UPI, adds QR payments."
+    ],
+    [
+     "Mobile wallet",
+     "MMG",
+     "125,372 mobile money accounts at end-September 2025, up 60% in a year; payments worth G$7.63B, up 74.1%; 1,375 merchants accept it."
+    ],
+    [
+     "Banks",
+     "Republic Bank, GBTI, Demerara Bank",
+     "The largest banks by assets in 2025: G$426B, G$313B and G$242B. Demerara Bank launched Flopay card terminals in February 2026 and a phone app in September."
+    ],
+    [
+     "New entrants",
+     "Citibank, Crown Agents, One American",
+     "Three foreign lenders licensed in May 2026."
+    ],
+    [
+     "Gaps",
+     "No neobank, no robo-adviser",
+     "Neither was found, and virtual assets are banned by policy until rules exist."
+    ]
+   ],
+   "different": "Guyana’s digital money started with a telecom wallet, MMG, not with banks or a central-bank rail; the instant rails (Fast Pay, then UPI-style GUYPAY) are arriving only in 2026.",
+   "regulation": {
+    "frac": 0.5,
+    "label": "5 out of 10",
+    "text": "The Bank of Guyana licenses banks and payment firms under the National Payments System Act 2018, runs a fintech sandbox since 2022 and revised its payment-provider guideline in March 2025. Virtual assets are banned by policy."
+   },
+   "stability": "President Irfaan Ali was re-elected on 1 September 2025; his PPP/C won 55.3% and 36 of 65 seats. The ICJ heard the Essequibo border case with Venezuela in May 2026, and Venezuela rejects the court. World Bank political stability: −0.06 on a scale from −2.5 to +2.5 (2023).",
+   "business": "58.7 out of 100 in the 2026 Index of Economic Freedom, 99th of 184 (“mostly unfree”), up from 58.2. B-READY lists Guyana for its 2027 edition.",
+   "hub": {
+    "city": "Georgetown",
+    "airport": "Georgetown, Cheddi Jagan (GEO)",
+    "lon": -58.25,
+    "lat": 6.5
+   },
+   "airport": [
+    [
+     "973,016",
+     "passengers in 2025, up 13.6%"
+    ],
+    [
+     "16",
+     "airlines serve Guyana, up from 4 in 2020"
+    ]
+   ],
+   "flightsNote": "Cities as counted in the film, from the airport’s Wikipedia table checked against airline schedules. Amsterdam is nonstop only towards Amsterdam; British Airways to London stops in Bridgetown.",
+   "routes": [
+    {
+     "city": "New York",
+     "lon": -73.78,
+     "lat": 40.64,
+     "region": "North America"
+    },
+    {
+     "city": "Miami",
+     "lon": -80.29,
+     "lat": 25.79,
+     "region": "North America"
+    },
+    {
+     "city": "Houston",
+     "lon": -95.34,
+     "lat": 29.98,
+     "region": "North America"
+    },
+    {
+     "city": "Toronto",
+     "lon": -79.63,
+     "lat": 43.68,
+     "region": "North America"
+    },
+    {
+     "city": "Port of Spain",
+     "lon": -61.34,
+     "lat": 10.6,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Bridgetown",
+     "lon": -59.49,
+     "lat": 13.07,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Panama City",
+     "lon": -79.38,
+     "lat": 9.07,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Bogotá",
+     "lon": -74.15,
+     "lat": 4.7,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Paramaribo",
+     "lon": -55.19,
+     "lat": 5.45,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Havana",
+     "lon": -82.41,
+     "lat": 22.99,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Santo Domingo",
+     "lon": -69.67,
+     "lat": 18.43,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "St. John's",
+     "lon": -61.79,
+     "lat": 17.14,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Amsterdam",
+     "lon": 4.76,
+     "lat": 52.31,
+     "region": "Europe"
+    }
+   ],
+   "takeaways": [
+    "125,372 mobile money accounts on MMG, up 60% in the year to September 2025.",
+    "GUYPAY, a UPI-style rail with QR codes, announced in December 2026 after Fast Pay.",
+    "$17.8B of crude oil sold in 2025, out of $20.14B in goods exports."
+   ],
+   "sources": [
+    [
+     "World Bank WDI 2024"
+    ],
+    [
+     "World Bank / ITU 2024"
+    ],
+    [
+     "Bank of Guyana, Q3 2025 bulletin",
+     "https://bankofguyana.org.gy/bog3/images/research/Reports/Quarterly%20Report%20&%20Statistical%20Bulletin%20September%202025.pdf"
+    ],
+    [
+     "Bank of Guyana, Q1 2025 bulletin",
+     "https://bankofguyana.org.gy/bog3/images/research/Reports/Quarterly%20Report%20&%20Statistical%20Bulletin_March_2025.pdf"
+    ],
+    [
+     "Bank of Guyana, Annual Report 2025",
+     "https://bankofguyana.org.gy/bog3/images/research/Reports/BOG_Annual_Report_2025.pdf"
+    ],
+    [
+     "Office of the President, Fast Pay",
+     "https://op.gov.gy/fast-pay-and-upi-set-to-revolutionise-the-financial-sector-president-ali/"
+    ],
+    [
+     "DPI, GUYPAY",
+     "https://dpi.gov.gy/guyana-to-launch-guypay-as-national-digital-payment-system-pres-ali"
+    ],
+    [
+     "Kaieteur News, three banks licensed",
+     "https://kaieteurnewsonline.com/2026/05/18/three-international-banks-licensed-as-guyana-expands-financial-sector/"
+    ],
+    [
+     "Stabroek News, Flopay",
+     "https://www.stabroeknews.com/2026/02/17/news/guyana/demerara-bank-launches-flopay-digital-payment-service/"
+    ],
+    [
+     "Guyana Chronicle, Demerara Bank app",
+     "https://guyanachronicle.com/2026/09/20/demerara-bank-launches-mobile-app-for-easier-banking-access/"
+    ],
+    [
+     "Stabroek News, Republic Bank assets",
+     "https://www.stabroeknews.com/2025/11/28/business/republic-bank-reports-21-43-increase-in-asset-base/"
+    ],
+    [
+     "Guyana Times, GBTI 2025",
+     "https://guyanatimesgy.com/robust-loan-portfolio-customer-deposits-drive-gbtis-4-5b-profit-in-2025-chairman/"
+    ],
+    [
+     "Demerara Bank, Annual Report 2025",
+     "https://demerarabank.com/wp-content/uploads/2025/11/DBL_ANNUAL_REPORT_2025_For_web.pdf"
+    ],
+    [
+     "Citizens Bank, Annual Report 2025",
+     "https://citizensbankgy.com/wp-content/uploads/bsk-pdf-manager/2026/02/Citizens-Bank_Annual-Report-2025-for-web_compressed.pdf"
+    ],
+    [
+     "FIU, virtual assets risk assessment",
+     "https://fiu.gov.gy/wp-content/uploads/2024/01/Risk-Assessment-Virtual-Assets-and-VASPs.pdf"
+    ],
+    [
+     "Bank of Guyana, PSP guideline",
+     "https://bankofguyana.org.gy/bog3/images/bank_supervision/guidelines/REVISEDPSPGUIDELINE-v3.pdf"
+    ],
+    [
+     "ExxonMobil, 900,000 barrels a day",
+     "https://corporate.exxonmobil.com/locations/guyana/news-releases/11122025-daily-oil-production-hits-900000-barrels-in-guyanas-stabroek-block"
+    ],
+    [
+     "Wikipedia, 2025 election",
+     "https://en.wikipedia.org/wiki/2025_Guyanese_general_election"
+    ],
+    [
+     "Caribbean National Weekly, Essequibo",
+     "https://www.caribbeannationalweekly.com/posts/guyana-rejects-talks-with-venezuela-over-essequibo-awaits-icj-ruling"
+    ],
+    [
+     "Heritage, Index of Economic Freedom 2026",
+     "https://static.heritage.org/index/pdf/2026/2026_indexofeconomicfreedom_guyana.pdf"
+    ],
+    [
+     "Wikipedia (GEO)",
+     "https://en.wikipedia.org/wiki/Cheddi_Jagan_International_Airport"
+    ],
+    [
+     "Guyana Chronicle, CJIA passengers",
+     "https://guyanachronicle.com/2026/07/11/passenger-traffic-soars-432-at-cjia-over-five-years/"
+    ],
+    [
+     "Guyana Chronicle, airlines",
+     "https://guyanachronicle.com/2026/10/20/two-canadian-airlines-eye-direct-flights-to-guyana-minister-indar/"
+    ]
+   ],
+   "video": "videos/day11.mp4",
+   "thumb": "thumbs/day11.jpg",
+   "grid": {
+    "bank": {
+     "s": "n",
+     "t": "None"
+    },
+    "rail": {
+     "s": "p",
+     "t": "Fast Pay, GUYPAY"
+    },
+    "wallet": {
+     "s": "y",
+     "t": "MMG"
+    },
+    "robo": {
+     "s": "n",
+     "t": "None"
     }
    }
   }
