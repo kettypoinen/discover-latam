@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "episodes": [
   {
    "n": 1,
@@ -5043,6 +5043,441 @@
     "wallet": {
      "s": "y",
      "t": "MMG"
+    },
+    "robo": {
+     "s": "n",
+     "t": "None"
+    }
+   }
+  },
+  {
+   "n": 12,
+   "country": "Trinidad and Tobago",
+   "internetPct": 82.2,
+   "accent": "#DA1A35",
+   "population": [
+    "1.37M",
+    "World Bank, 2024"
+   ],
+   "gdp": [
+    "$18,733",
+    "World Bank, 2024"
+   ],
+   "gdpValue": 18733,
+   "headline": {
+    "exports": "Gas, chemicals and oil",
+    "imports": "Fuel comes back in",
+    "fintech": "Wallets licensed, rails still coming",
+    "politics": "A new government, fewer murders"
+   },
+   "exports": {
+    "total": "$11.4B",
+    "note": "Goods, 2024 (OEC). Liquefied natural gas alone earned $3.78B; OEC lists Trinidad and Tobago as the world’s largest ammonia exporter.",
+    "items": [
+     [
+      "Liquefied natural gas",
+      3780,
+      "$3.78B"
+     ],
+     [
+      "Methanol and similar",
+      1850,
+      "$1.85B"
+     ],
+     [
+      "Crude oil",
+      1600,
+      "$1.60B"
+     ],
+     [
+      "Ammonia",
+      1600,
+      "$1.60B"
+     ],
+     [
+      "Iron (DRI)",
+      667,
+      "$667M"
+     ]
+    ]
+   },
+   "imports": {
+    "total": "$7.76B",
+    "note": "Goods, 2024 (OEC). Most refined fuel, $1.14B, came from the United States.",
+    "items": [
+     [
+      "Cargo containers",
+      1540,
+      "$1.54B"
+     ],
+     [
+      "Refined petroleum",
+      1430,
+      "$1.43B"
+     ],
+     [
+      "Cars",
+      351,
+      "$351M"
+     ],
+     [
+      "Iron ore",
+      271,
+      "$271M"
+     ]
+    ]
+   },
+   "trade": "surplus",
+   "balance": "TT$16.2B visible trade surplus in 2025, up 11.0% from TT$14.6B in 2024 (Ministry of Finance)",
+   "fintech": [
+    [
+     "Central bank rail",
+     "safe-tt / UPI-style platform",
+     "The central bank runs safe-tt for large payments; the bank-owned ACH carried 21.6M transfers worth TT$191.1B in 2025. A UPI-style instant platform, agreed with NPCI International in September 2024, is still coming."
+    ],
+    [
+     "Mobile wallets",
+     "PayWise, Wam, PAYPR",
+     "E-money issuers licensed by the central bank under the E-Money Issuer Order 2020; Wam was fully registered in November 2025 and partners with Visa."
+    ],
+    [
+     "Banks",
+     "Republic, First Citizens, Scotiabank",
+     "The largest banks by assets in mid-2026: TT$135B (Republic group), TT$50B and TT$31B."
+    ],
+    [
+     "Crypto",
+     "8 sandbox firms",
+     "The Virtual Assets law passed in December 2025; 8 crypto firms may operate in the TTSEC sandbox (May 2026)."
+    ],
+    [
+     "Gaps",
+     "No neobank, no robo-adviser",
+     "Neither was found; the payments bill is still a draft and 63% of transactions were in cash (2023 survey)."
+    ]
+   ],
+   "different": "Trinidad and Tobago’s digital money runs on bank transfers through the ACH, not wallets: e-money issuers have been licensed since 2020, but cash still covers most transactions and a UPI-style instant rail is still being built.",
+   "regulation": {
+    "frac": 0.5,
+    "label": "5 out of 10",
+    "text": "The central bank licenses banks and e-money issuers (E-Money Issuer Order 2020); the TTSEC oversees securities and, since the December 2025 Virtual Assets law, crypto firms. A draft payments bill went out for comment in March 2026."
+   },
+   "stability": "Prime Minister Kamla Persad-Bissessar took office on 1 May 2025 after her UNC-led coalition won 26 of 41 seats. A state of emergency ended in September 2026; murders fell to 369 in 2025. World Bank political stability: 0.40 on a scale from −2.5 to +2.5 (2023).",
+   "business": "World Bank B-READY 2025: regulatory framework 61.2, public services 44.8, operational efficiency 49.7 out of 100; 87th of 101 on operational efficiency.",
+   "hub": {
+    "city": "Port of Spain",
+    "airport": "Port of Spain, Piarco (POS)",
+    "lon": -61.34,
+    "lat": 10.6
+   },
+   "airport": [
+    [
+     "181,411",
+     "international passengers in July 2026"
+    ],
+    [
+     "18",
+     "aircraft at Caribbean Airlines, 737s and ATRs"
+    ]
+   ],
+   "flightsNote": "Cities as counted in the film, from the airport’s Wikipedia table checked against airline news. Amsterdam is nonstop only towards Amsterdam (KLM stops in St. Maarten southbound). Caracas (announced to resume) and Caribbean Airlines’ Havana and Nassau flights (likely via Kingston) are left out.",
+   "routes": [
+    {
+     "city": "New York",
+     "lon": -73.78,
+     "lat": 40.64,
+     "region": "North America"
+    },
+    {
+     "city": "Newark",
+     "lon": -74.17,
+     "lat": 40.69,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Miami",
+     "lon": -80.29,
+     "lat": 25.8,
+     "region": "North America"
+    },
+    {
+     "city": "Fort Lauderdale",
+     "lon": -80.15,
+     "lat": 26.07,
+     "region": "North America"
+    },
+    {
+     "city": "Orlando",
+     "lon": -81.31,
+     "lat": 28.43,
+     "region": "North America"
+    },
+    {
+     "city": "Houston",
+     "lon": -95.34,
+     "lat": 29.98,
+     "region": "North America"
+    },
+    {
+     "city": "Toronto",
+     "lon": -79.63,
+     "lat": 43.68,
+     "region": "North America"
+    },
+    {
+     "city": "London",
+     "lon": -0.19,
+     "lat": 51.15,
+     "region": "Europe"
+    },
+    {
+     "city": "Amsterdam",
+     "lon": 4.76,
+     "lat": 52.31,
+     "region": "Europe",
+     "seasonal": true
+    },
+    {
+     "city": "Panama City",
+     "lon": -79.38,
+     "lat": 9.07,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Georgetown",
+     "lon": -58.25,
+     "lat": 6.5,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Paramaribo",
+     "lon": -55.19,
+     "lat": 5.45,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Bridgetown",
+     "lon": -59.49,
+     "lat": 13.07,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "St. George's",
+     "lon": -61.79,
+     "lat": 12,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Kingstown",
+     "lon": -61.15,
+     "lat": 13.16,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Castries",
+     "lon": -60.99,
+     "lat": 14.02,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "St. John's",
+     "lon": -61.79,
+     "lat": 17.14,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Fort-de-France",
+     "lon": -61,
+     "lat": 14.59,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Pointe-à-Pitre",
+     "lon": -61.53,
+     "lat": 16.27,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "St. Maarten",
+     "lon": -63.11,
+     "lat": 18.04,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Dominica",
+     "lon": -61.3,
+     "lat": 15.55,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Curaçao",
+     "lon": -68.96,
+     "lat": 12.19,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Kingston",
+     "lon": -76.79,
+     "lat": 17.94,
+     "region": "Latin America & Caribbean"
+    }
+   ],
+   "takeaways": [
+    "21.6M ACH transfers between banks in 2025, worth TT$191.1B, up 5.1% on 2024.",
+    "75% of households have a bank account; no digital bank, wallets since 2020.",
+    "$3.78B of liquefied natural gas sold in 2024, the top export (OEC)."
+   ],
+   "sources": [
+    [
+     "World Bank WDI 2024"
+    ],
+    [
+     "World Bank / ITU 2024"
+    ],
+    [
+     "CBTT, Financial Stability Report 2025",
+     "https://central-bank.org.tt/wp-content/uploads/2026/11/financial-stability-report-2025-november-11-2026.pdf"
+    ],
+    [
+     "CBTT, Financial Stability Report 2020",
+     "https://www.central-bank.org.tt/cbtt_storage/pdf/financial-stability-report-2020.pdf"
+    ],
+    [
+     "CBTT, Financial Stability Report 2019",
+     "https://www.central-bank.org.tt/wp-content/uploads/pdf/2019-financial-stability-report_0.pdf"
+    ],
+    [
+     "Trinidad Express, ACH 2022",
+     "https://trinidadexpress.com/business/local/37-7b-withdrawn-from-atms-last-year/article_c775e7f0-3259-11ee-9f04-f3064ba9e5c8.html"
+    ],
+    [
+     "Trinidad Express, digital payments 2025",
+     "https://trinidadexpress.com/business/local/digital-payments-grow-but-cash-retains-its-place-in-t-t/article_901dcfbe-76ac-4bfc-bffa-720600097464.html"
+    ],
+    [
+     "CBTT, Annual Report 2025",
+     "https://www.central-bank.org.tt/wp-content/uploads/2026/05/cbtt-annual-report-2025-revised-08.05.26-may-2026.pdf"
+    ],
+    [
+     "NPCI International, UPI-like platform",
+     "https://npci.org.in/PDF/npci/press-releases/2024/NIPL-Press-Release-NPCI-International-to-Develop-UPI-like-Real-Time-Payments-Platform-in-Trinidad-and-Tobago.pdf"
+    ],
+    [
+     "CBTT, approved PSPs and e-money issuers, Aug 2026",
+     "https://www.central-bank.org.tt/wp-content/uploads/2026/08/list-of-approved-psps-emis-and-psos-as-at-01-august-2026.pdf"
+    ],
+    [
+     "CBTT, WamNow registration",
+     "https://www.central-bank.org.tt/central-bank-registers-wamnow-technologies-limited-to-issue-electronic-money-in-trinidad-and-tobago/"
+    ],
+    [
+     "CBTT, Convenience Pay registration",
+     "https://www.central-bank.org.tt/central-bank-registers-convenience-pay-to-issue-e-money/"
+    ],
+    [
+     "Newsday, Wam with Visa and NPICTT",
+     "https://newsday.co.tt/2025/10/31/wam-partners-with-visa-npictt/"
+    ],
+    [
+     "CBTT, payments bill consultation",
+     "https://www.central-bank.org.tt/public-consultation-pss"
+    ],
+    [
+     "Legal Notice 284, E-Money Issuer Order 2020",
+     "https://www.central-bank.org.tt/cbtt_storage/pdf/legal-notice-284-emoney-issuer-order-2020_2.pdf"
+    ],
+    [
+     "TTSEC, Virtual Assets Act fact sheet",
+     "https://www.ttsec.org.tt/virtual-assets-va-and-virtual-assets-service-provider-vasp-act-fact-sheet"
+    ],
+    [
+     "TTSEC, sandbox VASPs",
+     "https://www.ttsec.org.tt/wp-content/uploads/2026/05/TTSEC-List-of-Approved-VASPs-in-the-Regulatory-Sandbox.pdf"
+    ],
+    [
+     "Caribbean Times, cash use (2023 survey)",
+     "https://caribbeantimes.com/?p=37645"
+    ],
+    [
+     "First Citizens, financial inclusion (2023 survey)",
+     "https://www.firstcitizensgroup.com/bb/2026/05/04/financial-inclusion-and-the-role-of-fintech/"
+    ],
+    [
+     "Republic Financial Holdings, Q3 2026",
+     "https://www.republictt.com/news/rfhl-records-152-billion-third-quarter-profits"
+    ],
+    [
+     "First Citizens, June 2026 statements",
+     "https://www.firstcitizensgroup.com/tt/wp-content/uploads/sites/2/2026/08/FCGFHL_FinancialStatement_June2026.pdf"
+    ],
+    [
+     "Trinidad Guardian, Scotiabank nine months 2026",
+     "https://guardian.co.tt/news/scotiabank-tt-records-449m-ninemonth-profit-6.2.2663651.6ca956b7a8"
+    ],
+    [
+     "OEC, Trinidad and Tobago",
+     "https://oec.world/en/profile/country/tto"
+    ],
+    [
+     "Ministry of Finance, Review of the Economy 2026",
+     "https://www.finance.gov.tt/wp-content/uploads/2026/10/ROE-2026-for-web-1.pdf"
+    ],
+    [
+     "Wikipedia, 2025 election",
+     "https://en.wikipedia.org/wiki/2025_Trinidad_and_Tobago_general_election"
+    ],
+    [
+     "AP, state of emergency ends",
+     "https://apnews.com/article/trinidad-state-of-emergency-ends-kamla-tobago-3a2fd0eddb4588582a69f776ba2ae7dd"
+    ],
+    [
+     "Newsday, murders 2025",
+     "https://newsday.co.tt/2026/01/02/pm-ttps-celebrate-success-restoring-peace-murders-fall-to-10-year-low/"
+    ],
+    [
+     "World Bank WGI via Trading Economics",
+     "https://tradingeconomics.com/trinidad-and-tobago/political-stability-and-absence-of-violence-terrorism-estimate-wb-data.html"
+    ],
+    [
+     "World Bank B-READY, Trinidad and Tobago",
+     "https://www.worldbank.org/en/businessready/economy/trinidad-and-tobago"
+    ],
+    [
+     "Wikipedia (POS)",
+     "https://en.wikipedia.org/wiki/Piarco_International_Airport"
+    ],
+    [
+     "CNC3, Piarco passengers",
+     "https://www.cnc3.co.tt/airport-authority-says-piarco-passenger-traffic-remains-robust/"
+    ],
+    [
+     "Airfleets, Caribbean Airlines",
+     "https://www.airfleets.net/ageflotte/Caribbean%20Airlines.htm"
+    ],
+    [
+     "CaribJournal, Caribbean Airlines cuts",
+     "https://www.caribjournal.com/2026/05/22/caribbean-airlines-cutting-flights/"
+    ],
+    [
+     "ch-aviation, Contour Dominica route",
+     "https://www.ch-aviation.com/news/169934-uss-contour-starts-dominica-trinidad-fifth-freedom-route"
+    ]
+   ],
+   "video": "videos/day12.mp4",
+   "thumb": "thumbs/day12.jpg",
+   "grid": {
+    "bank": {
+     "s": "n",
+     "t": "None"
+    },
+    "rail": {
+     "s": "p",
+     "t": "safe-tt, UPI deal"
+    },
+    "wallet": {
+     "s": "y",
+     "t": "PayWise, Wam, PAYPR"
     },
     "robo": {
      "s": "n",
