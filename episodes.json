@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "episodes": [
   {
    "n": 1,
@@ -5478,6 +5478,319 @@
     "wallet": {
      "s": "y",
      "t": "PayWise, Wam, PAYPR"
+    },
+    "robo": {
+     "s": "n",
+     "t": "None"
+    }
+   }
+  },
+  {
+   "n": 13,
+   "country": "Dominica",
+   "internetPct": 82,
+   "accent": "#006B3F",
+   "population": [
+    "65,871",
+    "World Bank, 2025"
+   ],
+   "gdp": [
+    "$11,207",
+    "World Bank, 2025"
+   ],
+   "gdpValue": 11207,
+   "headline": {
+    "exports": "Tourists pay the bills",
+    "imports": "Building an airport",
+    "fintech": "Credit unions first, apps later",
+    "politics": "A sixth win, a passport deadline"
+   },
+   "exports": {
+    "total": "$245.4M",
+    "note": "Exports of goods and services, 2025 (IMF, preliminary). Tourism earned $138.7M, up from $75.2M in 2022; goods brought in $34.4M. Selling citizenship added $229.7M (30.9% of GDP), counted as capital transfers.",
+    "items": [
+     [
+      "Tourism 2022",
+      75.2,
+      "$75.2M"
+     ],
+     [
+      "Tourism 2023",
+      98.9,
+      "$98.9M"
+     ],
+     [
+      "Tourism 2024",
+      117.5,
+      "$117.5M"
+     ],
+     [
+      "Tourism 2025",
+      138.7,
+      "$138.7M"
+     ]
+    ]
+   },
+   "imports": {
+    "total": "$542.0M",
+    "note": "Imports of goods and services, 2025 (IMF, preliminary), kept high by big building projects such as the new international airport.",
+    "items": [
+     [
+      "Services",
+      230,
+      "$230.0M"
+     ],
+     [
+      "Other goods",
+      211.6,
+      "$211.6M"
+     ],
+     [
+      "Fuel",
+      53.7,
+      "$53.7M"
+     ],
+     [
+      "Food",
+      46.7,
+      "$46.7M"
+     ]
+    ]
+   },
+   "trade": "deficit",
+   "balance": "Trade balance of −37.3% of GDP in 2025; current account deficit $282.6M, 38.0% of GDP (IMF, preliminary)",
+   "fintech": [
+    [
+     "Central bank rail",
+     "DCash, then a fast payment system",
+     "The ECCB’s DCash digital currency pilot ran from March 2021 to January 2024; in February 2026 the Monetary Council shelved DCash 2.0 to build a regional fast payment system."
+    ],
+    [
+     "Mobile wallets",
+     "MLajan",
+     "Dominica’s first local wallet (May 2021), owned by the Dominica Co-operative Societies League, which was placed under state supervision on 1 October 2025. No user numbers are published."
+    ],
+    [
+     "Credit unions",
+     "NCCU",
+     "The biggest credit union had 54,322 members and EC$822.7M in assets at the end of 2025; credit unions supply 53.7% of private credit (IMF)."
+    ],
+    [
+     "Banks",
+     "National Bank of Dominica",
+     "EC$1.7B in assets (June 2024); NCCU’s app and Virtual Branch, covering 90% of core services, are due in 2026."
+    ],
+    [
+     "Gaps",
+     "No neobank, no robo-adviser",
+     "Neither was found, and no wallet or app usage figures are published."
+    ]
+   ],
+   "different": "In Dominica the credit unions, not banks or fintechs, lead: they supply 53.7% of private credit, own the only local wallet, and are building their own apps, while the regional digital currency was shelved for a fast payment system.",
+   "regulation": {
+    "frac": 0.4,
+    "label": "4 out of 10",
+    "text": "The ECCB licenses banks and, under the Payment System and Services Act passed on 23 February 2026, payment firms; the FSU supervises credit unions, where 15.05% of loans were non-performing in 2025 (IMF)."
+   },
+   "stability": "Prime Minister Roosevelt Skerrit, in office since January 2004, won a sixth straight election on 16 December 2026: his Labour Party took 16 of 21 seats, the UWP 4. Citizenship sales are to end on 1 January 2030. World Bank political stability: 1.26 on a scale from −2.5 to +2.5 (2024).",
+   "business": "Heritage Index of Economic Freedom 2026: 56.1 out of 100, 113th in the world (“mostly unfree”), 24th of 32 in the Americas. Dominica is not among the 101 economies in B-READY 2025.",
+   "hub": {
+    "city": "Dominica",
+    "airport": "Dominica, Douglas–Charles (DOM)",
+    "lon": -61.3,
+    "lat": 15.55
+   },
+   "airport": [
+    [
+     "99,846",
+     "overnight visitors in 2025, up 19%"
+    ],
+    [
+     "737",
+     "first mainline jet: United, February 2025"
+    ],
+    [
+     "2027",
+     "new airport due, now being built"
+    ]
+   ],
+   "flightsNote": "Cities as counted in the film, from the airport’s Wikipedia table checked against airline news (December 2026). Newark is seasonal; American Airlines flies Miami all year with regional jets.",
+   "routes": [
+    {
+     "city": "Miami",
+     "lon": -80.29,
+     "lat": 25.8,
+     "region": "North America"
+    },
+    {
+     "city": "Newark",
+     "lon": -74.17,
+     "lat": 40.69,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "San Juan",
+     "lon": -66,
+     "lat": 18.44,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "St. Thomas",
+     "lon": -64.97,
+     "lat": 18.34,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Tortola",
+     "lon": -64.54,
+     "lat": 18.44,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "St. Maarten",
+     "lon": -63.11,
+     "lat": 18.04,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Basseterre",
+     "lon": -62.72,
+     "lat": 17.31,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "St. John's",
+     "lon": -61.79,
+     "lat": 17.14,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Castries",
+     "lon": -60.99,
+     "lat": 14.02,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Bridgetown",
+     "lon": -59.49,
+     "lat": 13.07,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Port of Spain",
+     "lon": -61.34,
+     "lat": 10.6,
+     "region": "Latin America & Caribbean"
+    }
+   ],
+   "takeaways": [
+    "54,322 members at NCCU, the biggest credit union, up from 50,664 in 2021.",
+    "53.7% of private credit comes from credit unions; no digital bank, and DCash 2.0 is shelved.",
+    "$138.7M earned from tourism in 2025; goods exports were $34.4M (IMF)."
+   ],
+   "sources": [
+    [
+     "World Bank WDI 2025"
+    ],
+    [
+     "World Bank / ITU 2024"
+    ],
+    [
+     "IMF, Dominica 2026 Article IV",
+     "https://www.imf.org/-/media/files/publications/cr/2026/english/1dmaea2026001.pdf"
+    ],
+    [
+     "NCCU, Annual Report 2025",
+     "https://nccudominica.com/wp-content/uploads/2026/05/NCCU-Annual-Report-2025.pdf"
+    ],
+    [
+     "NCCU, Annual Report 2024",
+     "https://nccudominica.com/wp-content/uploads/2025/05/NCCU-Ltd.-Annual-Report-2024.pdf"
+    ],
+    [
+     "CCCU, Annual Report 2025",
+     "https://caribccu.coop/wp-content/uploads/2026/06/CCCU-Annual-Report-2025_FINAL_V4C.pdf"
+    ],
+    [
+     "Discover Montserrat, ECCB suspends DCash 2.0",
+     "https://discovermni.com/2026/02/16/eccb-suspends-dcash-2-0-to-prioritise-regional-fast-payment-system/"
+    ],
+    [
+     "ECCB, 112th Monetary Council communiqué",
+     "https://cdn.eccb-centralbank.org/documents/2026-02-17-14-37-37-Communique-of-the-112th-Meeting-of-the-ECCB-Monetary-Council.pdf"
+    ],
+    [
+     "Dominica OPM, Payment System and Services Act",
+     "https://pressroomopm.gov.dm/parliament-passes-payment-system-and-services-act-2026-to-modernise-digital-payments-framework/"
+    ],
+    [
+     "Dom767, MLajan launch",
+     "https://www.dom767.com/news/launching-of-the-mlajan-mobile-wallet/"
+    ],
+    [
+     "DBS Radio, league under supervision",
+     "https://dbcradio.net/the-registrar-of-cooperatives-in-dominica-issues-order-placing-the-league-under-administrative-supervision/"
+    ],
+    [
+     "Q95, NBD results",
+     "http://www.q95da.com/news/chairperson-of-the-national-bank-of-dominica-nbd-urania-williams-credited-a-net-profit-of-xcd-18-million-for-the-2023-2024-fiscal-year-to-a-clear-strategic-vision-the-successful-rollout-of-new-revenue-streams"
+    ],
+    [
+     "Fintech Times, Dominica 2026",
+     "https://thefintechtimes.com/fintech-landscape-in-the-caribbean-dominica-in-2026/"
+    ],
+    [
+     "WFP, digital financial inclusion in Dominica",
+     "https://docs.wfp.org/api/documents/WFP-0000152770/download"
+    ],
+    [
+     "Reuters via Yahoo, election result",
+     "https://www.yahoo.com/news/articles/dominica-heads-polls-skerrit-looks-120848020.html"
+    ],
+    [
+     "IMI Daily, CBI to end in 2030",
+     "https://www.imidaily.com/program-updates/dominica-eu-agree-cbi-wind-down-2030/"
+    ],
+    [
+     "World Bank WGI",
+     "https://www.worldbank.org/en/publication/worldwide-governance-indicators"
+    ],
+    [
+     "Heritage, 2026 Index: Dominica",
+     "https://static.heritage.org/index/pdf/2026/2026_indexofeconomicfreedom_dominica.pdf"
+    ],
+    [
+     "Wikipedia (DOM)",
+     "https://en.wikipedia.org/wiki/Douglas%E2%80%93Charles_Airport"
+    ],
+    [
+     "Caribbean Journal, tourism 2025",
+     "https://www.caribjournal.com/2026/05/14/dominica-tourism-surging/"
+    ],
+    [
+     "Dominica OPM, airport construction",
+     "https://pressroomopm.gov.dm/construction-of-dominicas-international-airport-advancing-on-track-for-2027-completion/"
+    ],
+    [
+     "Contour, Dominica–Trinidad route",
+     "https://www.caribbeannationalweekly.com/posts/contour-airlines-to-launch-direct-dominica-trinidad-flights-in-october"
+    ]
+   ],
+   "video": "videos/day13.mp4",
+   "thumb": "thumbs/day13.jpg",
+   "grid": {
+    "bank": {
+     "s": "n",
+     "t": "None"
+    },
+    "rail": {
+     "s": "p",
+     "t": "DCash, then a fast rail"
+    },
+    "wallet": {
+     "s": "p",
+     "t": "MLajan"
     },
     "robo": {
      "s": "n",
