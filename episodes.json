@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "episodes": [
   {
    "n": 1,
@@ -5795,6 +5795,532 @@
     "robo": {
      "s": "n",
      "t": "None"
+    }
+   }
+  },
+  {
+   "n": 14,
+   "country": "Peru",
+   "internetPct": 82,
+   "accent": "#D91023",
+   "population": [
+    "34.2M",
+    "Census 2025 (INEI)"
+   ],
+   "gdp": [
+    "$9,684",
+    "World Bank, 2025"
+   ],
+   "gdpValue": 9684,
+   "headline": {
+    "exports": "Copper first, gold second",
+    "imports": "Machines for a mining boom",
+    "fintech": "A wallet nation, not a neobank one",
+    "politics": "A ninth president in ten years"
+   },
+   "exports": {
+    "total": "$90.1B",
+    "note": "Goods exports, 2025 (CIEN-ADEX), a record, up 21.0%. Copper ore and concentrates alone earned $25.5B, 28.3% of all exports; raw minerals, mostly gold, $18.0B.",
+    "items": [
+     [
+      "Copper ore",
+      25505.8,
+      "$25.5B"
+     ],
+     [
+      "Raw minerals",
+      17993.3,
+      "$18.0B"
+     ],
+     [
+      "Agro-industry",
+      12640.7,
+      "$12.6B"
+     ],
+     [
+      "Fishmeal",
+      1858.5,
+      "$1.9B"
+     ]
+    ]
+   },
+   "imports": {
+    "total": "$60.7B",
+    "note": "Goods imports, 2025 (CCL), up 10.3%. Capital goods and construction materials rose 18.3%.",
+    "items": [
+     [
+      "Inputs",
+      28682,
+      "$28.7B"
+     ],
+     [
+      "Capital goods",
+      18674,
+      "$18.7B"
+     ],
+     [
+      "Consumer goods",
+      13356,
+      "$13.4B"
+     ]
+    ]
+   },
+   "trade": "surplus",
+   "balance": "Trade surplus of $34.6B in 2025, 10.1% of GDP, the highest share since 2006 (BCRP)",
+   "fintech": [
+    [
+     "Central bank rail",
+     "Interoperability, then TAPP",
+     "The BCRP made Yape and Plin users able to pay each other from April 2023, required all providers to offer instant payments by phone number, ID or QR (Circular 0017-2026, July 2026), and is building its own TAPP rail, due from 2027."
+    ],
+    [
+     "Mobile wallets",
+     "Yape, Plin",
+     "Yape (Credicorp) had 17.0M monthly active users in September 2026, 71 transactions per user a month; Plin belongs to BBVA, Interbank, Scotiabank and BanBif. BCRP counts 17M and 13M registered users (Moneda 201)."
+    ],
+    [
+     "Wallet lending",
+     "Yape loans",
+     "Yape’s loan book reached S/2.3B in September 2026, up from S/584.5M a year earlier; Yape made 9.8% of Credicorp’s risk-adjusted revenue."
+    ],
+    [
+     "Digital banks",
+     "Revolut, on its way",
+     "The SBS cleared Revolut Bank Perú to set up on 1 April 2026; no fully digital bank is open yet."
+    ],
+    [
+     "Robo-advisers",
+     "Tyba",
+     "Credicorp’s fund app manages over US$2B across Peru, Colombia and Chile."
+    ],
+    [
+     "Gaps",
+     "Open finance",
+     "No open-finance rules yet; Congress and the SBS began talks on a bill in 2026."
+    ]
+   ],
+   "different": "Peru went digital through wallets rather than neobanks: Yape alone has 17.0M monthly users and lends S/2.3B, while the central bank forces wallets to interconnect and runs its own digital-money pilot, BiPay, with 4.8M users.",
+   "regulation": {
+    "frac": 0.6,
+    "label": "6 out of 10",
+    "text": "The SBS licenses banks and e-money firms; the BCRP writes the payment rules: interoperability (2023), instant alias payments with a S/30,000 limit (July 2026) and new acceptance rules (October 2026)."
+   },
+   "stability": "Keiko Fujimori became president on 28 July 2026 after winning the 7 June runoff with 50.1% of the vote; she is the ninth president in ten years, and Congress has two chambers again. World Bank political stability: −0.50 on a scale from −2.5 to +2.5 (2025).",
+   "business": "World Bank B-READY 2024: regulatory framework 70, public services 60, operational efficiency 56 out of 100. Financial services scored 78; trade and taxation 50.",
+   "hub": {
+    "city": "Lima",
+    "airport": "Lima, Jorge Chávez (LIM)",
+    "lon": -77.11,
+    "lat": -12.02
+   },
+   "airport": [
+    [
+     "25.5M",
+     "passengers in 2025, up 4.07%"
+    ],
+    [
+     "2025",
+     "new terminal open since 1 June 2025"
+    ],
+    [
+     "40M",
+     "passengers a year: what it is built for"
+    ]
+   ],
+   "flightsNote": "Cities as counted in the film, from the airport’s Wikipedia table checked against airline news (December 2026). Toronto and Salt Lake City are seasonal; Buenos Aires counts once for both airports. Routes not yet started (Istanbul, Caracas) are left out.",
+   "routes": [
+    {
+     "city": "Montréal",
+     "lon": -73.74,
+     "lat": 45.47,
+     "region": "North America"
+    },
+    {
+     "city": "Toronto",
+     "lon": -79.63,
+     "lat": 43.68,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "New York",
+     "lon": -73.78,
+     "lat": 40.64,
+     "region": "North America"
+    },
+    {
+     "city": "Newark",
+     "lon": -74.17,
+     "lat": 40.69,
+     "region": "North America"
+    },
+    {
+     "city": "Atlanta",
+     "lon": -84.43,
+     "lat": 33.64,
+     "region": "North America"
+    },
+    {
+     "city": "Miami",
+     "lon": -80.29,
+     "lat": 25.79,
+     "region": "North America"
+    },
+    {
+     "city": "Houston",
+     "lon": -95.34,
+     "lat": 29.98,
+     "region": "North America"
+    },
+    {
+     "city": "Los Angeles",
+     "lon": -118.41,
+     "lat": 33.94,
+     "region": "North America"
+    },
+    {
+     "city": "Salt Lake City",
+     "lon": -111.98,
+     "lat": 40.79,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Madrid",
+     "lon": -3.57,
+     "lat": 40.47,
+     "region": "Europe"
+    },
+    {
+     "city": "Barcelona",
+     "lon": 2.08,
+     "lat": 41.3,
+     "region": "Europe"
+    },
+    {
+     "city": "Paris",
+     "lon": 2.55,
+     "lat": 49.01,
+     "region": "Europe"
+    },
+    {
+     "city": "Amsterdam",
+     "lon": 4.76,
+     "lat": 52.31,
+     "region": "Europe"
+    },
+    {
+     "city": "Mexico City",
+     "lon": -99.07,
+     "lat": 19.44,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Cancún",
+     "lon": -86.87,
+     "lat": 21.04,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "San Salvador",
+     "lon": -89.06,
+     "lat": 13.44,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "San José",
+     "lon": -84.21,
+     "lat": 9.99,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Panama City",
+     "lon": -79.38,
+     "lat": 9.07,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Montego Bay",
+     "lon": -77.91,
+     "lat": 18.5,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Punta Cana",
+     "lon": -68.36,
+     "lat": 18.57,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Santo Domingo",
+     "lon": -69.67,
+     "lat": 18.43,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Aruba",
+     "lon": -70.02,
+     "lat": 12.5,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Bogotá",
+     "lon": -74.15,
+     "lat": 4.7,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Medellín",
+     "lon": -75.42,
+     "lat": 6.16,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Cartagena",
+     "lon": -75.51,
+     "lat": 10.44,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Quito",
+     "lon": -78.36,
+     "lat": -0.13,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Guayaquil",
+     "lon": -79.88,
+     "lat": -2.16,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "La Paz",
+     "lon": -68.19,
+     "lat": -16.51,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Santa Cruz",
+     "lon": -63.14,
+     "lat": -17.64,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Santiago de Chile",
+     "lon": -70.79,
+     "lat": -33.39,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Antofagasta",
+     "lon": -70.45,
+     "lat": -23.44,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Buenos Aires",
+     "lon": -58.54,
+     "lat": -34.8,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Córdoba",
+     "lon": -64.21,
+     "lat": -31.32,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Mendoza",
+     "lon": -68.79,
+     "lat": -32.83,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Rosario",
+     "lon": -60.78,
+     "lat": -32.9,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Salta",
+     "lon": -65.49,
+     "lat": -24.86,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Montevideo",
+     "lon": -56.03,
+     "lat": -34.84,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Asunción",
+     "lon": -57.52,
+     "lat": -25.24,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "São Paulo",
+     "lon": -46.47,
+     "lat": -23.43,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Rio de Janeiro",
+     "lon": -43.25,
+     "lat": -22.81,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Brasília",
+     "lon": -47.92,
+     "lat": -15.87,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Curitiba",
+     "lon": -49.17,
+     "lat": -25.53,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Porto Alegre",
+     "lon": -51.17,
+     "lat": -29.99,
+     "region": "Latin America & Caribbean"
+    }
+   ],
+   "takeaways": [
+    "17.0M monthly Yape users in September 2026; its loans reached S/2.3B.",
+    "767 digital payments per person a year; the BCRP’s TAPP rail is due from 2027.",
+    "$25.5B of copper ore exported in 2025, 28.3% of all exports."
+   ],
+   "sources": [
+    [
+     "World Bank WDI 2025"
+    ],
+    [
+     "World Bank / ITU 2024"
+    ],
+    [
+     "INEI, Census 2025",
+     "https://www.gob.pe/institucion/inei/noticias/1399446-inei-poblacion-del-peru-totalizo-34-millones-157-mil-732-habitantes-al-2025"
+    ],
+    [
+     "Credicorp, 3Q26 earnings release (6-K)",
+     "https://www.sec.gov/Archives/edgar/data/0001001290/000100129026000011/credicorpltdex-9913q26ingls.htm"
+    ],
+    [
+     "Credicorp, 2Q26 earnings release (6-K)",
+     "https://www.sec.gov/Archives/edgar/data/0001001290/000114036126033379/ef20080305_ex99-1.htm"
+    ],
+    [
+     "BCRP, Moneda 201",
+     "https://www.bcrp.gob.pe/docs/Publicaciones/Revista-Moneda/moneda-201/moneda-201-02.pdf"
+    ],
+    [
+     "Mobile Time, digital payments in Peru",
+     "https://mobiletime.la/noticias/01/09/2026/pagos-digitales-en-peru/"
+    ],
+    [
+     "Infomercado, BiPay pilot extended",
+     "https://infomercado.pe/bcrp-extiende-hasta-2027-piloto-de-dinero-digital-con-4-8-millones-de-usuarios/"
+    ],
+    [
+     "Expreso, BiPay pilot extended",
+     "https://www.expreso.com.pe/economia/bcr-extiende-hasta-2027-plan-piloto-de-dinero-digital-seguira-un-ano-mas-tras-fuerte-expansion-banco-central-de-reserva-noticia/1293486/"
+    ],
+    [
+     "La República, TAPP",
+     "https://larepublica.pe/economia/2026/04/27/bcrp-fija-para-fines-de-2026-el-arranque-de-tapp-su-plataforma-de-pagos-instantaneos-con-modelo-de-india-hnews-1018197"
+    ],
+    [
+     "Infobae, Circular 0017-2026",
+     "https://www.infobae.com/peru/2026/07/15/pagos-instantaneos-en-peru-bcrp-dispone-que-todos-los-bancos-acepten-transferencias-inmediatas-con-qr-dni-o-celular/"
+    ],
+    [
+     "Cuatrecasas, Circular 0026-2026",
+     "https://www.cuatrecasas.com/es/latam/financiero/art/bcrp-aprueba-reglamento-servicio-aceptacion-pagos"
+    ],
+    [
+     "La República, Yape–Plin interoperability",
+     "https://larepublica.pe/economia/2023/03/31/yape-desde-el-12-de-abril-todos-los-usuarios-podran-transferir-dinero-a-plin-1290592"
+    ],
+    [
+     "Revolut, organisation authorisation in Peru",
+     "https://www.revolut.com/news/revolut_secures_organisation_authorisation_in_peru_moving_to_formally_incorporate_as_a_bank/"
+    ],
+    [
+     "Forbes Perú, Tyba",
+     "https://forbes.pe/negocios/2026-09-15/tyba-ya-administra-us2-000-millones-en-tres-mercados-de-america-latina/"
+    ],
+    [
+     "Congreso, open finance talks",
+     "https://comunicaciones.congreso.gob.pe/?p=471976"
+    ],
+    [
+     "CIEN-ADEX, exports December 2025",
+     "https://cien.adexperu.org.pe/wp-content/uploads/2026/02/CIEN_REX_Dic_2025.pdf"
+    ],
+    [
+     "El Peruano, CCL imports 2025",
+     "https://elperuano.pe/noticia/287770-ccl-importaciones-peruanas-en-2025-crecieron-103-por-bienes-intermedios-y-de-capital"
+    ],
+    [
+     "Andina, BCRP trade surplus 2025",
+     "https://andina.pe/agencia/noticia-bcr-peru-cierra-2025-superavit-comercial-34573-millones-1063696.aspx"
+    ],
+    [
+     "AP via ABC News, runoff result",
+     "https://abcnews.com/International/wireStory/conservative-candidate-keiko-fujimori-wins-perus-presidential-election-134450980"
+    ],
+    [
+     "Congreso, inauguration",
+     "https://comunicaciones.congreso.gob.pe/noticias/keiko-fujimori-juro-como-presidenta-constitucional-de-la-republica/"
+    ],
+    [
+     "Milenio, ninth president in ten years",
+     "https://www.milenio.com/internacional/keiko-fujimori-asume-como-presidenta-de-peru"
+    ],
+    [
+     "World Bank WGI",
+     "https://www.worldbank.org/en/publication/worldwide-governance-indicators"
+    ],
+    [
+     "World Bank B-READY, Peru",
+     "https://www.worldbank.org/content/dam/sites/b-ready/documents/pdf/Peru.pdf"
+    ],
+    [
+     "Wikipedia (LIM)",
+     "https://en.wikipedia.org/wiki/Jorge_Ch%C3%A1vez_International_Airport"
+    ],
+    [
+     "Ositrán, passengers 2025",
+     "https://www.gob.pe/institucion/ositran/noticias/1399090-nuevo-aijc-movilizo-cerca-de-26-millones-de-pasajeros-en-su-primer-ano-bajo-supervision-permanente-de-ositran"
+    ],
+    [
+     "RPP, new terminal",
+     "https://rpp.pe/peru/actualidad/nuevo-aeropuerto-jorge-chavez-ha-movilizado-a-mas-de-26-millones-de-personas-en-poco-mas-de-un-ano-de-operaciones-noticia-1697514"
+    ]
+   ],
+   "video": "videos/day14.mp4",
+   "thumb": "thumbs/day14.jpg",
+   "grid": {
+    "bank": {
+     "s": "p",
+     "t": "Revolut, on its way"
+    },
+    "rail": {
+     "s": "p",
+     "t": "Interoperability, TAPP"
+    },
+    "wallet": {
+     "s": "y",
+     "t": "Yape, Plin"
+    },
+    "robo": {
+     "s": "p",
+     "t": "Tyba"
     }
    }
   }
