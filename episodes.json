@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "episodes": [
   {
    "n": 1,
@@ -6321,6 +6321,334 @@
     "robo": {
      "s": "p",
      "t": "Tyba"
+    }
+   }
+  },
+  {
+   "n": 15,
+   "country": "Paraguay",
+   "internetPct": 81.6,
+   "accent": "#0038A8",
+   "population": [
+    "6.5M",
+    "INE projection for 2026"
+   ],
+   "gdp": [
+    "$7,027",
+    "World Bank, 2025"
+   ],
+   "gdpValue": 7027,
+   "headline": {
+    "exports": "Beef catches up with soy",
+    "imports": "Machines and fuel",
+    "fintech": "A strong rail, a fallen bank",
+    "politics": "A president removed over a bank"
+   },
+   "exports": {
+    "total": "$16.7B",
+    "note": "Total exports, 2025 (BCP), re-exports included, up 5.8%. Soybean sales fell 27% to $2.4B while beef rose 21.9% to $2.2B; electricity from Itaipú and Yacyretá earned $1.2B.",
+    "items": [
+     [
+      "Soybeans",
+      2354,
+      "$2.4B"
+     ],
+     [
+      "Beef",
+      2173,
+      "$2.2B"
+     ],
+     [
+      "Electricity",
+      1221,
+      "$1.2B"
+     ],
+     [
+      "Soybean oil",
+      612,
+      "$0.6B"
+     ]
+    ]
+   },
+   "imports": {
+    "total": "$18.1B",
+    "note": "Total imports, 2025 (BCP). Capital goods imports rose 24.3%.",
+    "items": [
+     [
+      "Machinery",
+      3302,
+      "$3.3B"
+     ],
+     [
+      "Fuels",
+      1775.2,
+      "$1.8B"
+     ],
+     [
+      "Farm-based goods",
+      1264.7,
+      "$1.3B"
+     ]
+    ]
+   },
+   "trade": "deficit",
+   "balance": "Trade deficit of $1.4B in 2025, up from $573M in 2024; re-exports included (BCP)",
+   "fintech": [
+    [
+     "Central bank rail",
+     "SPI, run by the BCP",
+     "The BCP's SPI has offered instant 24/7 transfers since 2022; its SIPAP system handled 382M payments in 2025, up from 179M in 2024. An interoperable QR started in July 2026 with about 250,000 payments in its first month."
+    ],
+    [
+     "Digital banks",
+     "ueno, in resolution",
+     "ueno bank grew from 0.45M clients (Dec 2023) to 2.94M (June 2026) and held $2.8B in deposits; the BCP put it into resolution in November 2026 after its solvency ratio fell below half the minimum. About 1.2M clients were repaid by the deposit guarantee fund within two days."
+    ],
+    [
+     "Mobile wallets",
+     "Tigo Money, Personal",
+     "Tigo Money has 1.21M active accounts and Personal's wallet 0.37M (August 2026); Tigo Money is being sold to Personal's owner."
+    ],
+    [
+     "Robo-advisers",
+     "None yet",
+     "Brokers have apps, but none offers automated advice."
+    ],
+    [
+     "Gaps",
+     "Sandbox, open finance",
+     "No fintech law, no sandbox and no open-finance rules."
+    ]
+   ],
+   "different": "Paraguay built a strong public payment rail, with SIPAP payments more than doubling to 382M in 2025, but its main digital bank, ueno, with 2.94M clients, was put into resolution in November 2026, and the scandal brought down the president.",
+   "regulation": {
+    "frac": 0.6,
+    "label": "6 out of 10",
+    "text": "The BCP licenses banks and e-money firms and runs the SPI rail: a national payment system law (June 2025), payment initiators on the SPI (August 2025), a registry for payment service providers (December 2025) and a Gs 10M cap per instant payment (March 2026)."
+   },
+   "stability": "Pedro Alliana became president on 6 November 2026 when the Senate removed Santiago Peña over the ueno bank scandal; the opposition won Asunción in the October 2026 municipal elections. World Bank political stability: +0.14 on a scale from −2.5 to +2.5 (2025).",
+   "business": "World Bank B-READY 2025: regulatory framework 63, public services 56, operational efficiency 51 out of 100. Financial services scored 67; business insolvency 43.",
+   "hub": {
+    "city": "Asunción",
+    "airport": "Asunción, Silvio Pettirossi (ASU)",
+    "lon": -57.52,
+    "lat": -25.24
+   },
+   "airport": [
+    [
+     "1.32M",
+     "passengers in 2025, a record, up 13%"
+    ],
+    [
+     "1980",
+     "year the current terminal opened"
+    ],
+    [
+     "3",
+     "Paranair jets, all grounded"
+    ]
+   ],
+   "flightsNote": "Cities as counted in the film, from the airport's Wikipedia table checked against airline news (December 2026). Florianópolis is seasonal; Rio de Janeiro is served by GOL until 30 January 2027 and seasonally by JetSMART. Paranair is grounded and GOL's planned Miami route was cancelled, so there is no US nonstop.",
+   "routes": [
+    {
+     "city": "Panama City",
+     "lon": -79.38,
+     "lat": 9.07,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Bogotá",
+     "lon": -74.15,
+     "lat": 4.7,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Lima",
+     "lon": -77.11,
+     "lat": -12.02,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Santa Cruz",
+     "lon": -63.14,
+     "lat": -17.64,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "São Paulo",
+     "lon": -46.47,
+     "lat": -23.44,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Rio de Janeiro",
+     "lon": -43.25,
+     "lat": -22.81,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Florianópolis",
+     "lon": -48.55,
+     "lat": -27.67,
+     "region": "Latin America & Caribbean",
+     "seasonal": true
+    },
+    {
+     "city": "Santiago de Chile",
+     "lon": -70.79,
+     "lat": -33.39,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Buenos Aires",
+     "lon": -58.42,
+     "lat": -34.56,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Montevideo",
+     "lon": -56.03,
+     "lat": -34.84,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Madrid",
+     "lon": -3.56,
+     "lat": 40.47,
+     "region": "Europe"
+    }
+   ],
+   "takeaways": [
+    "2.94M ueno clients in June 2026; the BCP put the bank into resolution in November.",
+    "382M payments on the BCP's rail in 2025, up from 179M in 2024.",
+    "$2.4B of soybeans exported in 2025; beef close behind at $2.2B."
+   ],
+   "sources": [
+    [
+     "World Bank WDI 2025"
+    ],
+    [
+     "World Bank / ITU 2024"
+    ],
+    [
+     "INE projection via La Nación, July 2026",
+     "https://www.lanacion.com.py/negocios_edicion_impresa/2026/07/11/paraguay-con-poblacion-mayormente-productiva/"
+    ],
+    [
+     "World Bank, GDP per capita (current US$)",
+     "https://api.worldbank.org/v2/country/PRY/indicator/NY.GDP.PCAP.CD?format=json"
+    ],
+    [
+     "World Bank blog, Paraguay's road to digital finance, July 2025",
+     "https://blogs.worldbank.org/en/latinamerica/el-camino-de-paraguay-hacia-las-finanzas-digitales-inclusivas--n"
+    ],
+    [
+     "Última Hora, SIPAP 2025",
+     "https://www.ultimahora.com/sipap-movio-usd-855-385-millones"
+    ],
+    [
+     "Infonegocios, interoperable QR first month",
+     "https://infonegocios.com.py/default/qr-interoperable-debuta-con-cerca-de-250-000-operaciones-y-us-4-millones-en-su-primer-mes"
+    ],
+    [
+     "ueno, 4Q24 report",
+     "https://www.ueno.com.py/wp-content/uploads/2025/02/Informe-ueno-4T_2024.pdf"
+    ],
+    [
+     "ueno, 4Q25 report",
+     "https://www.ueno.com.py/wp-content/uploads/2026/05/ueno-Quarterly-Management-Report-4-2025-Final-Aprobado.pdf"
+    ],
+    [
+     "ueno, first half 2026",
+     "https://www.ueno.com.py/en/2026/07/23/ueno-bank-posts-the-strongest-first-half-in-its-history-supported-by-customer-growth-greater-financial-inclusion-and-increased-international-backing/"
+    ],
+    [
+     "Forbes Argentina, ueno intervened",
+     "https://www.forbesargentina.com/today/crisis-bancaria-paraguay-intervienen-banco-mas-us-2800-millones-depositos-n101654"
+    ],
+    [
+     "La Nación, BCP resolution of ueno",
+     "https://www.lanacion.com.py/negocios/2026/11/03/el-bcp-dispone-resolucion-de-ueno-bank/"
+    ],
+    [
+     "EFE via Emol, ueno clients repaid",
+     "https://www.emol.com/noticias/Internacional/2026/11/07/1216410/banco-ueno-paraguay-clientes.html"
+    ],
+    [
+     "La Política Online, Tigo Money sale",
+     "https://www.lapoliticaonline.com/paraguay/empresas-py/grupo-zuccolillo-inicia-compra-accionaria-de-tigo-money-buscando-posicionarse-como-lider-en-pagos-electronicos-202/"
+    ],
+    [
+     "Ferrere, National Payment System law",
+     "https://ferrere.com/en/news/new-law-of-the-national-payment-system-in-paraguay/"
+    ],
+    [
+     "Última Hora, payment initiators on SPI",
+     "https://www.ultimahora.com/plataformas-de-pagos-podran-operar-a-traves-del-spi"
+    ],
+    [
+     "Última Hora, PSP registry",
+     "https://www.ultimahora.com/como-son-los-roles-en-el-sistema-de-pagos-tras-la-regulacion-del-bcp"
+    ],
+    [
+     "Última Hora, Gs 10M SPI cap",
+     "https://www.ultimahora.com/bcp-aumenta-a-g-10-millones-el-tope-para-pagos-instantaneos"
+    ],
+    [
+     "ABC Color, trade balance 2025",
+     "https://www.abc.com.py/negocios/2026/01/14/comercio-exterior-como-cerro-la-balanza-comercial-en-el-2025/"
+    ],
+    [
+     "La Nación, foreign trade 2025",
+     "https://www.lanacion.com.py/negocios/2026/01/13/comercio-exterior-cierra-el-2025-con-mayor-dinamismo-y-expansion-de-exportaciones/"
+    ],
+    [
+     "Infobae, Alliana sworn in",
+     "https://www.infobae.com/america/america-latina/2026/11/07/pedro-alliana-asumio-como-presidente-de-paraguay-tras-la-destitucion-de-santiago-pena-por-el-escandalo-del-ueno-bank/"
+    ],
+    [
+     "MercoPress, municipal elections",
+     "https://en.mercopress.com/2026/10/05/paraguay-s-opposition-takes-asuncion-from-the-colorado-party-and-holds-ciudad-del-este"
+    ],
+    [
+     "World Bank WGI, political stability",
+     "https://api.worldbank.org/v2/country/PRY/indicator/GOV_WGI_PV.EST?source=3&format=json"
+    ],
+    [
+     "World Bank B-READY 2025",
+     "https://api.worldbank.org/v2/country/PRY/indicator/IC.BRE.P1.RF?format=json"
+    ],
+    [
+     "Wikipedia, Silvio Pettirossi International Airport",
+     "https://en.wikipedia.org/wiki/Silvio_Pettirossi_International_Airport"
+    ],
+    [
+     "Aviacionline, LATAM Asunción–Montevideo",
+     "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/paraguay/latam-airlines-paraguay-inauguro-sus-vuelos-asuncion-montevideo_a6b104c3c59d8ba7b5a353f50"
+    ],
+    [
+     "iProfesional, Paranair grounded",
+     "https://www.iprofesional.com/negocios/472015-una-aerolinea-no-vuela-desde-octubre-pero-seguia-vendiendo-tickets"
+    ]
+   ],
+   "video": "videos/day15.mp4",
+   "thumb": "thumbs/day15.jpg",
+   "grid": {
+    "bank": {
+     "s": "p",
+     "t": "ueno, in resolution"
+    },
+    "rail": {
+     "s": "y",
+     "t": "SPI, run by the BCP"
+    },
+    "wallet": {
+     "s": "y",
+     "t": "Tigo Money, Personal"
+    },
+    "robo": {
+     "s": "n",
+     "t": "None yet"
     }
    }
   }
