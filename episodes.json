@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "episodes": [
   {
    "n": 1,
@@ -6649,6 +6649,443 @@
     "robo": {
      "s": "n",
      "t": "None yet"
+    }
+   }
+  },
+  {
+   "n": 16,
+   "country": "Belize",
+   "internetPct": 80,
+   "accent": "#003F87",
+   "population": [
+    "422,924",
+    "World Bank, 2025"
+   ],
+   "gdp": [
+    "$7,884",
+    "World Bank, 2025"
+   ],
+   "gdpValue": 7884,
+   "headline": {
+    "exports": "A bad year for sugar",
+    "imports": "Machines, fuel and steel",
+    "fintech": "Faster transfers, small wallets",
+    "politics": "A big majority, a border case"
+   },
+   "exports": {
+    "total": "BZ$886M",
+    "note": "Goods exports with re-exports, 2025 (Central Bank of Belize; US$1 = BZ$2). Domestic exports were BZ$446M, down 9.3%: sugar earnings fell 26.3% while bananas rose 12.5%.",
+    "items": [
+     [
+      "Sugar",
+      120.3,
+      "BZ$120.3M"
+     ],
+     [
+      "Bananas",
+      92.1,
+      "BZ$92.1M"
+     ],
+     [
+      "Seafood",
+      46.4,
+      "BZ$46.4M"
+     ],
+     [
+      "Citrus juice",
+      24.3,
+      "BZ$24.3M"
+     ]
+    ]
+   },
+   "imports": {
+    "total": "BZ$2.8B",
+    "note": "Goods imports, 2025 (Central Bank of Belize; US$1 = BZ$2). The US supplied 38.4%.",
+    "items": [
+     [
+      "Machinery, vehicles",
+      703.3,
+      "BZ$703M"
+     ],
+     [
+      "Fuel and power",
+      493.8,
+      "BZ$494M"
+     ],
+     [
+      "Manufactured goods",
+      416.7,
+      "BZ$417M"
+     ],
+     [
+      "Food",
+      344.3,
+      "BZ$344M"
+     ]
+    ]
+   },
+   "trade": "deficit",
+   "balance": "Goods trade deficit of BZ$1.9B in 2025, re-exports included; services, led by tourism, earned a BZ$1.7B surplus (Central Bank of Belize; US$1 = BZ$2)",
+   "fintech": [
+    [
+     "Central bank rail",
+     "IFT now, BIPS next",
+     "The central bank's system handles same-day Instant Funds Transfers in banking hours: 2.63M in 2025 and 3.71M in January to November 2026. The contract for a 24/7 instant rail, BIPS, was signed in April 2026, with launch reported for early 2028."
+    ],
+    [
+     "Digital banks",
+     "None",
+     "No digital-only bank was found. Belize Bank, with over 100,000 clients, is rebuilding its digital service; its digital banking was offline on 21 December 2026 after unauthorized activity."
+    ],
+    [
+     "Mobile wallets",
+     "E-Kyash, DigiWallet",
+     "One belongs to Belize Bank, the other to a telecom firm. Together they had 63,300 account holders in late 2024, under 16% of the population, with few active accounts (IMF)."
+    ],
+    [
+     "Robo-advisers",
+     "None",
+     "No automated investing service was found."
+    ],
+    [
+     "Gaps",
+     "Links between wallets",
+     "Wallets could not pay each other when the IMF reviewed them in late 2024, and no sandbox was found."
+    ]
+   ],
+   "different": "Belize's bank transfers sped up before its wallets did: Instant Funds Transfers rose from 0.27M in 2021 to 2.63M in 2025, while under 16% of the population hold an e-money account. A 24/7 rail linking banks, credit unions and wallets is due in early 2028.",
+   "regulation": {
+    "frac": 0.6,
+    "label": "6 out of 10",
+    "text": "The Central Bank licenses banks, wallets and payment firms and the FSC covers digital assets: new payment and e-money licence rules (February 2024), a first credit bureau (June 2025), a contract for the BIPS instant rail (April 2026) and a Digital Assets Bill out for comment (July 2026)."
+   },
+   "stability": "John Briceño has been prime minister since November 2020; his PUP kept 26 of 31 seats in March 2025. The home affairs minister went on leave in June 2026 during an audit, and a hearing on Guatemala's land claim is due at the ICJ in February 2027. World Bank political stability: +0.81 on a scale from −2.5 to +2.5 (2025).",
+   "business": "Index of Economic Freedom 2026: 64.7 out of 100, 64th in the world, \"moderately free\". Moody's raised Belize to B3 in September 2026. The World Bank's B-READY adds Belize in its 2026 edition; no score was found yet.",
+   "hub": {
+    "city": "Belize City",
+    "airport": "Belize City, Philip S. W. Goldson (BZE)",
+    "lon": -88.31,
+    "lat": 17.54
+   },
+   "airport": [
+    [
+     "1.2M",
+     "passengers in 2025, domestic included"
+    ],
+    [
+     "4,600+",
+     "international flights in 2025"
+    ],
+    [
+     "Dec 2027",
+     "first Europe route: Frankfurt"
+    ]
+   ],
+   "flightsNote": "Cities as counted in the film, from the airport's Wikipedia table checked against airline and tourism news (December 2026). New York is Newark, Orlando is Sanford and Tampa is St. Pete–Clearwater. Not counted: Frankfurt (from December 2027) and San Antonio (from May 2027). Spirit and JetBlue left Belize in May 2026.",
+   "routes": [
+    {
+     "city": "Cancún",
+     "lon": -86.87,
+     "lat": 21.04,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Roatán",
+     "lon": -86.52,
+     "lat": 16.32,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "San Pedro Sula",
+     "lon": -87.92,
+     "lat": 15.45,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Guatemala City",
+     "lon": -90.53,
+     "lat": 14.58,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Panama City",
+     "lon": -79.38,
+     "lat": 9.07,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Miami",
+     "lon": -80.29,
+     "lat": 25.79,
+     "region": "North America"
+    },
+    {
+     "city": "Fort Lauderdale",
+     "lon": -80.15,
+     "lat": 26.07,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Orlando",
+     "lon": -81.24,
+     "lat": 28.78,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Tampa",
+     "lon": -82.69,
+     "lat": 27.91,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Raleigh/Durham",
+     "lon": -78.79,
+     "lat": 35.88,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Charlotte",
+     "lon": -80.94,
+     "lat": 35.21,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Atlanta",
+     "lon": -84.43,
+     "lat": 33.64,
+     "region": "North America"
+    },
+    {
+     "city": "Baltimore",
+     "lon": -76.67,
+     "lat": 39.18,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "New York",
+     "lon": -74.17,
+     "lat": 40.69,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Boston",
+     "lon": -71.01,
+     "lat": 42.36,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Chicago",
+     "lon": -87.9,
+     "lat": 41.98,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Minneapolis",
+     "lon": -93.22,
+     "lat": 44.88,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Dallas",
+     "lon": -97.04,
+     "lat": 32.9,
+     "region": "North America"
+    },
+    {
+     "city": "Houston",
+     "lon": -95.34,
+     "lat": 29.98,
+     "region": "North America"
+    },
+    {
+     "city": "Denver",
+     "lon": -104.67,
+     "lat": 39.86,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Los Angeles",
+     "lon": -118.41,
+     "lat": 33.94,
+     "region": "North America"
+    },
+    {
+     "city": "San Francisco",
+     "lon": -122.38,
+     "lat": 37.62,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Seattle",
+     "lon": -122.31,
+     "lat": 47.45,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Toronto",
+     "lon": -79.63,
+     "lat": 43.68,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Montréal",
+     "lon": -73.74,
+     "lat": 45.47,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Winnipeg",
+     "lon": -97.24,
+     "lat": 49.91,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Calgary",
+     "lon": -114.01,
+     "lat": 51.13,
+     "region": "North America",
+     "seasonal": true
+    }
+   ],
+   "takeaways": [
+    "3.71M IFT bank transfers in January to November 2026; the 24/7 rail, BIPS, is due in early 2028.",
+    "Under 16% of the population hold an e-money account; two wallets, no digital bank, no robo-adviser.",
+    "BZ$120M of sugar exported in 2025, down 26.3%; bananas rose to BZ$92M."
+   ],
+   "sources": [
+    [
+     "World Bank WDI 2025"
+    ],
+    [
+     "World Bank / ITU 2024"
+    ],
+    [
+     "World Bank, GDP per capita (current US$)",
+     "https://api.worldbank.org/v2/country/BLZ/indicator/NY.GDP.PCAP.CD?format=json"
+    ],
+    [
+     "Central Bank of Belize, Payment System Statistics",
+     "https://www.centralbank.org.bz/home/core-functions/payment-and-settlement/payment-system-statistics"
+    ],
+    [
+     "Central Bank of Belize, instant payment system contract, April 2026",
+     "https://www.centralbank.org.bz/detail-pages/news/2026/04/21/central-bank-of-belize-announces-development-of-an-instant-payment-system"
+    ],
+    [
+     "Greater Belize Media, BIPS launch date",
+     "https://www.greaterbelize.com/money-in-seconds-central-bank-of-belize-to-launch-bips/"
+    ],
+    [
+     "Greater Belize Media, how IFT works today",
+     "https://www.greaterbelize.com/scammers-beware-belize-launches-instant-payment-system/"
+    ],
+    [
+     "IMF, Developing the Supervision of E-Money Issuers, 2025",
+     "https://www.imf.org/-/media/files/publications/tar/2025/english/tarea2025015-print-pdf.pdf"
+    ],
+    [
+     "Backbase, Belize Bank partnership, August 2026",
+     "https://www.backbase.com/press/belize-bank-limited-partners-with-backbase-to-modernize-digital-banking"
+    ],
+    [
+     "Wallet Factory, E-Kyash users, April 2022",
+     "https://businesswire.com/news/home/20220426005041/en/Wallet-Factory-Enhanced-Functionality-for-E-kyash-Digital-Wallet-in-Belize"
+    ],
+    [
+     "Belize Bank, digital banking update, 21 December 2026",
+     "https://www.belizebank.com/post/digital-banking-service-update"
+    ],
+    [
+     "National Payment System Regulations 2024",
+     "https://www.nationalassembly.gov.bz/wp-content/uploads/2024/03/SI-No.-29-of-2024-National-Payment-System-Regulations-2024.pdf"
+    ],
+    [
+     "Central Bank of Belize, first credit bureau, June 2025",
+     "https://www.centralbank.org.bz/detail-pages/news/2025/06/23/crif-receives-license-to-operate-as-belize-s-first-credit-bureau"
+    ],
+    [
+     "FSC, Digital Assets Bill consultation, 2026",
+     "https://www.belizefsc.org.bz/digital-assets-bill/"
+    ],
+    [
+     "Central Bank of Belize, Annual Report 2025",
+     "https://www.centralbank.org.bz/docs/default-source/3.3.4-annual-reports/annual-report-2025.pdf"
+    ],
+    [
+     "Wikipedia, 2025 Belizean general election",
+     "https://en.wikipedia.org/wiki/2025_Belizean_general_election"
+    ],
+    [
+     "Government of Belize, home affairs minister on leave",
+     "https://www.pressoffice.gov.bz/prime-minister-appoints-interim-minister-of-home-affairs-hon-oscar-mira-given-leave-of-absence/"
+    ],
+    [
+     "Breaking Belize News, ICJ case, December 2026",
+     "https://www.breakingbelizenews.com/2026/12/16/foreign-minister-says-oas-to-meet-with-belize-guatemala-and-friends-to-discuss-post-icj-ruling/"
+    ],
+    [
+     "World Bank WGI, political stability",
+     "https://api.worldbank.org/v2/country/BLZ/indicator/GOV_WGI_PV.EST?source=3&format=json"
+    ],
+    [
+     "Heritage, Index of Economic Freedom 2026",
+     "https://static.heritage.org/index/pdf/2026/2026_indexofeconomicfreedom.pdf"
+    ],
+    [
+     "Love FM, Moody's upgrade",
+     "https://lovefm.com/moodys-upgrades-belize-credit-rating-to-b3/"
+    ],
+    [
+     "PGIA, about the airport",
+     "https://www.pgiabelize.com/about-us/"
+    ],
+    [
+     "Wikipedia, Philip S. W. Goldson International Airport",
+     "https://en.wikipedia.org/wiki/Philip_S._W._Goldson_International_Airport"
+    ],
+    [
+     "Belize Hub, new flights 2026 and 2027",
+     "https://www.belizehub.com/new-flights-to-belize-what-travelers-need-to-know-for-2026-and-2027/"
+    ],
+    [
+     "ch-aviation, Discover Airlines to Belize",
+     "https://www.ch-aviation.com/news/173065-belize-to-have-first-transatlantic-route-in-late-4q27"
+    ]
+   ],
+   "video": "videos/day16.mp4",
+   "thumb": "thumbs/day16.jpg",
+   "grid": {
+    "bank": {
+     "s": "n",
+     "t": "None"
+    },
+    "rail": {
+     "s": "p",
+     "t": "IFT now, BIPS next"
+    },
+    "wallet": {
+     "s": "y",
+     "t": "E-Kyash, DigiWallet"
+    },
+    "robo": {
+     "s": "n",
+     "t": "None"
     }
    }
   }
