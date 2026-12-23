@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "episodes": [
   {
    "n": 1,
@@ -7082,6 +7082,350 @@
     "wallet": {
      "s": "y",
      "t": "E-Kyash, DigiWallet"
+    },
+    "robo": {
+     "s": "n",
+     "t": "None"
+    }
+   }
+  },
+  {
+   "n": 17,
+   "country": "Bolivia",
+   "internetPct": 79.7,
+   "accent": "#007934",
+   "population": [
+    "12.6M",
+    "World Bank, 2025"
+   ],
+   "gdp": [
+    "$5,148",
+    "World Bank, 2025"
+   ],
+   "gdpValue": 5148,
+   "headline": {
+    "exports": "A silver and gold boom",
+    "imports": "Diesel and petrol come first",
+    "fintech": "One QR code pays for everything",
+    "politics": "A new course, a hard first year"
+   },
+   "exports": {
+    "total": "$11.7B",
+    "note": "Exports, January to October 2026 (INE), up 52.7% on the same months of 2025. Silver ore more than doubled from $1.3B to $2.8B; oil and gas earned $0.9B.",
+    "items": [
+     [
+      "Silver ore",
+      2822.9,
+      "$2.8B"
+     ],
+     [
+      "Gold metal",
+      2063.4,
+      "$2.1B"
+     ],
+     [
+      "Zinc ore",
+      1463.7,
+      "$1.5B"
+     ],
+     [
+      "Soy products",
+      1020.1,
+      "$1.0B"
+     ]
+    ]
+   },
+   "imports": {
+    "total": "$9.4B",
+    "note": "Total: January to October 2026 (INE). Products: full year 2025 (IBCE, preliminary). All fuels together cost $2,990M in 2025.",
+    "items": [
+     [
+      "Diesel",
+      1846.8,
+      "$1.8B"
+     ],
+     [
+      "Petrol, basic grade",
+      877,
+      "$877M"
+     ],
+     [
+      "Goods vehicles",
+      95.2,
+      "$95M"
+     ],
+     [
+      "Steel bars",
+      89.7,
+      "$90M"
+     ]
+    ]
+   },
+   "trade": "surplus",
+   "balance": "Trade surplus of $2.3B in January to October 2026; the same months of 2025 had a $525M deficit (INE)",
+   "fintech": [
+    [
+     "Central bank rail",
+     "QR, a BCB standard",
+     "The central bank (BCB) sets one QR standard for instant payments between every bank and wallet, 24/7. It carried 892M payments in 2025 and 1,142M in January to June 2026, up 119% in a year; 57% of those were for less than Bs 50."
+    ],
+    [
+     "Digital banks",
+     "None yet",
+     "No digital-only bank was found; wallets from ordinary banks fill the gap."
+    ],
+    [
+     "Mobile wallets",
+     "Yape, Tigo Money",
+     "6.7M wallets had been issued by the end of 2025, up from 1.6M in 2021. Yape (Banco de Crédito) has over 5M users and Yasta (Banco Unión) about 0.9M; Tigo Money's last company figure found is over 1M, from 2021."
+    ],
+    [
+     "Robo-advisers",
+     "None",
+     "No automated investing service was found."
+    ],
+    [
+     "Gaps",
+     "A licensed fintech",
+     "36 firms are in the regulator's process, 23 adapting and 13 cleared to set up, but none had its final licence in October 2026."
+    ]
+   ],
+   "different": "Bolivia pays by QR: instant QR payments rose from 6M in 2021 to 892M in 2025, or 28 every second, and the first half of 2026 alone passed the whole of 2025. One central bank standard links every bank and wallet, and 43 institutions now offer it.",
+   "regulation": {
+    "frac": 0.7,
+    "label": "7 out of 10",
+    "text": "ASFI licenses banks, wallets and fintechs and the BCB sets the rules for payments: the 2020 ban on crypto trades lifted (June 2024), Decree 5384 with the first fintech rules (May 2025), ASFI's fintech rulebook with a sandbox (July 2025), and amendments with more time to register (April 2026)."
+   },
+   "stability": "Rodrigo Paz has been president since 8 November 2025, after winning the October runoff with 54.96%. Road blockades lasted 53 days in May and June 2026, and the attorney general was arrested and replaced in October. World Bank political stability: −0.16 on a scale from −2.5 to +2.5 (2025).",
+   "business": "Index of Economic Freedom 2026: 42.4 out of 100, 168th in the world, \"repressed\". Moody's raised Bolivia to Caa2 in September 2026. The World Bank's B-READY 2025 does not cover Bolivia.",
+   "hub": {
+    "city": "Santa Cruz",
+    "airport": "Santa Cruz, Viru Viru (VVI)",
+    "lon": -63.14,
+    "lat": -17.64
+   },
+   "airport": [
+    [
+     "4M",
+     "passengers a year, approximately"
+    ],
+    [
+     "75%",
+     "of seats are BoA's (October 2026)"
+    ],
+    [
+     "2027",
+     "plan due in March for a regional hub"
+    ]
+   ],
+   "flightsNote": "Cities as counted in the film, from the airport's Wikipedia table checked against Aviacionline (October and December 2026). Not counted: Washington, dropped by BoA in 2026, and Barcelona, listed as seasonal on Wikipedia but absent from Aviacionline's October 2026 route list.",
+   "routes": [
+    {
+     "city": "Asunción",
+     "lon": -57.52,
+     "lat": -25.24,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Iquique",
+     "lon": -70.18,
+     "lat": -20.54,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Lima",
+     "lon": -77.11,
+     "lat": -12.02,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Buenos Aires",
+     "lon": -58.42,
+     "lat": -34.56,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Santiago de Chile",
+     "lon": -70.79,
+     "lat": -33.39,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "São Paulo",
+     "lon": -46.47,
+     "lat": -23.44,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Rio de Janeiro",
+     "lon": -43.25,
+     "lat": -22.81,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Bogotá",
+     "lon": -74.15,
+     "lat": 4.7,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Panama City",
+     "lon": -79.38,
+     "lat": 9.07,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Miami",
+     "lon": -80.29,
+     "lat": 25.79,
+     "region": "North America"
+    },
+    {
+     "city": "Madrid",
+     "lon": -3.56,
+     "lat": 40.47,
+     "region": "Europe"
+    }
+   ],
+   "takeaways": [
+    "1,142M instant QR payments in January to June 2026, more than in the whole of 2025.",
+    "5M+ Yape users; there is no digital bank, and no fintech had its final licence in October 2026.",
+    "$2.8B of silver ore exported in January to October 2026, ahead of gold at $2.1B."
+   ],
+   "sources": [
+    [
+     "World Bank WDI 2025"
+    ],
+    [
+     "World Bank / ITU 2024"
+    ],
+    [
+     "World Bank, GDP per capita (current US$)",
+     "https://api.worldbank.org/v2/country/BOL/indicator/NY.GDP.PCAP.CD?format=json"
+    ],
+    [
+     "BCB, Payment System Oversight Report 2025",
+     "https://www.bcb.gob.bo/webdocs/publicacionesbcb/2026/05/24/IVSP%202025vf.pdf"
+    ],
+    [
+     "BCB, Financial Stability Report, July 2026",
+     "https://www.bcb.gob.bo/webdocs/politicasbcb/IEF%20jul26%20VF.pdf"
+    ],
+    [
+     "El Mundo, Yape passes 5M users, November 2026",
+     "https://elmundo.com.bo/inclusion-financiera-impulsada-por-las-billeteras-moviles-y-participacion-femenina/"
+    ],
+    [
+     "Emprendimientos Bolivia, Yasta users, 2026",
+     "https://emprendimientosbolivia.com/yasta-democratizando-el-acceso-a-los-servicios-financieros-digitales/"
+    ],
+    [
+     "Correo del Sur, Tigo Money users, September 2021",
+     "https://correodelsur.com/economia/20210916/tigo-money-supera-el-millon-de-usuarios-en-bolivia.html"
+    ],
+    [
+     "El Día, YOLO Pago loans, July 2026",
+     "https://www.eldia.com.bo/2026-07-02/pais/yolo-pago-innova-con-el-primer-credito-100-digital-en-una-billetera-movil-de-bolivia.html"
+    ],
+    [
+     "Economy, digital banks still to come, April 2026",
+     "https://www.economy.com.bo/articulo/banca-finanzas/fintech-normativa-ordena-sector-abre-etapa-desarrollo-mas-acceso-financiamiento/20260408155923022180.html"
+    ],
+    [
+     "Pyme Noticias, 36 fintechs in ASFI's process, October 2026",
+     "https://www.pymenoticias.com/post/bolivia-asfi-36-fintech-billeteras-moviles"
+    ],
+    [
+     "El Post, what the fintech process means, October 2026",
+     "https://elpost.com.bo/2026/10/22/fintech-en-bolivia-que-son-y-que-significa-que-esten-en-regulacion/"
+    ],
+    [
+     "El Deber, ASFI fintech rulebook, July 2025",
+     "https://eldeber.com.bo/economia/fintechs-deben-adecuarse-antes-de-diciembre-y-operar-bajo-entorno-de-prueba-regulado-dispuesto-por-la-asfi_521791/"
+    ],
+    [
+     "ASFI, Bulletin 72, June 2026",
+     "https://www.asfi.gob.bo/sites/default/files/2026-07/Bolet%C3%ADn%2072%20-%20junio%202026.pdf"
+    ],
+    [
+     "Criptoinforme, crypto rules, December 2026",
+     "https://criptoinforme.com/legal/es-legal-usar-binance-en-bolivia/"
+    ],
+    [
+     "Unitel, trade January to October 2026",
+     "https://unitel.bo/noticias/economia/exportaciones-superan-los-us-11700-millones-entre-enero-y-octubre-impulsadas-por-plata-oro-y-zinc-GH25226088"
+    ],
+    [
+     "Visión 360, exports by product, December 2026",
+     "https://www.vision360.bo/noticias/2026/12/01/79878-exportaciones-superan-los-us-11730-millones-en-los-10-primeros-meses-de-2026-impulsadas-por-la-plata-el-oro-y-el-zinc"
+    ],
+    [
+     "Prensa Mercosur, silver exports, December 2026",
+     "https://prensamercosur.org/2026/12/21/bolivia-bolivia-vende-mas-que-nunca-al-mundo-y-su-economia-se-achica/"
+    ],
+    [
+     "IBCE, top imports 2025",
+     "https://ibce.org.bo/documentos/informacion-mercado/2025/Principales_productos_importados_2025.pdf"
+    ],
+    [
+     "Eju.tv, fuel imports and blockades, July 2026",
+     "https://eju.tv/2026/07/baja-la-importacion-de-combustibles-y-lubricantes-respecto-a-2025/"
+    ],
+    [
+     "Wikipedia, 2025 Bolivian general election",
+     "https://en.wikipedia.org/wiki/2025_Bolivian_general_election"
+    ],
+    [
+     "El Diario (Ecuador), judicial arrests, December 2026",
+     "https://www.eldiario.ec/mundo/rodrigo-paz-presidente-de-bolivia-respalda-las-detenciones-judiciales-y-busca-consensos-en-bolivia-21122026/"
+    ],
+    [
+     "World Bank WGI, political stability",
+     "https://api.worldbank.org/v2/country/BOL/indicator/GOV_WGI_PV.EST?source=3&format=json"
+    ],
+    [
+     "Heritage, Index of Economic Freedom 2026: Bolivia",
+     "https://static.heritage.org/index/pdf/2026/2026_indexofeconomicfreedom_bolivia.pdf"
+    ],
+    [
+     "El Diario, Moody's upgrade, October 2026",
+     "https://www.eldiario.net/portal/2026/10/02/moodys-mejora-calificacion-del-pais-pero-persisten-riesgos/"
+    ],
+    [
+     "Wikipedia, Viru Viru International Airport",
+     "https://en.wikipedia.org/wiki/Viru_Viru_International_Airport"
+    ],
+    [
+     "Aviacionline, Viru Viru routes and seat share, October 2026",
+     "https://www.aviacionline.com/espanol/infraestructura/aeropuertos-de-latinoamerica-y-el-caribe/bolivia-abre-licitacion-para-concesionar-el-aeropuerto-internacional-viru-viru-y-convertirlo-en-hub-regional_a6abe666706fa52caf451ff76"
+    ],
+    [
+     "Aviacionline, only one US nonstop, December 2026",
+     "https://www.aviacionline.com/english/commercial-aviation/latin-america-and-caribbean/bolivia/faa-audits-bolivia-why-keeping-category-1-matters-for-boa_a6b196617187bed94819fe82e"
+    ],
+    [
+     "Ministry of Public Works, Viru Viru passengers, February 2026",
+     "https://www.oopp.gob.bo/nota_prensa/viru-viru-moviliza-4-millones-de-pasajeros-por-ano-naabol-apuesta-por-el-hub-para-dinamizar-la-economia/"
+    ],
+    [
+     "Eju.tv, Viru Viru hub plan, December 2026",
+     "https://eju.tv/2026/12/gobierno-presentara-en-marzo-el-proyecto-del-hub-de-viru-viru-para-convertir-a-santa-cruz-en-centro-de-distribucion-de-pasajeros-y-carga/"
+    ]
+   ],
+   "video": "videos/day17.mp4",
+   "thumb": "thumbs/day17.jpg",
+   "grid": {
+    "bank": {
+     "s": "n",
+     "t": "None yet"
+    },
+    "rail": {
+     "s": "y",
+     "t": "QR, a BCB standard"
+    },
+    "wallet": {
+     "s": "y",
+     "t": "Yape, Tigo Money"
     },
     "robo": {
      "s": "n",
