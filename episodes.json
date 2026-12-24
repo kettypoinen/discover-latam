@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "episodes": [
   {
    "n": 1,
@@ -7430,6 +7430,622 @@
     "robo": {
      "s": "n",
      "t": "None"
+    }
+   }
+  },
+  {
+   "n": 18,
+   "country": "Colombia",
+   "internetPct": 79.3,
+   "accent": "#003893",
+   "population": [
+    "53.4M",
+    "World Bank, 2025"
+   ],
+   "gdp": [
+    "$8,556",
+    "World Bank, 2025"
+   ],
+   "gdpValue": 8556,
+   "headline": {
+    "exports": "Oil first, gold soaring",
+    "imports": "Machines, chemicals and food",
+    "fintech": "A public rail, two giant wallets",
+    "politics": "A new president, a tight budget"
+   },
+   "exports": {
+    "total": "$47.4B",
+    "note": "Exports, January to October 2026, FOB (DANE), up 13.9% on the same months of 2025. Gold sales rose 84% and green coffee fell 8.6%.",
+    "items": [
+     [
+      "Oil and products",
+      12980.4,
+      "$13.0B"
+     ],
+     [
+      "Gold",
+      6606,
+      "$6.6B"
+     ],
+     [
+      "Coal",
+      4439.5,
+      "$4.4B"
+     ],
+     [
+      "Coffee",
+      4305.2,
+      "$4.3B"
+     ]
+    ]
+   },
+   "imports": {
+    "total": "$66.2B",
+    "note": "Total at FOB value and products at CIF value, January to October 2026 (DANE). China supplied 28.8% of imports.",
+    "items": [
+     [
+      "Machines, vehicles",
+      24360.4,
+      "$24.4B"
+     ],
+     [
+      "Chemicals",
+      14170,
+      "$14.2B"
+     ],
+     [
+      "Food, live animals",
+      7842.7,
+      "$7.8B"
+     ],
+     [
+      "Fuels",
+      7127.1,
+      "$7.1B"
+     ]
+    ]
+   },
+   "trade": "deficit",
+   "balance": "Trade deficit of $18.8B in January to October 2026, up from $13.7B in the same months of 2025 (DANE, FOB)",
+   "fintech": [
+    [
+     "Central bank rail",
+     "Bre-B",
+     "The central bank (Banco de la República) opened Bre-B on 6 October 2025. It carried over 1,700M payments worth 262 trillion pesos in its first year; 76% were for less than 100,000 pesos."
+    ],
+    [
+     "Digital banks",
+     "Nu, Lulo Bank",
+     "Nu had 6.1M customers in September 2026, up 62% in a year, and Lulo Bank had over 600,000 in September 2025. Revolut won its bank licence in September 2026."
+    ],
+    [
+     "Mobile wallets",
+     "Nequi, DaviPlata",
+     "Nequi has 29.3M accounts, 23.8M of them active (September 2026); DaviPlata has more than 20M customers."
+    ],
+    [
+     "Robo-advisers",
+     "Tyba, partly",
+     "Credicorp’s fund app Tyba comes closest; no full robo-adviser was found."
+    ],
+    [
+     "Gaps",
+     "Open finance in use",
+     "Mandatory by decree since April 2026, but the deadline for the regulator’s timetable moved to April 2027."
+    ]
+   ],
+   "different": "Colombia’s instant payments took off in one year: Bre-B reached 35.5 payments per person in its first year, behind only Brazil’s Pix (44.8 in 2021) and far ahead of the first years of Australia, Thailand, Mexico and India, by the central bank’s estimate. Cash is still the main way to pay for 66% of people, down from 90% in 2019.",
+   "regulation": {
+    "frac": 0.7,
+    "label": "7 out of 10",
+    "text": "The SFC licenses banks and wallets and the central bank runs Bre-B: Bre-B opens to the public (October 2025), Decree 368 makes open finance mandatory (April 2026), Decree 1489 gives the SFC six more months (October 2026), and a new bill would register crypto platforms (December 2026). Consumer loan rates are capped at 29.27% a year in December 2026."
+   },
+   "stability": "Abelardo de la Espriella has been president since 7 August 2026, after winning the June runoff with 49.66% against 48.70% for Iván Cepeda. Congress passed his fiscal rescue law on 21 December 2026. World Bank political stability: −0.95 on a scale from −2.5 to +2.5 (2025).",
+   "business": "World Bank B-READY 2025, out of 100: regulatory framework 75, public services 74, operational efficiency 59. Utility services scored 88 and international trade 48. Moody’s kept its Baa3 rating on 17 December 2026 but cut the outlook to negative.",
+   "hub": {
+    "city": "Bogotá",
+    "airport": "Bogotá, El Dorado (BOG)",
+    "lon": -74.15,
+    "lat": 4.7
+   },
+   "airport": [
+    [
+     "45.8M",
+     "passengers in 2024, a record"
+    ],
+    [
+     "~51%",
+     "of the airport’s slots are Avianca’s"
+    ],
+    [
+     "102",
+     "aircraft in the Avianca fleet"
+    ]
+   ],
+   "flightsNote": "Nonstop cities as counted in the film, from the airport’s English and Spanish Wikipedia tables checked against December 2026 airline news. Not counted: Amsterdam, Zurich, Istanbul, Doha and Dubai, whose flights from Bogotá stop on the way; Río Hato (charter); and Porlamar and Barcelona in Venezuela, which only one of the two tables lists. Brasília is due to end on 31 January 2027.",
+   "routes": [
+    {
+     "city": "Quito",
+     "lon": -78.36,
+     "lat": -0.13,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Guayaquil",
+     "lon": -79.88,
+     "lat": -2.16,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Lima",
+     "lon": -77.11,
+     "lat": -12.02,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Cusco",
+     "lon": -71.94,
+     "lat": -13.54,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "La Paz",
+     "lon": -68.19,
+     "lat": -16.51,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Santa Cruz",
+     "lon": -63.14,
+     "lat": -17.64,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Asunción",
+     "lon": -57.52,
+     "lat": -25.24,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Santiago de Chile",
+     "lon": -70.79,
+     "lat": -33.39,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Buenos Aires",
+     "lon": -58.42,
+     "lat": -34.56,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Córdoba",
+     "lon": -64.21,
+     "lat": -31.32,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Montevideo",
+     "lon": -56.03,
+     "lat": -34.84,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "São Paulo",
+     "lon": -46.47,
+     "lat": -23.44,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Rio de Janeiro",
+     "lon": -43.25,
+     "lat": -22.81,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Brasília",
+     "lon": -47.92,
+     "lat": -15.87,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Belém",
+     "lon": -48.48,
+     "lat": -1.38,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Manaus",
+     "lon": -60.05,
+     "lat": -3.04,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Georgetown",
+     "lon": -58.25,
+     "lat": 6.5,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Caracas",
+     "lon": -66.99,
+     "lat": 10.6,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Valencia (Venezuela)",
+     "lon": -67.93,
+     "lat": 10.15,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Maracaibo",
+     "lon": -71.73,
+     "lat": 10.56,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Aruba",
+     "lon": -70.02,
+     "lat": 12.5,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Curaçao",
+     "lon": -68.96,
+     "lat": 12.19,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "San Juan",
+     "lon": -66,
+     "lat": 18.44,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Santo Domingo",
+     "lon": -69.67,
+     "lat": 18.43,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Punta Cana",
+     "lon": -68.36,
+     "lat": 18.57,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Puerto Plata",
+     "lon": -70.57,
+     "lat": 19.76,
+     "region": "Latin America & Caribbean",
+     "seasonal": true
+    },
+    {
+     "city": "Havana",
+     "lon": -82.41,
+     "lat": 22.99,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Montego Bay",
+     "lon": -77.91,
+     "lat": 18.5,
+     "region": "Latin America & Caribbean",
+     "seasonal": true
+    },
+    {
+     "city": "Panama City",
+     "lon": -79.38,
+     "lat": 9.07,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "San José",
+     "lon": -84.21,
+     "lat": 9.99,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "San Salvador",
+     "lon": -89.06,
+     "lat": 13.44,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Guatemala City",
+     "lon": -90.53,
+     "lat": 14.58,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Mexico City",
+     "lon": -99.07,
+     "lat": 19.44,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Cancún",
+     "lon": -86.87,
+     "lat": 21.04,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Guadalajara",
+     "lon": -103.31,
+     "lat": 20.52,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Monterrey",
+     "lon": -100.11,
+     "lat": 25.78,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Miami",
+     "lon": -80.29,
+     "lat": 25.79,
+     "region": "North America"
+    },
+    {
+     "city": "Fort Lauderdale",
+     "lon": -80.15,
+     "lat": 26.07,
+     "region": "North America"
+    },
+    {
+     "city": "Orlando",
+     "lon": -81.24,
+     "lat": 28.78,
+     "region": "North America"
+    },
+    {
+     "city": "Tampa",
+     "lon": -82.69,
+     "lat": 27.91,
+     "region": "North America"
+    },
+    {
+     "city": "Atlanta",
+     "lon": -84.43,
+     "lat": 33.64,
+     "region": "North America"
+    },
+    {
+     "city": "Houston",
+     "lon": -95.34,
+     "lat": 29.98,
+     "region": "North America"
+    },
+    {
+     "city": "Dallas",
+     "lon": -97.04,
+     "lat": 32.9,
+     "region": "North America"
+    },
+    {
+     "city": "Washington",
+     "lon": -77.46,
+     "lat": 38.94,
+     "region": "North America"
+    },
+    {
+     "city": "New York",
+     "lon": -74.17,
+     "lat": 40.69,
+     "region": "North America"
+    },
+    {
+     "city": "Boston",
+     "lon": -71.01,
+     "lat": 42.36,
+     "region": "North America"
+    },
+    {
+     "city": "Chicago",
+     "lon": -87.9,
+     "lat": 41.98,
+     "region": "North America"
+    },
+    {
+     "city": "Toronto",
+     "lon": -79.63,
+     "lat": 43.68,
+     "region": "North America"
+    },
+    {
+     "city": "Montréal",
+     "lon": -73.74,
+     "lat": 45.47,
+     "region": "North America"
+    },
+    {
+     "city": "Madrid",
+     "lon": -3.56,
+     "lat": 40.47,
+     "region": "Europe"
+    },
+    {
+     "city": "Barcelona",
+     "lon": 2.08,
+     "lat": 41.3,
+     "region": "Europe"
+    },
+    {
+     "city": "Paris",
+     "lon": 2.55,
+     "lat": 49.01,
+     "region": "Europe"
+    },
+    {
+     "city": "London",
+     "lon": -0.45,
+     "lat": 51.47,
+     "region": "Europe"
+    },
+    {
+     "city": "Frankfurt",
+     "lon": 8.57,
+     "lat": 50.03,
+     "region": "Europe"
+    }
+   ],
+   "takeaways": [
+    "1,700M+ payments on Bre-B in its first year; only Brazil’s Pix started faster, per person.",
+    "29.3M Nequi accounts, ahead of DaviPlata (20M+) and Nu, up 62% to 6.1M customers.",
+    "$13.0B of oil and products exported in January to October 2026; gold jumped to $6.6B."
+   ],
+   "sources": [
+    [
+     "World Bank WDI 2025"
+    ],
+    [
+     "World Bank / ITU 2024"
+    ],
+    [
+     "World Bank, GDP per capita (current US$)",
+     "https://api.worldbank.org/v2/country/COL/indicator/NY.GDP.PCAP.CD?format=json"
+    ],
+    [
+     "Yahoo Noticias, Bre-B first-year review, October 2026",
+     "https://es-us.noticias.yahoo.com/bre-b-registr%C3%B3-1-700-202000869.html"
+    ],
+    [
+     "Mobile Time, Bre-B after one year, October 2026",
+     "https://mobiletime.la/noticias/06/10/2026/bre-b-cumple-un-ano-colombia/"
+    ],
+    [
+     "OFI, Bre-B in figures, November 2026",
+     "https://openfinance.institute/noticias/bre-b-en-cifras"
+    ],
+    [
+     "Grupo Cibest, Form 6-K, Q3 2026",
+     "https://www.sec.gov/Archives/edgar/data/2058897/000205889726000335/grupocibestsa6-kpr3q26.htm"
+    ],
+    [
+     "Motley Fool, Cibest Q3 2026 call: Nequi spin-off",
+     "https://www.fool.com/earnings/call-transcripts/2026/11/10/grupo-cibest-cib-q3-2026-earnings-call-transcript/"
+    ],
+    [
+     "Semana, DaviPlata customers, 2026",
+     "https://www.semana.com/economia/empresas/articulo/daviplata-se-convierte-en-neobanco-y-amplia-su-apuesta-crediticia/202600/"
+    ],
+    [
+     "El Colombiano, Nu Colombia, November 2026",
+     "https://www.elcolombiano.com/negocios/nu-colombia-clientes-tarjetas-credito-resultados-tercer-trimestre-2026-IB43532486"
+    ],
+    [
+     "LatamFintech, Lulo Bank customers",
+     "https://www.latamfintech.co/articles/lulo-bank-neobanco-100-digital-alcanza-600k-usuarios-en-colombia-para-democratizar-el-acceso-al-credito-y-la-inversion"
+    ],
+    [
+     "La República, Revolut bank licence, September 2026",
+     "https://www.larepublica.co/finanzas/revolut-recibio-por-parte-de-la-superfinanciera-la-aprobacion-para-operar-como-un-banco-4482265"
+    ],
+    [
+     "Bolsillos con Propósito, Tyba, 2026",
+     "https://bolsillosconproposito.co/blog/trii-tyba-hapi-comparacion-colombia"
+    ],
+    [
+     "OFI, Decree 1489 of 2026",
+     "https://openfinance.institute/noticias/decreto-1489-de-2026-plazos-finanzas-abiertas"
+    ],
+    [
+     "Holland & Knight, Decree 368 of 2026",
+     "https://www.hklaw.com/en/insights/publications/2026/04/nuevo-decreto-incorpora-el-sistema-de-finanzas-abiertas-en-colombia"
+    ],
+    [
+     "DiarioBitcoin, crypto bill 545, December 2026",
+     "https://www.diariobitcoin.com/colombia/colombia-vuelve-a-intentar-regular-las-criptos-la-superfinanciera-pasaria-a-vigilar-las-plataformas/"
+    ],
+    [
+     "Ámbito Jurídico, interest cap for December 2026",
+     "https://www.ambitojuridico.com/noticias/comercial/tasa-de-usura-para-diciembre-sera-de-2927"
+    ],
+    [
+     "DANE, exports, October 2026",
+     "https://www.dane.gov.co/index.php/estadisticas-por-tema/comercio-internacional/exportaciones"
+    ],
+    [
+     "Analdex, exports report, December 2026",
+     "https://analdex.org/2026/12/09/informe-mensual-de-exportaciones-colombianas-octubre-de-2026/"
+    ],
+    [
+     "DANE, imports bulletin, October 2026",
+     "https://www.dane.gov.co/files/operaciones/IMP/bol-IMP-oct2026.pdf"
+    ],
+    [
+     "Finanzas Digital, trade deficit, December 2026",
+     "https://finanzasdigital.com/deficit-comercial-de-colombia-repunta-interanual-octubre/"
+    ],
+    [
+     "Wikipedia, 2026 Colombian presidential election",
+     "https://en.wikipedia.org/wiki/2026_Colombian_presidential_election"
+    ],
+    [
+     "Infobae, fiscal rescue law passed, December 2026",
+     "https://www.infobae.com/colombia/2026/12/21/congreso-aprobo-la-ley-de-rescate-economico-y-ahora-pasa-a-sancion-presidencial-estos-son-los-cambios-que-contempla/"
+    ],
+    [
+     "La FM, Moody’s outlook, December 2026",
+     "https://www.lafm.com.co/economia/moodys-perspectiva-calificacion-crediticia-ley-rescate-420586"
+    ],
+    [
+     "World Bank WGI, political stability",
+     "https://api.worldbank.org/v2/country/COL/indicator/GOV_WGI_PV.EST?source=3&format=json"
+    ],
+    [
+     "World Bank, B-READY 2025: Colombia",
+     "https://www.worldbank.org/content/dam/sites/b-ready/documents/pdf/economy/2025/colombia-2025.pdf"
+    ],
+    [
+     "Wikipedia, El Dorado International Airport",
+     "https://en.wikipedia.org/wiki/El_Dorado_International_Airport"
+    ],
+    [
+     "Wikipedia (Spanish), airlines and destinations at El Dorado",
+     "https://es.wikipedia.org/wiki/Anexo:Aerol%C3%ADneas_y_destinos_del_Aeropuerto_Internacional_El_Dorado"
+    ],
+    [
+     "Semana, new international routes, December 2026",
+     "https://www.semana.com/turismo/articulo/colombia-cerrara-2026-con-14-nuevas-rutas-aereas-internacionales/202610/"
+    ],
+    [
+     "La República, December 2026 routes",
+     "https://www.larepublica.co/empresas/siete-nuevas-rutas-internacionales-comenzaran-a-operar-en-diciembre-en-colombia-4542621"
+    ],
+    [
+     "Portafolio, El Dorado passengers and cargo",
+     "https://www.portafolio.co/negocios/empresas/el-dorado-cierra-2025-con-record-de-pasajeros-nuevas-rutas-y-certificaciones-internacionales-484966"
+    ],
+    [
+     "Latin Times, El Dorado slots, 2026",
+     "https://www.latintimes.com/bogota-el-dorado-airport-congestion-latam-growth-601562"
+    ],
+    [
+     "Wikipedia, Avianca fleet",
+     "https://en.wikipedia.org/wiki/Avianca"
+    ]
+   ],
+   "video": "videos/day18.mp4",
+   "thumb": "thumbs/day18.jpg",
+   "grid": {
+    "bank": {
+     "s": "y",
+     "t": "Nu, Lulo Bank"
+    },
+    "rail": {
+     "s": "y",
+     "t": "Bre-B"
+    },
+    "wallet": {
+     "s": "y",
+     "t": "Nequi, DaviPlata"
+    },
+    "robo": {
+     "s": "p",
+     "t": "Tyba, partly"
     }
    }
   }
