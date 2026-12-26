@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "episodes": [
   {
    "n": 1,
@@ -8436,6 +8436,358 @@
     "wallet": {
      "s": "y",
      "t": "Deuna, Peigo"
+    },
+    "robo": {
+     "s": "n",
+     "t": "None"
+    }
+   }
+  },
+  {
+   "n": 20,
+   "country": "Saint Kitts and Nevis",
+   "internetPct": 76.9,
+   "accent": "#007A3D",
+   "population": [
+    "46,922",
+    "World Bank, 2025"
+   ],
+   "gdp": [
+    "$25,010",
+    "World Bank, 2025"
+   ],
+   "gdpValue": 25010,
+   "headline": {
+    "exports": "Sunshine first, then electronics",
+    "imports": "Fuel, boats and cars",
+    "fintech": "One local wallet leads the way",
+    "politics": "Passport sales are ending"
+   },
+   "exports": {
+    "total": "$575.3M",
+    "note": "Exports of goods and services, 2025 (World Bank). Services earned $528.8M, 78% of it travel; goods $46.5M. The bars show the top goods in partner countries’ records (UN Comtrade, 2025).",
+    "items": [
+     [
+      "Measuring devices",
+      8.95,
+      "$9.0M"
+     ],
+     [
+      "Control panels",
+      4.47,
+      "$4.5M"
+     ],
+     [
+      "Transformers",
+      2.6,
+      "$2.6M"
+     ],
+     [
+      "Ciders, similar",
+      2.29,
+      "$2.3M"
+     ]
+    ]
+   },
+   "imports": {
+    "total": "$706.7M",
+    "note": "Imports of goods and services, 2025 (World Bank). The bars show the top goods in 2024 (OEC), when the United States supplied $141M of $293M.",
+    "items": [
+     [
+      "Refined petroleum",
+      30.7,
+      "$30.7M"
+     ],
+     [
+      "Leisure boats",
+      27.8,
+      "$27.8M"
+     ],
+     [
+      "Cars",
+      15.5,
+      "$15.5M"
+     ],
+     [
+      "Poultry meat",
+      8.21,
+      "$8.2M"
+     ]
+    ]
+   },
+   "trade": "deficit",
+   "balance": "Trade deficit in goods and services of $131.4M in 2025, up from $79.3M in 2024 (World Bank)",
+   "fintech": [
+    [
+     "Central bank rail",
+     "DCash, then a fast payment system",
+     "The ECCB’s DCash digital currency pilot ended in January 2024; in February 2026 the Monetary Council shelved DCash 2.0 to build a regional fast payment system, which is not live yet."
+    ],
+    [
+     "Digital banks",
+     "None",
+     "No digital-only bank was found. National Bank (EC$3.3B in assets, June 2025) is replacing its mobile and online banking with one new platform."
+    ],
+    [
+     "Mobile wallets",
+     "JAD",
+     "Made in Saint Kitts and running since 2018. It paid the government’s Budget Boost to more than 23,000 people in 2025, about EC$36M; the programme returns from January to June 2027."
+    ],
+    [
+     "Credit unions",
+     "Four, with 41,481 members",
+     "Members at the end of 2025, more than the 25,000+ people JAD says it has served in three government programmes."
+    ],
+    [
+     "Gaps",
+     "No robo-adviser, no second local wallet",
+     "Neither was found, and there is no recent count of shops that accept JAD."
+    ]
+   ],
+   "different": "The government made one home-grown wallet mainstream: it paid cost-of-living support into JAD, reaching 15,000 people within days of launch in January 2025 and more than 23,000 over the programme.",
+   "regulation": {
+    "frac": 0.5,
+    "label": "5 out of 10",
+    "text": "The ECCB licenses banks and, under the Payment Systems and Services Bill passed on 18 September 2026, payment and e-money firms; the FSRC registers crypto businesses under the Virtual Asset Act (2020), tightened in June 2026 with capital and custody rules and a 90-day decision limit."
+   },
+   "stability": "Prime Minister Terrance Drew has led since August 2022, when his Labour Party won 6 of 11 seats. In November 2026 he said citizenship sales will be wound down on a timeline agreed with the EU; in December he asked Nevis to pause the Destiny zone, backed by a bitcoin investor. World Bank political stability: +1.13 on a scale from −2.5 to +2.5 (2025).",
+   "business": "World Bank regulatory quality 2025: 66 out of 100, up from 64 in 2024. No B-READY score was found for Saint Kitts and Nevis.",
+   "hub": {
+    "city": "Basseterre",
+    "airport": "Basseterre, Robert L. Bradshaw (SKB)",
+    "lon": -62.72,
+    "lat": 17.31
+   },
+   "airport": [
+    [
+     "1M+",
+     "visitors in 2025, cruises included"
+    ],
+    [
+     "78,077",
+     "arrivals in the 2024–25 high season"
+    ],
+    [
+     "2 a week",
+     "flights to London, but via Antigua"
+    ]
+   ],
+   "flightsNote": "Cities as counted in the film, from the airport’s Wikipedia table checked against airline news (December 2026). New York covers JFK (all year) and Newark (seasonal). British Airways flies to London with a stop in Antigua, so London is not counted; Nevis is domestic. St. Barths started on 20 November 2026.",
+   "routes": [
+    {
+     "city": "Miami",
+     "lon": -80.29,
+     "lat": 25.8,
+     "region": "North America"
+    },
+    {
+     "city": "New York",
+     "lon": -73.78,
+     "lat": 40.64,
+     "region": "North America"
+    },
+    {
+     "city": "Charlotte",
+     "lon": -80.94,
+     "lat": 35.21,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Atlanta",
+     "lon": -84.43,
+     "lat": 33.64,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Toronto",
+     "lon": -79.63,
+     "lat": 43.68,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Santo Domingo",
+     "lon": -69.67,
+     "lat": 18.43,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "San Juan",
+     "lon": -66,
+     "lat": 18.44,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "St. Thomas",
+     "lon": -64.97,
+     "lat": 18.34,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Tortola",
+     "lon": -64.54,
+     "lat": 18.44,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Anguilla",
+     "lon": -63.06,
+     "lat": 18.2,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "St. Maarten",
+     "lon": -63.11,
+     "lat": 18.04,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "St. Barths",
+     "lon": -62.84,
+     "lat": 17.9,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "St. John's",
+     "lon": -61.79,
+     "lat": 17.14,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Dominica",
+     "lon": -61.3,
+     "lat": 15.55,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Bridgetown",
+     "lon": -59.49,
+     "lat": 13.07,
+     "region": "Latin America & Caribbean"
+    }
+   ],
+   "takeaways": [
+    "23,000+ people were paid through one local wallet, JAD, in 2025; EC$36M went out.",
+    "A new payments law passed in September 2026; still no digital bank, no robo-adviser and no live instant rail.",
+    "$528.8M of services sold abroad in 2025, mostly travel; goods exports were $46.5M."
+   ],
+   "sources": [
+    [
+     "World Bank WDI 2025",
+     "https://data.worldbank.org/country/st-kitts-and-nevis"
+    ],
+    [
+     "World Bank / ITU 2024"
+    ],
+    [
+     "SKNIS, Budget Boost: 15,000 registered",
+     "https://www.sknis.gov.kn/2025/01/17/over-15000-beneficiaries-embrace-the-budget-boost-wallet-as-fund-disbursement-begins/"
+    ],
+    [
+     "SKNIS, Budget Boost figures, March 2025",
+     "https://www.sknis.gov.kn/2025/03/10/bbw-well-received-prime-minister-drew-releases-figures/"
+    ],
+    [
+     "SKN Pulse, Budget Boost returns, December 2026",
+     "https://sknpulse.com/budget-boost-wallet-returns-with-250-monthly-payments-and-expanded-support-for-pensioners/"
+    ],
+    [
+     "JAD",
+     "https://jad.cash/"
+    ],
+    [
+     "National Bank, core banking upgrade",
+     "https://www.sknanb.com/core_banking_upgrade/"
+    ],
+    [
+     "National Bank, accounts to June 2025",
+     "https://www.ecseonline.com/wp-content/uploads/2025/12/SKNANB-June-Consolidated-Fin-Statements-2025-FINAL-signed.pdf"
+    ],
+    [
+     "CCCU, Annual Report 2025",
+     "https://caribccu.coop/wp-content/uploads/2026/06/CCCU-Annual-Report-2025_FINAL_V4C.pdf"
+    ],
+    [
+     "Times Caribbean, Nevis bank judgments",
+     "https://timescaribbeanonline.com/millions-at-stake-nevis-high-court-orders-major-depositor-payments-as-boni-faces-possible-licence-revocation-and-hamilton-reserve-bank-possible-suspension-amid-intense-court-scrutiny/"
+    ],
+    [
+     "Discover Montserrat, ECCB suspends DCash 2.0",
+     "https://discovermni.com/2026/02/16/eccb-suspends-dcash-2-0-to-prioritise-regional-fast-payment-system/"
+    ],
+    [
+     "SKNIS, payments bill passed",
+     "https://www.sknis.gov.kn/2026/09/18/payment-systems-and-services-bill-2026-passed-in-national-assembly/"
+    ],
+    [
+     "Elliott-Hamilton Law, virtual asset rules 2026",
+     "https://elliotthamilton.com/insights/saint-kitts-and-nevis-rewrites-its-virtual-asset-rulebook-for-2026"
+    ],
+    [
+     "FSRC, virtual assets",
+     "https://www.fsrc.kn/law-library/virtual-assets"
+    ],
+    [
+     "Promote:Global, exports (UN Comtrade 2025)",
+     "https://www.promoteglobal.org/explore/saint-kitts-and-nevis/export"
+    ],
+    [
+     "OEC, 2024 trade",
+     "https://oec.world/en/profile/country/kna"
+    ],
+    [
+     "Wikipedia, 2022 election",
+     "https://en.wikipedia.org/wiki/2022_Saint_Kitts_and_Nevis_general_election"
+    ],
+    [
+     "IMI Daily, CBI programme to close",
+     "https://www.imidaily.com/caribbean/st-kitts-to-wind-down-cbi-program-no-responsible-leader-would-gamble-with-that/"
+    ],
+    [
+     "SKNIS, Drew on the Destiny proposal",
+     "https://www.sknis.gov.kn/2026/12/21/sometimes-courage-is-saying-no-humbling-yourself-and-stepping-back-says-prime-minister-drew-to-premier-brantley-on-destiny-proposal/"
+    ],
+    [
+     "World Bank WGI",
+     "https://www.worldbank.org/en/publication/worldwide-governance-indicators"
+    ],
+    [
+     "Wikipedia (SKB)",
+     "https://en.wikipedia.org/wiki/Robert_L._Bradshaw_International_Airport"
+    ],
+    [
+     "Book Nevis, winter flights 2026/27",
+     "https://booknevis.com/flights-to-st-kitts/"
+    ],
+    [
+     "Caribbean Journal, St Barths route",
+     "https://www.caribjournal.com/2026/11/20/st-kitts-st-barth-flights/"
+    ],
+    [
+     "Times Caribbean, ECCB 2025 update",
+     "https://timescaribbeanonline.com/eccb-update-sounds-fiscal-alarm-for-st-kitts-and-nevis-ec405m-deficit-weak-tax-collections-spending-overruns-and-debt-risks-expose-governments-fiscal-challenge/"
+    ],
+    [
+     "Caribbean Journal, arrivals",
+     "https://www.caribjournal.com/2025/05/20/st-kitts-island-travel/"
+    ]
+   ],
+   "video": "videos/day20.mp4",
+   "thumb": "thumbs/day20.jpg",
+   "grid": {
+    "bank": {
+     "s": "n",
+     "t": "None"
+    },
+    "rail": {
+     "s": "p",
+     "t": "DCash, then a fast rail"
+    },
+    "wallet": {
+     "s": "y",
+     "t": "JAD"
     },
     "robo": {
      "s": "n",
