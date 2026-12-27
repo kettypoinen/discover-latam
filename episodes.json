@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "episodes": [
   {
    "n": 1,
@@ -8788,6 +8788,447 @@
     "wallet": {
      "s": "y",
      "t": "JAD"
+    },
+    "robo": {
+     "s": "n",
+     "t": "None"
+    }
+   }
+  },
+  {
+   "n": 21,
+   "country": "Venezuela",
+   "internetPct": 76.7,
+   "accent": "#CF142B",
+   "population": [
+    "28.5M",
+    "World Bank, 2025"
+   ],
+   "gdp": [
+    "$3,495",
+    "World Bank, 2025"
+   ],
+   "gdpValue": 3495,
+   "headline": {
+    "exports": "Crude, and very little else",
+    "imports": "An oil giant that imports fuel",
+    "fintech": "Phone payments beat the card",
+    "politics": "After Maduro, no election date"
+   },
+   "exports": {
+    "total": "$13.9B",
+    "note": "Goods exports in 2024 (OEC); the United States took $6.3B. For January to October 2026 the NGO Transparencia Venezuela puts oil and fuel exports at $26.1B. In November 2026 exports slid to 969,000 barrels a day, a nine-month low (Reuters).",
+    "items": [
+     [
+      "Crude oil",
+      9810,
+      "$9.8B"
+     ],
+     [
+      "Petroleum coke",
+      483,
+      "$483M"
+     ],
+     [
+      "Alcohol derivatives",
+      446,
+      "$446M"
+     ],
+     [
+      "Gold",
+      319,
+      "$319M"
+     ],
+     [
+      "Scrap iron",
+      311,
+      "$311M"
+     ]
+    ]
+   },
+   "imports": {
+    "total": "$4.1B",
+    "note": "Total: goods imports in January to March 2026 (BCV). Products: 2024 (OEC), when China sold it $4.8B and the United States $4.1B.",
+    "items": [
+     [
+      "Refined petroleum",
+      2320,
+      "$2.3B"
+     ],
+     [
+      "Motorcycles",
+      370,
+      "$370M"
+     ],
+     [
+      "Telephones",
+      366,
+      "$366M"
+     ],
+     [
+      "Corn",
+      313,
+      "$313M"
+     ]
+    ]
+   },
+   "trade": "surplus",
+   "balance": "Goods trade surplus of $3.7B in January to March 2026 (exports $7.8B, imports $4.1B), up from $2.0B a year earlier (BCV, latest figures found)",
+   "fintech": [
+    [
+     "Central bank rail",
+     "Pago Móvil, partly",
+     "Instant payments between banks since 2017. The banks’ networks run it and the central bank (BCV) sets the fees: 5.4B payments in 2025, and about 13M a day in November 2026 (Suiche 7B)."
+    ],
+    [
+     "Digital banks",
+     "N58 Banco Digital",
+     "Licensed in 2023 as the first fully digital bank. It began with firms; its mobile app came out in December 2026."
+    ],
+    [
+     "Mobile wallets",
+     "Zinli, Wally",
+     "Dollar wallets, each with over 1M installs on Google Play. Users of Kontigo, a digital-dollar wallet, said withdrawals froze on 6 November 2026, amid reports that its licence had been suspended."
+    ],
+    [
+     "Robo-advisers",
+     "None",
+     "No automated investing service was found."
+    ],
+    [
+     "Gaps",
+     "A shared credit file",
+     "Pay-later apps cannot see what a customer already owes elsewhere."
+    ]
+   ],
+   "different": "Cashea, a buy now, pay later app, brought consumer credit back to a country where banks hardly lend. Its users went from 1.2M at the end of 2023 to 12M in October 2026 (company figures). It raised $100M in two rounds in 2026, over 50,000 shops take it, and it says at most $1.12 goes unpaid for every $100 of sales.",
+   "regulation": {
+    "frac": 0.7,
+    "label": "7 out of 10",
+    "text": "Sudeban oversees banks and the tech firms that serve them, and the BCV caps payment fees: rules for fintechs that work with banks (June 2021), the first fully digital bank, N58, is approved (August 2023), new minimum capital for banks (March 2026), and banks are reportedly told to cut off the wallet Kontigo (November 2026). Banks must park 73% of bolívar demand and savings deposits at the central bank."
+   },
+   "stability": "Delcy Rodríguez has been acting president since January 2026, named by the top court after US forces captured Nicolás Maduro on 3 January. Twin earthquakes struck on 24 June 2026; the official count was 6,125 dead by August. A presidential vote is promised but had no date in December 2026. World Bank political stability: −1.51 on a scale from −2.5 to +2.5 (2025).",
+   "business": "Index of Economic Freedom 2026: 27.3 out of 100, 174th in the world and 31st of 32 in the Americas. Prices rose 306.8% in the year to November 2026 (BCV). No B-READY score was found.",
+   "hub": {
+    "city": "Caracas",
+    "airport": "Caracas, Simón Bolívar (CCS)",
+    "lon": -66.99,
+    "lat": 10.6
+   },
+   "airport": [
+    [
+     "208,906",
+     "passengers in the first month after it reopened in September 2026"
+    ],
+    [
+     "178",
+     "international flights a week (November 2026)"
+    ],
+    [
+     "2027",
+     "or later: main terminal reopens in part (after June)"
+    ]
+   ],
+   "flightsNote": "Nonstop cities as counted in the film, from the airport’s Wikipedia table checked against airline news to December 2026. The airport has worked from temporary terminals since September, after the June earthquakes. Doha is nonstop from Caracas; the flight from Doha stops in Bogotá. Not counted: Tenerife (Plus Ultra stopped flying in November); Quito, Cancún, Punta Cana, Manaus, Barbados, St Vincent, Guangzhou and Funchal, for which no current flights could be confirmed; and Santiago, Houston, Rome and other routes due in 2027.",
+   "routes": [
+    {
+     "city": "Bogotá",
+     "lon": -74.15,
+     "lat": 4.7,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Medellín",
+     "lon": -75.43,
+     "lat": 6.17,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Panama City",
+     "lon": -79.38,
+     "lat": 9.07,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "São Paulo",
+     "lon": -46.47,
+     "lat": -23.43,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Santo Domingo",
+     "lon": -69.67,
+     "lat": 18.43,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Mexico City",
+     "lon": -99.02,
+     "lat": 19.74,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Havana",
+     "lon": -82.41,
+     "lat": 22.99,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Curaçao",
+     "lon": -68.96,
+     "lat": 12.19,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Aruba",
+     "lon": -70.02,
+     "lat": 12.5,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Port of Spain",
+     "lon": -61.34,
+     "lat": 10.6,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Miami",
+     "lon": -80.29,
+     "lat": 25.79,
+     "region": "North America"
+    },
+    {
+     "city": "Madrid",
+     "lon": -3.56,
+     "lat": 40.47,
+     "region": "Europe"
+    },
+    {
+     "city": "Lisbon",
+     "lon": -9.13,
+     "lat": 38.77,
+     "region": "Europe"
+    },
+    {
+     "city": "Istanbul",
+     "lon": 28.75,
+     "lat": 41.26,
+     "region": "Europe"
+    },
+    {
+     "city": "Doha",
+     "lon": 51.61,
+     "lat": 25.27,
+     "region": "Middle East"
+    }
+   ],
+   "takeaways": [
+    "12M Cashea users in October 2026, up from 1.2M at the end of 2023: credit without a bank.",
+    "5.4B Pago Móvil payments in 2025; it has topped card terminals since July that year.",
+    "$26.1B of oil and fuel exports in January to October 2026, by one NGO’s estimate."
+   ],
+   "sources": [
+    [
+     "World Bank WDI 2025"
+    ],
+    [
+     "World Bank / ITU 2024"
+    ],
+    [
+     "World Bank, GDP per capita (current US$)",
+     "https://api.worldbank.org/v2/country/VEN/indicator/NY.GDP.PCAP.CD?format=json"
+    ],
+    [
+     "Datamétrica, Pago Móvil on BCV data, September 2026",
+     "https://grupodatametrica.com/es/insights/pago-movil-supera-al-punto-de-venta"
+    ],
+    [
+     "Confirmado, Suiche 7B on Pago Móvil, November 2026",
+     "https://confirmado.com.ve/pago-movil-se-consolida-como-el-primer-canal-transaccional-de-venezuela-con-13-millones-de-operaciones-diarias/"
+    ],
+    [
+     "El Diario, BCV payment fees, August 2026",
+     "https://eldiario.com/2026/08/16/comisiones-bancarias-bcv/"
+    ],
+    [
+     "El Estímulo, N58 mobile app, December 2026",
+     "https://elestimulo.com/elinteres/banca/2026-12-18/n58-banco-digital-venezuela-aplicacion-movil/"
+    ],
+    [
+     "Finanzas Digital, N58 approved, August 2023",
+     "https://finanzasdigital.com/gaceta-oficial-n42-693-sudeban-autoriza-funcionamiento-de-un-banco-microfinanciero-digital/"
+    ],
+    [
+     "Sectoriales, Cashea’s growth, August 2026",
+     "https://www.sectoriales.com/por-que-credicorp-apuesta-por-fintech-cashea/"
+    ],
+    [
+     "Banca y Negocios, Cashea at 8.6M users, September 2025",
+     "https://www.bancaynegocios.com/cashea-proyecta-facturar-us200-millones-este-ano-y-concentra-90-del-credito-al-consumo/"
+    ],
+    [
+     "Arepa Tecnológica, Cashea at 12M users, October 2026",
+     "https://arepatecnologica.com/cashea-financiar-carros-viviendas-12-millones-usuarios/"
+    ],
+    [
+     "El Pitazo, Cashea answers 16 questions, November 2026",
+     "https://elpitazo.net/economia/cashea-responde-a-el-pitazo-sobre-los-retrasos-en-pagos-su-financiamiento-y-quien-supervisa-sus-operaciones/"
+    ],
+    [
+     "Ecosistema, Cashea raises $100M, July 2026",
+     "https://ecosistemag.com/cashea-levanta-100-millones-que-sigue-para-la-empresa/"
+    ],
+    [
+     "Forbes Chile, Cashea’s two rounds, July 2026",
+     "https://forbes.cl/negocios/2026-07-24/cachea-la-fintech-venezolana-con-raices-chilenas-que-le-ha-devuelto-el-credito-a-venezuela/"
+    ],
+    [
+     "Google Play, Cashea",
+     "https://play.google.com/store/apps/details?id=com.cashea.app&hl=en"
+    ],
+    [
+     "Google Play, Krece",
+     "https://play.google.com/store/apps/details?id=com.application.krece&hl=en"
+    ],
+    [
+     "Google Play, CrediTotal",
+     "https://play.google.com/store/apps/details?id=com.hazling.creditotal&hl=en"
+    ],
+    [
+     "Google Play, Zinli",
+     "https://play.google.com/store/apps/details?id=com.zinli.app&hl=en"
+    ],
+    [
+     "Google Play, Wally",
+     "https://play.google.com/store/apps/details?id=com.kinpos.wallytech&hl=en"
+    ],
+    [
+     "Bloomberg Línea, consumer credit and the 73% reserve, 2026",
+     "https://www.bloomberglinea.com/latinoamerica/venezuela/el-credito-al-consumo-crece-en-venezuela-pero-aun-sin-un-historial-comun-para-medir-el-riesgo/"
+    ],
+    [
+     "DiarioBitcoin, Kontigo, November 2026",
+     "https://www.diariobitcoin.com/venezuela/kontigo-enfrentaria-intervencion-en-venezuela-tras-dias-de-quejas-por-retiros-bloqueados/"
+    ],
+    [
+     "CriptoNoticias, Kontigo, November 2026",
+     "https://www.criptonoticias.com/regulacion/kontigo-suspendido-sudeban-venezuela/"
+    ],
+    [
+     "Acceso a la Justicia, fintech rules, 2021",
+     "https://accesoalajusticia.org/sudeban-regula-servicios-de-tecnologia-financiera-fintech/"
+    ],
+    [
+     "Finanzas Digital, bank capital rules, March 2026",
+     "https://finanzasdigital.com/capital-minimo-bancos-casas-cambio-venezuela-2026/"
+    ],
+    [
+     "OEC, Venezuela profile, 2024",
+     "https://oec.world/en/profile/country/ven"
+    ],
+    [
+     "Efecto Cocuyo, oil export estimate, November 2026",
+     "https://efectococuyo.com/economia/transparencia-venezuela-y-jose-guerra-coinciden-hay-opacidad-en-el-manejo-de-ingresos-petroleros/"
+    ],
+    [
+     "La Patilla, oil exports in November 2026",
+     "https://lapatilla.com/2026/12/01/exportaciones-petroleras-de-venezuela-cayeron-10-en-noviembre-y-tocaron-su-nivel-mas-bajo-en-nueve-meses/"
+    ],
+    [
+     "Cactus24, BCV balance of payments, June 2026",
+     "https://cactus24.com.ve/2026/06/22/exportaciones-petroleras-de-venezuela-crecieron-215-en-el-primer-trimestre-segun-bcv/"
+    ],
+    [
+     "Banca y Negocios, BCV exports, June 2026",
+     "https://www.bancaynegocios.com/bcv-exportaciones-totales-subieron-2277-hasta-us7-759-millones-en-el-primer-trimestre/"
+    ],
+    [
+     "Reuters, Rodríguez named interim president, January 2026",
+     "https://www.reuters.com/world/americas/venezuelas-supreme-court-orders-delcy-rodriguez-become-interim-president-2026-01-04/"
+    ],
+    [
+     "Infobae, an election without a date, December 2026",
+     "https://www.infobae.com/venezuela/2026/12/02/machado-y-rodriguez-se-lanzan-en-campana-para-unas-elecciones-que-aun-no-tienen-fecha/"
+    ],
+    [
+     "elsalvador.com, earthquake deaths, August 2026",
+     "https://www.elsalvador.com/noticias/internacional/venezuela-terremotos-muertos-guaira/1286628/2026/"
+    ],
+    [
+     "World Bank WGI, political stability",
+     "https://api.worldbank.org/v2/country/VEN/indicator/GOV_WGI_PV.EST?source=3&format=json"
+    ],
+    [
+     "Heritage Foundation, Venezuela 2026",
+     "https://static.heritage.org/index/pdf/2026/2026_indexofeconomicfreedom_venezuela.pdf"
+    ],
+    [
+     "Finanzas Digital, inflation in November 2026",
+     "https://finanzasdigital.com/inflacion-venezuela-noviembre-2026/"
+    ],
+    [
+     "Wikipedia, Simón Bolívar International Airport",
+     "https://en.wikipedia.org/wiki/Sim%C3%B3n_Bol%C3%ADvar_International_Airport_(Venezuela)"
+    ],
+    [
+     "Aviacionline, flights from the temporary terminals, September 2026",
+     "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/venezuela/estos-son-los-vuelos-disponibles-en-la-terminal-provisoria-del-aeropuerto-de-maiquetia_a6ab2de5b9606ad8515ca9e03"
+    ],
+    [
+     "Aviacionline, Laser to Aruba and Curaçao, October 2026",
+     "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/venezuela/laser-vuelve-a-volar-entre-venezuela-y-aruba_a6ad123e57f0e2f8050c79fb5"
+    ],
+    [
+     "Aviacionline, Conviasa to Mexico and Cuba, November 2026",
+     "https://www.aviacionline.com/english/commercial-aviation/latin-america-and-caribbean/venezuela/conviasa-resumes-flights-to-mexico-and-cuba-after-suspending-them-in-october_a6af275fb4622b038fce878f2"
+    ],
+    [
+     "El Pitazo, Qatar Airways to Doha, November 2026",
+     "https://elpitazo.net/regiones/tres-nuevas-rutas-internacionales-se-activaran-desde-maiquetia-barcelona-y-porlamar/"
+    ],
+    [
+     "Publituris, TAP returns to Caracas, October 2026",
+     "https://publituris.pt/2026/10/27/tap-retoma-voos-diretos-para-caracas"
+    ],
+    [
+     "El Diario, Turkish Airlines returns, September 2026",
+     "https://eldiario.com/2026/09/15/turkish-airlines-vuelos-estambul-caracas/"
+    ],
+    [
+     "GlobeNewswire, Caribbean Airlines to Caracas, October 2026",
+     "https://www.globenewswire.com/news-release/2026/10/02/3373923/0/en/caribbean-airlines-enhances-network-operations-with-services-to-toronto-caracas-and-panama.html"
+    ],
+    [
+     "Canarias en Pleno, Plus Ultra stops flying, November 2026",
+     "https://www.canariasenpleno.com/plus-ultra-vuelos-tenerife-caracas/"
+    ],
+    [
+     "La Prensa de Monagas, airport passengers, October 2026",
+     "https://laprensademonagas.com/terminales-temporales-de-maiquetia-registran-mas-de-208-mil-pasajeros-movilizados/"
+    ],
+    [
+     "La Verdad de Monagas, weekly flights (ALAV), November 2026",
+     "https://laverdaddemonagas.com/2026/11/03/unos-170-vuelos-internacionales-salen-desde-maiquetia-a-la-semana/"
+    ],
+    [
+     "El Nacional, terminal reopening, December 2026",
+     "https://www.elnacional.com/2026/12/reapertura-parcial-del-aeropuerto-de-maiquetia-podria-concretarse-despues-del-segundo-semestre-de-2027/"
+    ]
+   ],
+   "video": "videos/day21.mp4",
+   "thumb": "thumbs/day21.jpg",
+   "grid": {
+    "bank": {
+     "s": "y",
+     "t": "N58 Banco Digital"
+    },
+    "rail": {
+     "s": "p",
+     "t": "Pago Móvil, partly"
+    },
+    "wallet": {
+     "s": "y",
+     "t": "Zinli, Wally"
     },
     "robo": {
      "s": "n",
