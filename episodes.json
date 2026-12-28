@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "episodes": [
   {
    "n": 1,
@@ -9229,6 +9229,364 @@
     "wallet": {
      "s": "y",
      "t": "Zinli, Wally"
+    },
+    "robo": {
+     "s": "n",
+     "t": "None"
+    }
+   }
+  },
+  {
+   "n": 22,
+   "country": "Saint Vincent and the Grenadines",
+   "internetPct": 76.2,
+   "accent": "#002674",
+   "population": [
+    "99,924",
+    "World Bank, 2025"
+   ],
+   "gdp": [
+    "$11,964",
+    "World Bank, 2025"
+   ],
+   "gdpValue": 11964,
+   "headline": {
+    "exports": "Sunshine, boats and flour",
+    "imports": "Boats, fuel and chicken",
+    "fintech": "Credit unions do the heavy lifting",
+    "politics": "New government, heavy debt"
+   },
+   "exports": {
+    "total": "$433.7M",
+    "note": "Exports of goods and services, 2025 (World Bank). Services earned $381.8M, 85% of it travel; goods $52.0M. The bars show the top goods in 2024 (OEC), out of $26.9M.",
+    "items": [
+     [
+      "Ships",
+      6.27,
+      "$6.3M"
+     ],
+     [
+      "Leisure boats",
+      3.51,
+      "$3.5M"
+     ],
+     [
+      "Precious metal scrap",
+      2.64,
+      "$2.6M"
+     ],
+     [
+      "Wheat flour",
+      2.08,
+      "$2.1M"
+     ],
+     [
+      "Molluscs",
+      1.92,
+      "$1.9M"
+     ]
+    ]
+   },
+   "imports": {
+    "total": "$670.3M",
+    "note": "Imports of goods and services, 2025 (World Bank). The bars show the top goods in 2024 (OEC), when the United States supplied $126M of $363M.",
+    "items": [
+     [
+      "Leisure boats",
+      29.1,
+      "$29.1M"
+     ],
+     [
+      "Ships",
+      27,
+      "$27.0M"
+     ],
+     [
+      "Refined petroleum",
+      26.8,
+      "$26.8M"
+     ],
+     [
+      "Poultry meat",
+      17.3,
+      "$17.3M"
+     ],
+     [
+      "Cars",
+      12.7,
+      "$12.7M"
+     ]
+    ]
+   },
+   "trade": "deficit",
+   "balance": "Trade deficit in goods and services of $236.6M in 2025, down from $266.6M in 2024 (World Bank)",
+   "fintech": [
+    [
+     "Central bank rail",
+     "DCash, then a fast payment system",
+     "The ECCB’s DCash digital currency pilot ended in January 2024; in February 2026 the Monetary Council shelved DCash 2.0 to build a regional fast payment system, which is not live yet."
+    ],
+    [
+     "Digital banks",
+     "None",
+     "No digital-only bank was found. The Bank of St Vincent and the Grenadines (BOSVG), with a record EC$39.9M net profit in 2025, has the most installed app: 50,000+ on Google Play."
+    ],
+    [
+     "Mobile wallets",
+     "None yet",
+     "No local wallet was found. In March 2026 the government announced plans for digital wallets and QR payments with help from Taiwan."
+    ],
+    [
+     "Credit unions",
+     "Four, with 84,946 members",
+     "Members at the end of 2025, in a country of 99,924 people. The largest, GECCU, had 56,528 members and depositors and EC$503.9M in assets."
+    ],
+    [
+     "Gaps",
+     "No robo-adviser; credit unions not yet on the rail",
+     "GECCU was still applying to join the regional clearing system in its 2026 annual meeting booklet, which would let it send payments directly."
+    ]
+   ],
+   "different": "Credit unions do the work that wallets and digital banks do elsewhere: four of them count 84,946 members in a country of 99,924 people, and the largest, GECCU, grew its assets from EC$351M in 2021 to EC$504M in 2025.",
+   "regulation": {
+    "frac": 0.5,
+    "label": "5 out of 10",
+    "text": "The ECCB licenses banks; the FSA supervises credit unions, insurers and crypto firms. Crypto firms must register since May 2025, but new applications have been suspended since 1 September 2026. A consumer law passed in November 2026 gives customers of non-bank lenders five days to cancel."
+   },
+   "stability": "Prime Minister Godwin Friday took office in November 2025, when his NDP won 14 of 15 elected seats and ended 24 years of Labour rule. Public debt stood at 113% of GDP in 2025 (IMF). Parliament passed the 2027 estimates in December 2026; the budget speech is due on 4 January. World Bank political stability: +1.22 on a scale from −2.5 to +2.5 (2025).",
+   "business": "World Bank regulatory quality 2025: 58 out of 100, about the same as in 2024. No B-READY score was found for Saint Vincent and the Grenadines.",
+   "hub": {
+    "city": "Kingstown",
+    "airport": "Kingstown, Argyle (SVD)",
+    "lon": -61.15,
+    "lat": 13.16
+   },
+   "airport": [
+    [
+     "282,261",
+     "passengers in 2024, a record"
+    ],
+    [
+     "120,599",
+     "overnight visitors in 2025, a record"
+    ],
+    [
+     "5 Sept 2026",
+     "Delta ended its Atlanta flights"
+    ]
+   ],
+   "flightsNote": "Cities as counted in the film, from the airport’s Wikipedia table checked against Discover SVG, Passrider and airline sites (December 2026). Virgin Atlantic flies to London with a stop in Barbados, so London is not counted; seasonal charters and flights within the Grenadines are left out. Dominica covers both of its airports.",
+   "routes": [
+    {
+     "city": "Miami",
+     "lon": -80.29,
+     "lat": 25.8,
+     "region": "North America"
+    },
+    {
+     "city": "New York",
+     "lon": -73.78,
+     "lat": 40.64,
+     "region": "North America"
+    },
+    {
+     "city": "Toronto",
+     "lon": -79.63,
+     "lat": 43.68,
+     "region": "North America"
+    },
+    {
+     "city": "Charlotte",
+     "lon": -80.94,
+     "lat": 35.21,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Bridgetown",
+     "lon": -59.49,
+     "lat": 13.07,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Port of Spain",
+     "lon": -61.34,
+     "lat": 10.6,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Castries",
+     "lon": -60.99,
+     "lat": 14.02,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "St. George's",
+     "lon": -61.79,
+     "lat": 12,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Carriacou",
+     "lon": -61.47,
+     "lat": 12.48,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "St. John's",
+     "lon": -61.79,
+     "lat": 17.14,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Dominica",
+     "lon": -61.3,
+     "lat": 15.55,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "St. Maarten",
+     "lon": -63.11,
+     "lat": 18.04,
+     "region": "Latin America & Caribbean"
+    }
+   ],
+   "takeaways": [
+    "84,946 credit union members in a country of 99,924 people; the largest, GECCU, holds EC$504M.",
+    "No wallet, no digital bank and no robo-adviser were found; a regional fast payment system is still to come.",
+    "$381.8M of services sold abroad in 2025, mostly travel; goods exports were $52.0M."
+   ],
+   "sources": [
+    [
+     "World Bank WDI 2025",
+     "https://data.worldbank.org/country/st-vincent-and-the-grenadines"
+    ],
+    [
+     "World Bank / ITU 2024"
+    ],
+    [
+     "GECCU, 60th AGM booklet (2025 accounts)",
+     "https://geccu.com/wp-content/uploads/2026/08/60th-AGM-Booklet-EDITED-FINAL.pdf"
+    ],
+    [
+     "GECCU, 57th AGM booklet (2021–2022)",
+     "https://geccu.com/wp-content/uploads/2023/05/GECCU-57th-AGM-Booklet-FULL-BOOKLET.pdf"
+    ],
+    [
+     "GECCU, three-year figures",
+     "https://geccu.com/"
+    ],
+    [
+     "CCCU, Annual Report 2025",
+     "https://caribccu.coop/wp-content/uploads/2026/06/CCCU-Annual-Report-2025_FINAL_V4C.pdf"
+    ],
+    [
+     "BOSVG, Annual Report 2025",
+     "https://www.bosvg.com/wp-content/uploads/2026/05/BOSVG-ANNUAL-REPORT-2025_ONLINE_.pdf"
+    ],
+    [
+     "Google Play, BOSVG iBANK",
+     "https://play.google.com/store/apps/details?id=com.mobilearth.bosvg.mobibanking"
+    ],
+    [
+     "Google Play, GECCU",
+     "https://play.google.com/store/apps/details?id=com.geccu.mobilebanking.live"
+    ],
+    [
+     "Google Play, St. Vincent Cooperative Bank",
+     "https://play.google.com/store/apps/details?id=com.mobilearth.svcb.mobibanking"
+    ],
+    [
+     "Google Play, 1st National Bank St. Vincent",
+     "https://play.google.com/store/apps/details?id=com.mobilearth.fnsv.mobibanking"
+    ],
+    [
+     "St Vincent Times, wallets with Taiwan",
+     "https://www.stvincenttimes.com/svg-partners-with-taiwan-to-implement-digital-wallets/"
+    ],
+    [
+     "Discover Montserrat, ECCB suspends DCash 2.0",
+     "https://discovermni.com/2026/02/16/eccb-suspends-dcash-2-0-to-prioritise-regional-fast-payment-system/"
+    ],
+    [
+     "ECCB, 113th Monetary Council communiqué",
+     "https://discovermni.com/2026/07/13/communique-of-the-113th-meeting-of-the-monetary-council-of-the-eastern-caribbean-central-bank/"
+    ],
+    [
+     "iWitness News, FSA consumer law",
+     "https://www.iwnsvg.com/2026/12/01/new-law-protects-customers-of-credit-unions-friendly-societies-fast-cash-lenders/"
+    ],
+    [
+     "Finance Magnates, crypto applications suspended",
+     "https://www.financemagnates.com/cryptocurrency/saint-vincent-regulator-freezes-virtual-asset-applications-existing-submissions-continue/"
+    ],
+    [
+     "LegalBison, Virtual Asset Business Act",
+     "https://legalbison.com/crypto-license/saint-vincent-and-grenadines/"
+    ],
+    [
+     "OEC, 2024 trade",
+     "https://oec.world/en/profile/country/vct"
+    ],
+    [
+     "IMF, 2026 Article IV",
+     "https://www.imf.org/-/media/files/publications/cr/2026/english/1vctea2026001.pdf"
+    ],
+    [
+     "Wikipedia, 2025 election",
+     "https://en.wikipedia.org/wiki/2025_Vincentian_general_election"
+    ],
+    [
+     "iWitness News, 2027 estimates",
+     "https://www.iwnsvg.com/2026/12/19/hooked-on-debt-and-paying-the-price/"
+    ],
+    [
+     "World Bank WGI",
+     "https://www.worldbank.org/en/publication/worldwide-governance-indicators"
+    ],
+    [
+     "Wikipedia (SVD)",
+     "https://en.wikipedia.org/wiki/Argyle_International_Airport"
+    ],
+    [
+     "Discover SVG, flights",
+     "https://discoversvg.com/travel/getting-to-svg/"
+    ],
+    [
+     "Passrider, nonstops from St. Vincent",
+     "https://www.passrider.com/international-nonstop-flights-from-st-vincent/"
+    ],
+    [
+     "SVG Air",
+     "https://flysvgair.com/"
+    ],
+    [
+     "The Vincentian, airport traffic",
+     "https://thevincentian.com/ulp-view-argyle-international-airport-in-lets-celebrate-p29995-107.htm"
+    ],
+    [
+     "St Vincent Times, 2025 arrivals",
+     "https://www.stvincenttimes.com/st-vincent-shatters-tourism-records-with-120k-stay-over-arrivals-in-2025/"
+    ],
+    [
+     "Searchlight, Delta ends Atlanta flights",
+     "https://www.searchlight.vc/press-release/2026/08/07/delta-air-lines-ends-non-stop-flights-aia-september/"
+    ]
+   ],
+   "video": "videos/day22.mp4",
+   "thumb": "thumbs/day22.jpg",
+   "grid": {
+    "bank": {
+     "s": "n",
+     "t": "None"
+    },
+    "rail": {
+     "s": "p",
+     "t": "DCash, then a fast rail"
+    },
+    "wallet": {
+     "s": "n",
+     "t": "None yet"
     },
     "robo": {
      "s": "n",
