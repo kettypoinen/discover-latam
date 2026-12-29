@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "episodes": [
   {
    "n": 1,
@@ -9587,6 +9587,858 @@
     "wallet": {
      "s": "n",
      "t": "None yet"
+    },
+    "robo": {
+     "s": "n",
+     "t": "None"
+    }
+   }
+  },
+  {
+   "n": 23,
+   "country": "Panama",
+   "internetPct": 72.8,
+   "accent": "#D21034",
+   "population": [
+    "4.6M",
+    "World Bank, 2025"
+   ],
+   "gdp": [
+    "$19,841",
+    "World Bank, 2025"
+   ],
+   "gdpValue": 19841,
+   "headline": {
+    "exports": "Services first, then shrimp",
+    "imports": "Services pay for the shopping",
+    "fintech": "One wallet leads the way",
+    "politics": "Fast growth, unhappy voters"
+   },
+   "exports": {
+    "total": "$38.8B",
+    "note": "Exports of goods and services, 2025 (World Bank): services $20.2B and goods $18.6B, which include re-exports from the Colón Free Zone. The bars show shares of the $980.1M of goods exports registered by the customs statistics in 2025, without copper (MICI). The canal earned a record $6.6B in the year to September 2026 (preliminary).",
+    "items": [
+     [
+      "Fish and shellfish",
+      22.2,
+      "22.2%"
+     ],
+     [
+      "Fruit",
+      11.3,
+      "11.3%"
+     ],
+     [
+      "Oils and fats",
+      10.7,
+      "10.7%"
+     ],
+     [
+      "Iron and steel",
+      6.5,
+      "6.5%"
+     ],
+     [
+      "Medicines",
+      4.3,
+      "4.3%"
+     ]
+    ]
+   },
+   "imports": {
+    "total": "$34.2B",
+    "note": "Imports of goods and services, 2025 (World Bank), including the Colón Free Zone. The bars show goods imported into Panama in 2025 by use, $14.2B in all, up 1.2% (Contraloría General, INEC data).",
+    "items": [
+     [
+      "Consumer goods",
+      7226.2,
+      "$7.2B"
+     ],
+     [
+      "Capital goods",
+      3758.8,
+      "$3.8B"
+     ],
+     [
+      "Intermediate goods",
+      3170.7,
+      "$3.2B"
+     ]
+    ]
+   },
+   "trade": "surplus",
+   "balance": "Trade surplus in goods and services of $4.6B in 2025 (World Bank): services more than cover the gap in goods",
+   "fintech": [
+    [
+     "Central bank rail",
+     "Agreed, not live yet",
+     "Panama uses the US dollar and has no central bank that issues money. In December 2026 the finance ministry, the banking superintendency and the state-owned Banco Nacional agreed to build a free, 24-hour public payment rail; no launch date was given. Today’s instant transfers run on ACH Xpress, from Telered, a company owned by a group of banks."
+    ],
+    [
+     "Digital banks",
+     "None now",
+     "Nequi, the digital bank run under Banistmo’s licence, closed on 31 December 2024. No other digital-only bank was found."
+    ],
+    [
+     "Mobile wallets",
+     "Yappy, Zinli, BEN",
+     "Yappy (Banco General) has over 1.8M users (October 2026), Zinli (Mercantil Banco) over 1.5M worldwide (April 2026) and BEN (Banco Nacional) 85,000 (October 2026)."
+    ],
+    [
+     "Robo-advisers",
+     "None",
+     "No automated investing service was found."
+    ],
+    [
+     "Gaps",
+     "A fintech law",
+     "The main fintech bill, 487 of 2026, was withdrawn by its sponsor on 21 April 2026."
+    ]
+   ],
+   "different": "Yappy, launched by Banco General in 2019, handled 68.2M transactions in December 2025, up from 26M in December 2022. Transactions grew 35% in 2025, and by October 2026 it processed about 70M a month (Metro Libre reports 78M). It is no longer one bank’s product: three more banks joined in 2025, and Banistmo, with over 600,000 clients, put it inside its own app in October 2026.",
+   "regulation": {
+    "frac": 0.5,
+    "label": "5 out of 10",
+    "text": "The banking superintendency (SBP) licenses banks and checks e-money issuers only for money laundering. Stricter client checks were ordered for banks (January 2026), the fintech bill was withdrawn (April 2026), banks were told to show who will receive a transfer, within nine months and for free (October 2026), and the state agreed to build a public instant payment rail (December 2026)."
+   },
+   "stability": "José Raúl Mulino has been president since July 2024, elected in May 2024 with 34.23% of the vote. In a November 2026 poll 84.5% disapproved of his government. Fitch kept its rating at BB+ with a stable outlook in December 2026. World Bank political stability: +0.24 on a scale from −2.5 to +2.5 (2025).",
+   "business": "World Bank regulatory quality 2025: 53 out of 100, down from 54 in 2024. No B-READY score was found for Panama. Fitch expects growth of 5.2% in 2026.",
+   "hub": {
+    "city": "Panama City",
+    "airport": "Panama City, Tocumen (PTY)",
+    "lon": -79.38,
+    "lat": 9.07
+   },
+   "airport": [
+    [
+     "21.8M",
+     "passengers in January–November 2026, up 14.4%"
+    ],
+    [
+     "74%",
+     "were only changing planes (November 2026)"
+    ],
+    [
+     "121",
+     "aircraft planned at Copa by the end of 2026"
+    ]
+   ],
+   "flightsNote": "Nonstop cities as counted in the film, from the airport’s Wikipedia table checked against Copa and airport news of December 2026; the airport itself reported 94 international destinations in November 2026. Airports of the same city count once. Not counted: David (domestic) and Phoenix, which starts on 12 May 2027. Copa’s Havana flights were suspended on 28 and 29 December 2026. Calgary and Pointe-à-Pitre are seasonal.",
+   "routes": [
+    {
+     "city": "Aruba",
+     "lon": -70.02,
+     "lat": 12.5,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Asunción",
+     "lon": -57.52,
+     "lat": -25.24,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Bridgetown",
+     "lon": -59.49,
+     "lat": 13.07,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Barquisimeto",
+     "lon": -69.36,
+     "lat": 10.04,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Barranquilla",
+     "lon": -74.78,
+     "lat": 10.89,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Belize City",
+     "lon": -88.31,
+     "lat": 17.54,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Belo Horizonte",
+     "lon": -43.97,
+     "lat": -19.63,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Bogotá",
+     "lon": -74.15,
+     "lat": 4.7,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Brasília",
+     "lon": -47.92,
+     "lat": -15.87,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Bucaramanga",
+     "lon": -73.18,
+     "lat": 7.13,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Buenos Aires",
+     "lon": -58.54,
+     "lat": -34.8,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Cali",
+     "lon": -76.38,
+     "lat": 3.54,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Cancún",
+     "lon": -86.87,
+     "lat": 21.04,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Caracas",
+     "lon": -66.99,
+     "lat": 10.6,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Cartagena",
+     "lon": -75.51,
+     "lat": 10.44,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Chiclayo",
+     "lon": -79.83,
+     "lat": -6.79,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Córdoba",
+     "lon": -64.21,
+     "lat": -31.32,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Cúcuta",
+     "lon": -72.51,
+     "lat": 7.93,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Curaçao",
+     "lon": -68.96,
+     "lat": 12.19,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Florianópolis",
+     "lon": -48.55,
+     "lat": -27.67,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Georgetown",
+     "lon": -58.25,
+     "lat": 6.5,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Grand Cayman",
+     "lon": -81.36,
+     "lat": 19.29,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Guadalajara",
+     "lon": -103.31,
+     "lat": 20.52,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Guatemala City",
+     "lon": -90.53,
+     "lat": 14.58,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Guayaquil",
+     "lon": -79.88,
+     "lat": -2.16,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Havana",
+     "lon": -82.41,
+     "lat": 22.99,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Kingston",
+     "lon": -76.79,
+     "lat": 17.94,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Lima",
+     "lon": -77.11,
+     "lat": -12.02,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Managua",
+     "lon": -86.17,
+     "lat": 12.14,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Manaus",
+     "lon": -60.05,
+     "lat": -3.04,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Manta",
+     "lon": -80.68,
+     "lat": -0.95,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Maracaibo",
+     "lon": -71.73,
+     "lat": 10.56,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Medellín",
+     "lon": -75.42,
+     "lat": 6.16,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Mendoza",
+     "lon": -68.79,
+     "lat": -32.83,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Mexico City",
+     "lon": -99.07,
+     "lat": 19.44,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Montego Bay",
+     "lon": -77.91,
+     "lat": 18.5,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Monterrey",
+     "lon": -100.11,
+     "lat": 25.78,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Montería",
+     "lon": -75.83,
+     "lat": 8.82,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Montevideo",
+     "lon": -56.03,
+     "lat": -34.84,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Nassau",
+     "lon": -77.47,
+     "lat": 25.04,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Paramaribo",
+     "lon": -55.19,
+     "lat": 5.45,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Pereira",
+     "lon": -75.74,
+     "lat": 4.81,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Pointe-à-Pitre",
+     "lon": -61.53,
+     "lat": 16.27,
+     "region": "Latin America & Caribbean",
+     "seasonal": true
+    },
+    {
+     "city": "Porlamar",
+     "lon": -63.97,
+     "lat": 10.91,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Porto Alegre",
+     "lon": -51.17,
+     "lat": -29.99,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Port of Spain",
+     "lon": -61.34,
+     "lat": 10.6,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Puerto Plata",
+     "lon": -70.57,
+     "lat": 19.76,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Punta Cana",
+     "lon": -68.36,
+     "lat": 18.57,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Quito",
+     "lon": -78.36,
+     "lat": -0.13,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Rio de Janeiro",
+     "lon": -43.25,
+     "lat": -22.81,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Rosario",
+     "lon": -60.78,
+     "lat": -32.9,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Salta",
+     "lon": -65.49,
+     "lat": -24.86,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Salvador",
+     "lon": -38.32,
+     "lat": -12.91,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "San Andrés",
+     "lon": -81.71,
+     "lat": 12.58,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "San José",
+     "lon": -84.21,
+     "lat": 9.99,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "San José del Cabo",
+     "lon": -109.72,
+     "lat": 23.15,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "San Juan",
+     "lon": -66,
+     "lat": 18.44,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "San Pedro Sula",
+     "lon": -87.92,
+     "lat": 15.45,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "San Salvador",
+     "lon": -89.06,
+     "lat": 13.44,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Santa Cruz",
+     "lon": -63.14,
+     "lat": -17.64,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Santa Marta",
+     "lon": -74.23,
+     "lat": 11.12,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Santiago de Chile",
+     "lon": -70.79,
+     "lat": -33.39,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Santiago de los Caballeros",
+     "lon": -70.6,
+     "lat": 19.41,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Santo Domingo",
+     "lon": -69.67,
+     "lat": 18.43,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "São Paulo",
+     "lon": -46.47,
+     "lat": -23.43,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "St. Maarten",
+     "lon": -63.11,
+     "lat": 18.04,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Tegucigalpa",
+     "lon": -87.62,
+     "lat": 14.38,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Tucumán",
+     "lon": -65.1,
+     "lat": -26.84,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Valencia (Venezuela)",
+     "lon": -67.93,
+     "lat": 10.15,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Atlanta",
+     "lon": -84.43,
+     "lat": 33.64,
+     "region": "North America"
+    },
+    {
+     "city": "Austin",
+     "lon": -97.67,
+     "lat": 30.19,
+     "region": "North America"
+    },
+    {
+     "city": "Baltimore",
+     "lon": -76.67,
+     "lat": 39.18,
+     "region": "North America"
+    },
+    {
+     "city": "Boston",
+     "lon": -71.01,
+     "lat": 42.36,
+     "region": "North America"
+    },
+    {
+     "city": "Calgary",
+     "lon": -114.01,
+     "lat": 51.13,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Chicago",
+     "lon": -87.9,
+     "lat": 41.98,
+     "region": "North America"
+    },
+    {
+     "city": "Denver",
+     "lon": -104.67,
+     "lat": 39.86,
+     "region": "North America"
+    },
+    {
+     "city": "Fort Lauderdale",
+     "lon": -80.15,
+     "lat": 26.07,
+     "region": "North America"
+    },
+    {
+     "city": "Houston",
+     "lon": -95.34,
+     "lat": 29.98,
+     "region": "North America"
+    },
+    {
+     "city": "Las Vegas",
+     "lon": -115.15,
+     "lat": 36.08,
+     "region": "North America"
+    },
+    {
+     "city": "Los Angeles",
+     "lon": -118.41,
+     "lat": 33.94,
+     "region": "North America"
+    },
+    {
+     "city": "Miami",
+     "lon": -80.29,
+     "lat": 25.79,
+     "region": "North America"
+    },
+    {
+     "city": "Montréal",
+     "lon": -73.74,
+     "lat": 45.47,
+     "region": "North America"
+    },
+    {
+     "city": "New York",
+     "lon": -73.78,
+     "lat": 40.64,
+     "region": "North America"
+    },
+    {
+     "city": "Orlando",
+     "lon": -81.31,
+     "lat": 28.43,
+     "region": "North America"
+    },
+    {
+     "city": "Raleigh/Durham",
+     "lon": -78.79,
+     "lat": 35.88,
+     "region": "North America"
+    },
+    {
+     "city": "San Diego",
+     "lon": -117.19,
+     "lat": 32.73,
+     "region": "North America"
+    },
+    {
+     "city": "San Francisco",
+     "lon": -122.38,
+     "lat": 37.62,
+     "region": "North America"
+    },
+    {
+     "city": "Tampa",
+     "lon": -82.53,
+     "lat": 27.98,
+     "region": "North America"
+    },
+    {
+     "city": "Toronto",
+     "lon": -79.63,
+     "lat": 43.68,
+     "region": "North America"
+    },
+    {
+     "city": "Washington",
+     "lon": -77.46,
+     "lat": 38.94,
+     "region": "North America"
+    },
+    {
+     "city": "Amsterdam",
+     "lon": 4.76,
+     "lat": 52.31,
+     "region": "Europe"
+    },
+    {
+     "city": "Istanbul",
+     "lon": 28.73,
+     "lat": 41.26,
+     "region": "Europe"
+    },
+    {
+     "city": "Madrid",
+     "lon": -3.57,
+     "lat": 40.47,
+     "region": "Europe"
+    },
+    {
+     "city": "Paris",
+     "lon": 2.55,
+     "lat": 49.01,
+     "region": "Europe"
+    }
+   ],
+   "takeaways": [
+    "68.2M Yappy transactions in December 2025 alone; no digital bank or robo-adviser was found.",
+    "No date yet for the free public payment rail agreed in December 2026, and the fintech bill was withdrawn.",
+    "$6.6B earned by the canal in its 2026 financial year; services outsell goods."
+   ],
+   "sources": [
+    [
+     "World Bank WDI 2025"
+    ],
+    [
+     "World Bank / ITU 2024"
+    ],
+    [
+     "World Bank, GDP per capita (current US$)",
+     "https://api.worldbank.org/v2/country/PAN/indicator/NY.GDP.PCAP.CD?format=json"
+    ],
+    [
+     "Banco General, responsible banking report 2025",
+     "https://www.bgeneral.com/wp-content/uploads/2026/04/Reporte%20de%20Banca%20Responsable%202025.pdf"
+    ],
+    [
+     "Banco General, responsible banking report 2024",
+     "https://www.bgeneral.com/wp-content/uploads/2025/04/Reporte_Banca_Responsable_2024_.pdf"
+    ],
+    [
+     "Banco General, ESG report 2023",
+     "https://www.bgeneral.com/wp-content/uploads/2024/05/BG_REPORTE_2023_INGL%C3%89S_3.pdf"
+    ],
+    [
+     "Banco General, ESG report 2022",
+     "https://www.bgeneral.com/wp-content/uploads/2024/12/AF-REPORTE_ASG_2022.pdf"
+    ],
+    [
+     "Grupo Financiero BG, annual report 2025",
+     "https://www.bgeneral.com/wp-content/uploads/2026/03/INA,%20EF%20y%20DJ%20-%20Grupo%20Financiero%20BG,%20S.%20A.%20Dic.%202025.pdf"
+    ],
+    [
+     "El Espectador de Panamá, Yappy and PedidosYa, October 2026",
+     "https://elespectadordepanama.com/2026/10/20/pedidosya-incorpora-yappy-a-su-plataforma/"
+    ],
+    [
+     "Metro Libre, digital wallets, October 2026",
+     "https://www.metrolibre.com/economia/el-auge-de-las-billeteras-digitales-estan-transformando-los-pagos-AE26332277"
+    ],
+    [
+     "La Estrella, Yappy inside Banistmo, October 2026",
+     "https://www.laestrella.com.pa/economia/asi-funcionara-la-integracion-de-yappy-en-la-banca-movil-de-banistmo-DO26288649"
+    ],
+    [
+     "Panamá Banking News, Zinli on ACH Xpress, April 2026",
+     "https://panamabankingnews.com/fintech/zinli-se-convierte-en-la-primera-fintech-en-ofrecer-ach-xpress-en-panama/"
+    ],
+    [
+     "Ellas, Nequi closes in Panama, November 2024",
+     "https://www.ellas.pa/estilo-de-vida/nequi-el-banco-digital-dejara-de-operar-en-panama-a-partir-del-31-de-diciembre/"
+    ],
+    [
+     "Infobae, public payment rail, December 2026",
+     "https://www.infobae.com/panama/2026/12/20/panama-avanza-hacia-un-sistema-de-transferencias-de-dinero-inmediatas-y-gratuitas/"
+    ],
+    [
+     "World Bank, payments technical note (Telered)",
+     "https://www.superbancos.gob.pa/documentos/evaluaciones_fmi/NT-SPN-Pagos-Panama-Payments-TN.pdf"
+    ],
+    [
+     "LeyClara, fintech bill 487 of 2026",
+     "https://leyclara.pa/iniciativa/tramite_8228"
+    ],
+    [
+     "SBP, Acuerdo 1-2026",
+     "https://www.superbancos.gob.pa/documentos/leyes_y_regulaciones/acuerdos/2026/Acuerdo_01-2026.pdf"
+    ],
+    [
+     "Infobae, recipient checks for transfers, October 2026",
+     "https://www.infobae.com/panama/2026/10/08/bancos-en-panama-tendran-que-comprobar-que-el-nombre-y-la-cuenta-coincidan-antes-de-transferir-dinero/"
+    ],
+    [
+     "Nexo Capital, Acuerdo 8-2026",
+     "https://nexocapital.pa/en/articulo/la-superintendencia-de-bancos-exige-validar-al-beneficiario-antes-de-cada-transferencia"
+    ],
+    [
+     "vLex, SBP resolution on payment issuers, 2024",
+     "https://vlex.com.pa/vid/resolucion-n-2024-00053-1047774783"
+    ],
+    [
+     "INTELCOM / MICI, exports in 2025",
+     "https://intelcom.gob.pa/storage/informes/February2026/xkzgwxULgJNJ4EnhLWWe.pdf"
+    ],
+    [
+     "Contraloría General, economic report, Q4 2025",
+     "https://www.contraloria.gob.pa/observatorio-economico/wp-content/uploads/2026/03/Informe-de-Coyuntura-al-IV-trimestre-2026.pdf"
+    ],
+    [
+     "Newsroom Panama, canal revenue, October 2026",
+     "https://newsroompanama.com/2026/10/21/6-6-billion-in-the-fiscal-year-2026-panama-canal-breaks-its-revenue-record/"
+    ],
+    [
+     "Wikipedia, 2024 Panamanian general election",
+     "https://en.wikipedia.org/wiki/2024_Panamanian_general_election"
+    ],
+    [
+     "CA360, Vea Panamá poll, November 2026",
+     "https://centroamerica360.com/politica/ocho-de-cada-diez-panamenos-reprueban-la-gestion-del-presidente-y-de-la-asamblea-nacional-segun-encuesta/"
+    ],
+    [
+     "Newsroom Panama, Fitch rating, December 2026",
+     "https://newsroompanama.com/2026/12/04/panamas-non-investment-grade-rating-is-maintained-by-fitch-with-a-warning-of-fiscal-challenges/"
+    ],
+    [
+     "World Bank WGI, political stability",
+     "https://api.worldbank.org/v2/country/PAN/indicator/GOV_WGI_PV.EST?source=3&format=json"
+    ],
+    [
+     "World Bank WGI, regulatory quality",
+     "https://api.worldbank.org/v2/country/PAN/indicator/GOV_WGI_RQ.SC?source=3&format=json"
+    ],
+    [
+     "Wikipedia, Tocumen International Airport",
+     "https://en.wikipedia.org/wiki/Tocumen_International_Airport"
+    ],
+    [
+     "La Estrella, Tocumen traffic to November 2026",
+     "https://www.laestrella.com.pa/economia/el-trafico-aereo-en-tocumen-crece-un-144-a-noviembre-y-enlaza-95-rutas-a-que-destinos-vuela-la-region-GJ28039816"
+    ],
+    [
+     "Aviación al Día, Copa plans for 2026",
+     "https://aviacionaldia.com/en/2026/04/copa-airlines-defines-its-2026-roadmap-121-aircraft-fleet-starlink-wi-fi-and-20-9-million-passengers.html"
+    ],
+    [
+     "El Estímulo, Copa and Cuba, December 2026",
+     "https://elestimulo.com/internacionales/2026-12-28/copa-airlines-cuba/"
+    ]
+   ],
+   "video": "videos/day23.mp4",
+   "thumb": "thumbs/day23.jpg",
+   "grid": {
+    "bank": {
+     "s": "n",
+     "t": "None now"
+    },
+    "rail": {
+     "s": "p",
+     "t": "Agreed, not live"
+    },
+    "wallet": {
+     "s": "y",
+     "t": "Yappy, Zinli, BEN"
     },
     "robo": {
      "s": "n",
