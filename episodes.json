@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "episodes": [
   {
    "n": 1,
@@ -10439,6 +10439,453 @@
     "wallet": {
      "s": "y",
      "t": "Yappy, Zinli, BEN"
+    },
+    "robo": {
+     "s": "n",
+     "t": "None"
+    }
+   }
+  },
+  {
+   "n": 24,
+   "country": "Antigua and Barbuda",
+   "internetPct": 72.7,
+   "accent": "#0072C6",
+   "population": [
+    "94,209",
+    "World Bank, 2025"
+   ],
+   "gdp": [
+    "$23,877",
+    "World Bank, 2025"
+   ],
+   "gdpValue": 23877,
+   "headline": {
+    "exports": "Sunshine first, then lobster",
+    "imports": "Cars, chicken and furniture",
+    "fintech": "A young wallet takes on cash",
+    "politics": "A fourth term and falling debt"
+   },
+   "exports": {
+    "total": "$1,307M",
+    "note": "Exports of goods and services, 2025 (World Bank). Services earned $1.21B, 84% of it travel; goods $96.0M. The bars show the top goods in 2024 as Antigua and Barbuda reported them to UN Comtrade, out of $33.4M; 86% of that total is re-exports.",
+    "items": [
+     [
+      "Refined petroleum",
+      7.04,
+      "$7.0M"
+     ],
+     [
+      "Lobster and shellfish",
+      3.74,
+      "$3.7M"
+     ],
+     [
+      "Rum and spirits",
+      1.9,
+      "$1.9M"
+     ],
+     [
+      "Broadcast equipment",
+      1.55,
+      "$1.6M"
+     ],
+     [
+      "Prepared foods",
+      1.23,
+      "$1.2M"
+     ]
+    ]
+   },
+   "imports": {
+    "total": "$1,407M",
+    "note": "Imports of goods and services, 2025 (World Bank). The bars show the top goods in 2024 as Antigua and Barbuda reported them to UN Comtrade, out of $663.1M. Fuel is not among them; the OEC puts refined petroleum imports at $351M.",
+    "items": [
+     [
+      "Cars",
+      38.69,
+      "$38.7M"
+     ],
+     [
+      "Poultry meat",
+      16.78,
+      "$16.8M"
+     ],
+     [
+      "Furniture",
+      16.57,
+      "$16.6M"
+     ],
+     [
+      "Trucks and vans",
+      16.36,
+      "$16.4M"
+     ],
+     [
+      "Soft drinks",
+      14.42,
+      "$14.4M"
+     ]
+    ]
+   },
+   "trade": "deficit",
+   "balance": "Trade deficit in goods and services of $100.0M in 2025, after a surplus of $34.1M in 2024 (World Bank)",
+   "fintech": [
+    [
+     "Central bank rail",
+     "DCash, then a fast payment system",
+     "The ECCB’s DCash digital currency pilot ended in January 2024; in February 2026 the Monetary Council shelved DCash 2.0 to build a regional fast payment system, which has no public start date yet."
+    ],
+    [
+     "Digital banks",
+     "None",
+     "No digital-only bank was found. The main banking apps belong to ACB (50,000+ installs on Google Play) and ECAB (10,000+)."
+    ],
+    [
+     "Mobile wallets",
+     "ClicCash",
+     "Launched in February 2026 and usable without a bank account. In September 2026 it had more than 1,000 users, 50+ businesses and 14 cash terminals. Sending money costs EC$1, taking cash out EC$2."
+    ],
+    [
+     "Credit unions",
+     "Eight, with 48,850 members",
+     "Members at the end of 2025, up 1.2% in a year (CCCU)."
+    ],
+    [
+     "Gaps",
+     "No robo-adviser; no start date for the new payments law",
+     "The Payment Systems and Services Act was passed in May 2025 but starts on a date set by the minister; no such notice was found."
+    ]
+   ],
+   "different": "ClicCash lets people without a bank account pay by phone: EC$1 to send money and EC$2 to take cash out, against the EC$15 to EC$20 the Prime Minister says some banks charge per transaction.",
+   "regulation": {
+    "frac": 0.5,
+    "label": "5 out of 10",
+    "text": "The ECCB licenses banks; the FSRC licenses crypto firms under the Digital Assets Business Act (three licence holders in July 2026); ClicCash is registered with the ONDCP. Under the 2025 payments law, payment firms will need an ECCB licence, with 12 months to comply once it comes into force."
+   },
+   "stability": "Prime Minister Gaston Browne won a fourth term in April 2026, when his Labour Party took 15 of 17 seats. Public debt fell to 68% of GDP in 2025 (IMF), and in December 2026 the House passed a 2027 budget with no new taxes. World Bank political stability: +1.21 on a scale from −2.5 to +2.5 (2025).",
+   "business": "World Bank regulatory quality 2025: 66 out of 100, about the same as in 2024. The World Bank’s B-READY survey plans to cover Antigua and Barbuda in its 2026 edition.",
+   "hub": {
+    "city": "St. John's",
+    "airport": "St. John’s, V. C. Bird (ANU)",
+    "lon": -61.79,
+    "lat": 17.14
+   },
+   "airport": [
+    [
+     "325,473",
+     "overnight visitors in 2025"
+    ],
+    [
+     "110,832",
+     "overnight visitors in January–March 2026, a record"
+    ],
+    [
+     "1M",
+     "airport passengers a year, roughly"
+    ]
+   ],
+   "flightsNote": "Cities as counted in the film, from the airport’s Wikipedia table checked against airline sites and the partner airports (December 2026). London covers Gatwick and Heathrow; New York covers JFK and Newark; Dominica covers both of its airports. Delta flies to Atlanta once a week. Left out: Barbuda (domestic), charters to Lagos, Montego Bay (via Kingston), Punta Cana and Port-au-Prince (not confirmed as nonstop).",
+   "routes": [
+    {
+     "city": "Miami",
+     "lon": -80.29,
+     "lat": 25.79,
+     "region": "North America"
+    },
+    {
+     "city": "New York",
+     "lon": -73.78,
+     "lat": 40.64,
+     "region": "North America"
+    },
+    {
+     "city": "Atlanta",
+     "lon": -84.43,
+     "lat": 33.64,
+     "region": "North America"
+    },
+    {
+     "city": "Toronto",
+     "lon": -79.63,
+     "lat": 43.68,
+     "region": "North America"
+    },
+    {
+     "city": "Charlotte",
+     "lon": -80.94,
+     "lat": 35.21,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "London",
+     "lon": -0.45,
+     "lat": 51.47,
+     "region": "Europe"
+    },
+    {
+     "city": "Frankfurt",
+     "lon": 8.57,
+     "lat": 50.03,
+     "region": "Europe",
+     "seasonal": true
+    },
+    {
+     "city": "Anguilla",
+     "lon": -63.06,
+     "lat": 18.2,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "St. Maarten",
+     "lon": -63.11,
+     "lat": 18.04,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "St. Barths",
+     "lon": -62.84,
+     "lat": 17.9,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "St. Kitts",
+     "lon": -62.72,
+     "lat": 17.31,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Montserrat",
+     "lon": -62.19,
+     "lat": 16.79,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Pointe-à-Pitre",
+     "lon": -61.53,
+     "lat": 16.27,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Dominica",
+     "lon": -61.3,
+     "lat": 15.55,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Castries",
+     "lon": -60.99,
+     "lat": 14.02,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Kingstown",
+     "lon": -61.15,
+     "lat": 13.16,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "St. George's",
+     "lon": -61.79,
+     "lat": 12,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Bridgetown",
+     "lon": -59.49,
+     "lat": 13.07,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Port of Spain",
+     "lon": -61.34,
+     "lat": 10.6,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Georgetown",
+     "lon": -58.25,
+     "lat": 6.5,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Tortola",
+     "lon": -64.54,
+     "lat": 18.44,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Santo Domingo",
+     "lon": -69.67,
+     "lat": 18.43,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Providenciales",
+     "lon": -72.27,
+     "lat": 21.77,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Kingston",
+     "lon": -76.79,
+     "lat": 17.94,
+     "region": "Latin America & Caribbean"
+    }
+   ],
+   "takeaways": [
+    "EC$1 to send money with ClicCash, a wallet launched in February 2026; more than 1,000 people use it.",
+    "No date yet for the regional fast payment system; no digital-only bank and no robo-adviser were found.",
+    "$1.21B of services sold abroad in 2025, mostly travel; goods exports were $96.0M."
+   ],
+   "sources": [
+    [
+     "World Bank WDI 2025",
+     "https://data.worldbank.org/country/antigua-and-barbuda"
+    ],
+    [
+     "World Bank / ITU 2024"
+    ],
+    [
+     "ClicCash, fee schedule",
+     "https://www.cliccash.com/fees"
+    ],
+    [
+     "ClicCash, press page",
+     "https://www.cliccash.com/press"
+    ],
+    [
+     "Antigua News, ClicCash launch",
+     "https://antigua.news/2026/02/16/antigua-and-barbuda-moves-toward-cashless-future-with-launch-of-cliccash"
+    ],
+    [
+     "Antigua Observer, ClicCash",
+     "https://antiguaobserver.com/money-made-easy-antigua-born-fintech-cliccash-launches-to-bridge-financial-inclusion-gap/"
+    ],
+    [
+     "Google Play, ACB Mobile",
+     "https://play.google.com/store/apps/details?id=com.acb.mobile.android.ui"
+    ],
+    [
+     "Google Play, ECAB Mobile",
+     "https://play.google.com/store/apps/details?id=com.ecab.mobile.android.ui"
+    ],
+    [
+     "Google Play, ClicCash",
+     "https://play.google.com/store/apps/details?id=com.cliccash.cccustomerappv2"
+    ],
+    [
+     "CCCU, Annual Report 2025",
+     "https://caribccu.coop/wp-content/uploads/2026/06/CCCU-Annual-Report-2025_FINAL_V4C.pdf"
+    ],
+    [
+     "MNEE, wind-down",
+     "https://www.mnee.io"
+    ],
+    [
+     "RockWallet, CEO letter",
+     "https://www.rockwallet.com/blog/a-letter-from-our-ceo-rockwallet-is-becoming-mnee-app"
+    ],
+    [
+     "FSRC, licensed digital asset businesses",
+     "https://www.fsrc.gov.ag/images/pdf/digital-assets/Directory_of_Licenced_Digital_Asset_Business.pdf"
+    ],
+    [
+     "FSRC, digital asset regulations",
+     "https://www.fsrc.gov.ag/index.php/services/digital-asset-business-regulations"
+    ],
+    [
+     "Payment Systems and Services Act, 2025",
+     "https://laws.gov.ag/wp-content/uploads/2025/09/No.-13-of-2025-Payment-Systems-and-Services-Act-2025.pdf"
+    ],
+    [
+     "Discover Montserrat, ECCB suspends DCash 2.0",
+     "https://discovermni.com/2026/02/16/eccb-suspends-dcash-2-0-to-prioritise-regional-fast-payment-system/"
+    ],
+    [
+     "ECCB, 113th Monetary Council communiqué",
+     "https://discovermni.com/2026/07/13/communique-of-the-113th-meeting-of-the-monetary-council-of-the-eastern-caribbean-central-bank/"
+    ],
+    [
+     "UN Comtrade",
+     "https://comtradeplus.un.org/"
+    ],
+    [
+     "Promote:Global, exports (UN Comtrade 2024)",
+     "https://www.promoteglobal.org/explore/antigua-and-barbuda/export"
+    ],
+    [
+     "OEC, 2024 trade",
+     "https://oec.world/en/profile/country/atg"
+    ],
+    [
+     "Wikipedia, 2026 election",
+     "https://en.wikipedia.org/wiki/2026_Antiguan_general_election"
+    ],
+    [
+     "IMF, 2026 Article IV",
+     "https://www.imf.org/en/news/articles/2026/05/07/pr26142-antigua-and-barbuda-imf-executive-board-concludes-2026-article-iv-consultation"
+    ],
+    [
+     "Antigua News, 2027 budget",
+     "https://antigua.news/2026/12/11/browne-rules-out-new-taxes-as-antigua-and-barbuda-projects-debt-ratio-below-60-in-2027"
+    ],
+    [
+     "Rio Times, House passes budget",
+     "https://www.riotimesonline.com/antigua-house-passes-2027-budget-borrowing/"
+    ],
+    [
+     "World Bank WGI",
+     "https://www.worldbank.org/en/publication/worldwide-governance-indicators"
+    ],
+    [
+     "World Bank, B-READY covered economies",
+     "https://www.worldbank.org/en/businessready/about-us/covered-economies"
+    ],
+    [
+     "Wikipedia (ANU)",
+     "https://en.wikipedia.org/wiki/V._C._Bird_International_Airport"
+    ],
+    [
+     "Condor, Antigua",
+     "https://www.condor.com/de/fluege/antigua/"
+    ],
+    [
+     "Passrider, nonstops from Atlanta",
+     "https://www.passrider.com/international-nonstop-flights-from-atlanta/"
+    ],
+    [
+     "Deep Arrival, Liat Air to Santo Domingo",
+     "https://deeparrival.com/news/liat-air-antigua-santo-domingo-friday-flights-december-4-2026/"
+    ],
+    [
+     "Travel and Tour World, 2025 arrivals",
+     "https://www.travelandtourworld.com/news/article/cayfuns0gamv/"
+    ],
+    [
+     "Jamaica Gleaner, record first quarter",
+     "https://jamaica-gleaner.com/article/world-news/20260525/antigua-posts-record-visitor-arrivals-despite-global-headwinds"
+    ],
+    [
+     "avi-go, airport plan",
+     "https://avi-go.com/news/articles/e82ae342f87db253d56264f2a8357f49"
+    ]
+   ],
+   "video": "videos/day24.mp4",
+   "thumb": "thumbs/day24.jpg",
+   "grid": {
+    "bank": {
+     "s": "n",
+     "t": "None"
+    },
+    "rail": {
+     "s": "p",
+     "t": "DCash, then a fast rail"
+    },
+    "wallet": {
+     "s": "y",
+     "t": "ClicCash"
     },
     "robo": {
      "s": "n",
