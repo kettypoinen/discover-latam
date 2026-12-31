@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "episodes": [
   {
    "n": 1,
@@ -10890,6 +10890,409 @@
     "robo": {
      "s": "n",
      "t": "None"
+    }
+   }
+  },
+  {
+   "n": 25,
+   "country": "Cuba",
+   "internetPct": 70.5,
+   "accent": "#002A8F",
+   "population": [
+    "10.9M",
+    "World Bank, 2025"
+   ],
+   "gdp": [
+    "$1,083",
+    "ECLAC, 2025"
+   ],
+   "gdpValue": 1083,
+   "headline": {
+    "exports": "Doctors first, then cigars",
+    "imports": "Buying far more than it sells",
+    "fintech": "One state app moves the money",
+    "politics": "A fuel blockade, then air strikes"
+   },
+   "exports": {
+    "total": "$1.23B",
+    "note": "Goods exports in 2025, an estimate on International Trade Centre data. Services earned far more: $7.8B in 2024, most of it professional, chiefly medical staff (ONEI). In 2026 nickel mining has almost stopped and several medical deals were cancelled (ECLAC).",
+    "items": [
+     [
+      "Tobacco and cigars",
+      469.8,
+      "$470M"
+     ],
+     [
+      "Ores",
+      172.2,
+      "$172M"
+     ],
+     [
+      "Rum and spirits",
+      120.9,
+      "$121M"
+     ],
+     [
+      "Nickel",
+      87.9,
+      "$88M"
+     ],
+     [
+      "Wood and charcoal",
+      59.7,
+      "$60M"
+     ]
+    ]
+   },
+   "imports": {
+    "total": "$8.1B",
+    "note": "Goods imports in 2024 (ONEI), by type. Food alone was $2.3B.",
+    "items": [
+     [
+      "Intermediate goods",
+      4269,
+      "$4.3B"
+     ],
+     [
+      "Consumer goods",
+      2953,
+      "$3.0B"
+     ],
+     [
+      "Capital goods",
+      849,
+      "$0.8B"
+     ]
+    ]
+   },
+   "trade": "deficit",
+   "balance": "Goods trade deficit of $6.6B in 2024 (exports $1.5B, imports $8.1B); services brought in a surplus of $6.9B (ONEI)",
+   "fintech": [
+    [
+     "Central bank rail",
+     "Transfermóvil, partly",
+     "The state phone company runs it under a central bank licence. Since August 2026 shops are paid at once, but only when both sides use the same bank. Operations went from 520M in 2021 to 1,500M in 2025, and passed 1,300M in 2026 by December (company figures)."
+    ],
+    [
+     "Digital banks",
+     "None",
+     "No digital-only bank was found; the state banks serve clients through Transfermóvil."
+    ],
+    [
+     "Mobile wallets",
+     "MiTransfer, QvaPay",
+     "MiTransfer, inside Transfermóvil, has about 1M users (April 2026). QvaPay is a dollar wallet run from the United States; its gateway handled $766,000 of digital-dollar payments in October 2026, against $27,000 in March (company figures)."
+    ],
+    [
+     "Robo-advisers",
+     "None yet",
+     "None was found, but the rules of December 2026 create a licence for automated financial advice."
+    ],
+    [
+     "Gaps",
+     "Private rivals",
+     "Fintech licences opened on 14 December 2026. The one announced went to Mi Transfer, an offshoot of the state app; no private winner was found."
+    ]
+   ],
+   "different": "Transfermóvil, the state phone company’s app, had 5.9M customers in December 2026, up from 3.8M at the end of 2021. Shops pay 0.8% on an online payment, down from 1.5% before the July 2026 reform. EnZona, the only other official platform, had 1.3M users in July 2025.",
+   "regulation": {
+    "frac": 0.9,
+    "label": "9 out of 10",
+    "text": "The Central Bank of Cuba licenses every bank, wallet and fintech: Transfermóvil and EnZona are licensed (December 2020), cash payments between firms are capped at 5,000 pesos (August 2023), that cap is suspended (July 2026), and eight kinds of fintech can apply for a licence (December 2026). A wallet firm with foreign money needs $100,000 of starting capital, a crowdfunding platform $200,000."
+   },
+   "stability": "Miguel Díaz-Canel has led Cuba since 2018. The United States has choked off its fuel supply since January 2026. On 28 December 2026 US air strikes hit Havana’s port and Cuba cut diplomatic ties. On 30 December President Trump spoke of good talks, while Cuba said there was no negotiation. World Bank political stability: +0.31 on a scale from −2.5 to +2.5 (2025, before this year’s crisis).",
+   "business": "Index of Economic Freedom 2026: 25.2 out of 100, 175th of 176 in the world and last in the Americas. ECLAC expects the economy to shrink by 11.5% in 2026. No B-READY score was found.",
+   "hub": {
+    "city": "Havana",
+    "airport": "Havana, José Martí (HAV)",
+    "lon": -82.41,
+    "lat": 22.99
+   },
+   "airport": [
+    [
+     "12",
+     "flights were due to land on 30 December 2026"
+    ],
+    [
+     "2 Jan",
+     "American plans to resume; Air Europa has cancelled flights until 4 January"
+    ],
+    [
+     "537,828",
+     "visitors to Cuba in January–November 2026, down 67%"
+    ]
+   ],
+   "flightsNote": "Nonstop cities scheduled before the US strikes of 28 December 2026, from the airport’s Wikipedia table checked against its November and December schedules. Many of these flights are now suspended; Copa resumed on 30 December. Valencia is the one in Venezuela. Not counted: Beijing (via Madrid), Rome (sold as a triangular route), Georgetown and Paramaribo (with stops), Fort Myers (charters), Luanda (not confirmed) and Istanbul (postponed to October 2027).",
+   "routes": [
+    {
+     "city": "Miami",
+     "lon": -80.29,
+     "lat": 25.79,
+     "region": "North America"
+    },
+    {
+     "city": "Tampa",
+     "lon": -82.53,
+     "lat": 27.98,
+     "region": "North America"
+    },
+    {
+     "city": "Mexico City",
+     "lon": -99.07,
+     "lat": 19.44,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Cancún",
+     "lon": -86.87,
+     "lat": 21.04,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Mérida",
+     "lon": -89.66,
+     "lat": 20.94,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Monterrey",
+     "lon": -100.11,
+     "lat": 25.78,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Panama City",
+     "lon": -79.38,
+     "lat": 9.07,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Bogotá",
+     "lon": -74.15,
+     "lat": 4.7,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Caracas",
+     "lon": -66.99,
+     "lat": 10.6,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Valencia",
+     "lon": -67.93,
+     "lat": 10.15,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Santo Domingo",
+     "lon": -69.67,
+     "lat": 18.43,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Punta Cana",
+     "lon": -68.36,
+     "lat": 18.57,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Port of Spain",
+     "lon": -61.34,
+     "lat": 10.6,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Nassau",
+     "lon": -77.47,
+     "lat": 25.04,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Aruba",
+     "lon": -70.02,
+     "lat": 12.5,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Providenciales",
+     "lon": -72.27,
+     "lat": 21.77,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Kingston",
+     "lon": -76.79,
+     "lat": 17.94,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Madrid",
+     "lon": -3.56,
+     "lat": 40.47,
+     "region": "Europe"
+    }
+   ],
+   "takeaways": [
+    "5.9M customers on Transfermóvil, the state payment app; no digital bank or robo-adviser was found.",
+    "Fintech licences opened to private firms in December 2026, under close central bank control.",
+    "−11.5% is ECLAC’s estimate for the economy in 2026, a year of US fuel blockade, then air strikes."
+   ],
+   "sources": [
+    [
+     "World Bank WDI 2025 (population)",
+     "https://data.worldbank.org/country/cuba"
+    ],
+    [
+     "World Bank / ITU 2024"
+    ],
+    [
+     "OnCuba, GDP per person (ECLAC Yearbook 2025)",
+     "https://oncubanews.com/cuba/economia/cuba-encalla-como-la-economia-mas-rezagada-de-america-latina-y-el-caribe-alerta-cepal/"
+    ],
+    [
+     "IPS Cuba, Transfermóvil, December 2026",
+     "https://www.ipscuba.net/espacios/transfermovil-nuevas-prestaciones-al-cierre-de-2026/"
+    ],
+    [
+     "DPL News, Transfermóvil in 2021",
+     "https://dplnews.com/cuba-transfermovil-etecsa-revela-datos-sobre-la-aplicacion-de-comercio-electronico/"
+    ],
+    [
+     "Cuba Noticias 360, Transfermóvil in 2023",
+     "https://www.cubanoticias360.com/transfermovil-marco-cifra-record-de-operaciones-en-2023/"
+    ],
+    [
+     "Periódico Cubano, Transfermóvil in 2025",
+     "https://www.periodicocubano.com/etecsa-actualiza-transfermovil-con-tres-nuevos-servicios/"
+    ],
+    [
+     "CiberCuba, July 2026 payment reform",
+     "https://en.cibercuba.com/noticias/2026-07-18-u1-e199370-s27061-nid335451-banco-central-cuba-cambia-estrategia-apuesta"
+    ],
+    [
+     "CiberCuba, Mi Transfer licence",
+     "https://en.cibercuba.com/noticias/2026-12-07-u1-e208933-s27061-nid347610-pasara-transfermovil-cuba-banco-central-anuncia"
+    ],
+    [
+     "Granma, EnZona at six years",
+     "https://www.granma.cu/cuba/2025-07-31/enzona-seis-anos-al-servicio-de-la-transformacion-digital-en-cuba-31-07-2025-17-07-55"
+    ],
+    [
+     "Perlavisión, MiTransfer at 1M users",
+     "https://www.perlavision.cu/transfermovil-etecsa-comunicaciones/"
+    ],
+    [
+     "Stablecoins Are Eating the World, QvaPay",
+     "https://stablecoinsareeatingtheworld.com/companies/qvapay"
+    ],
+    [
+     "QvaPay, transparency page",
+     "https://www.qvapay.com/en/transparency"
+    ],
+    [
+     "Cubanew, US rules of 30 September 2026",
+     "https://cubanew.com/media/what-changed-on-30-september"
+    ],
+    [
+     "Cubadebate, fintech rules",
+     "http://www.cubadebate.cu/noticias/2026/12/07/cuba-amplia-sus-servicios-financieros-nacen-los-agentes-de-pago-de-ultima-milla-y-se-habilitan-las-fintech/"
+    ],
+    [
+     "Frecuencia Money, fintech capital rules",
+     "https://frecuenciamoney.com/cuba-abre-su-sistema-financiero-a-las-fintech/"
+    ],
+    [
+     "Cuban Portal, payment rules",
+     "https://cuban-portal.com/en/guides/electronic-payments-in-cuba-transfermovil-and-enzona"
+    ],
+    [
+     "World’s Top Exports, Cuba 2025",
+     "https://www.worldstopexports.com/cubas-top-10-exports/"
+    ],
+    [
+     "14ymedio, exports and ECLAC",
+     "https://www.14ymedio.com/economia/minas-niquel-paralizadas-exportaciones-cuba_1_1132145.html"
+    ],
+    [
+     "Cuba y la Economía, ONEI Yearbook 2024",
+     "https://cubayeconomia.blogspot.com/2025/12/analisis-del-sector-externo-de-cuba.html"
+    ],
+    [
+     "Trading Economics, imports (ONEI)",
+     "https://tradingeconomics.com/cuba/imports"
+    ],
+    [
+     "OnCuba, ECLAC forecast, December 2026",
+     "https://oncubanews.com/cuba/economia/cepal-empeora-su-pronostico-la-economia-cubana-caera-un-115-en-2026-peor-que-en-tiempos-de-pandemia/"
+    ],
+    [
+     "CBS News, after the strikes",
+     "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+    ],
+    [
+     "CNN, 30 December 2026",
+     "https://www.cnn.com/2026/12/30/politics/live-news/us-cuba-strikes-fallout"
+    ],
+    [
+     "Wikipedia, 2026 in Cuba",
+     "https://en.wikipedia.org/wiki/2026_in_Cuba"
+    ],
+    [
+     "CiberCuba, Economic Freedom 2026",
+     "https://en.cibercuba.com/noticias/2026-03-10-u1-e208933-s27061-nid322728-cuba-economia-menos-libre-america-segunda-peor-mundo"
+    ],
+    [
+     "World Bank WGI",
+     "https://www.worldbank.org/en/publication/worldwide-governance-indicators"
+    ],
+    [
+     "Wikipedia (HAV)",
+     "https://en.wikipedia.org/wiki/Jos%C3%A9_Mart%C3%AD_International_Airport"
+    ],
+    [
+     "Directorio Cubano, November flights",
+     "https://www.directoriocubano.info/actualidad/actualizan-los-vuelos-de-noviembre-desde-el-principal-aeropuerto-de-cuba/"
+    ],
+    [
+     "Directorio Cubano, December flights",
+     "https://www.directoriocubano.info/actualidad/vuelos-la-habana-diciembre-2026/"
+    ],
+    [
+     "CiberCuba, who is flying, 30 December",
+     "https://www.cibercuba.com/noticias/2026-12-30-u1-e129488-s27061-nid349623-vuelos-cuba-tras-ataque-militar-eeuu-aerolineas"
+    ],
+    [
+     "Infobae, US airlines, 30 December",
+     "https://www.infobae.com/cuba/2026/12/30/aerolineas-de-estados-unidos-mantienen-suspendidos-sus-vuelos-a-cuba-pese-a-la-flexibilizacion-de-las-restricciones/"
+    ],
+    [
+     "La Patilla (EFE), arrivals on 30 December",
+     "https://lapatilla.com/2026/12/30/vuelos-desde-venezuela-eeuu-y-mexico-figuraron-entre-las-llegadas-previstas-a-cuba-este-30dic/"
+    ],
+    [
+     "elDinero (EFE), visitors in 2026",
+     "https://eldinero.com.do/392680/cuba-recibe-67-menos-turistas-internacionales-entre-enero-y-noviembre-de-2026/"
+    ]
+   ],
+   "video": "videos/day25.mp4",
+   "thumb": "thumbs/day25.jpg",
+   "grid": {
+    "bank": {
+     "s": "n",
+     "t": "None"
+    },
+    "rail": {
+     "s": "p",
+     "t": "Transfermóvil, partly"
+    },
+    "wallet": {
+     "s": "y",
+     "t": "MiTransfer, QvaPay"
+    },
+    "robo": {
+     "s": "n",
+     "t": "None yet"
     }
    }
   }
