@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "episodes": [
   {
    "n": 1,
@@ -11293,6 +11293,507 @@
     "robo": {
      "s": "n",
      "t": "None yet"
+    }
+   }
+  },
+  {
+   "n": 26,
+   "country": "Barbados",
+   "internetPct": 70.4,
+   "accent": "#00267F",
+   "population": [
+    "282,623",
+    "World Bank, 2025"
+   ],
+   "gdp": [
+    "$28,365",
+    "World Bank, 2025"
+   ],
+   "gdpValue": 28365,
+   "headline": {
+    "exports": "Holidays first, then fuel and rum",
+    "imports": "Fuel, cars and medicines",
+    "fintech": "A public rail, live since June",
+    "politics": "One party holds every seat"
+   },
+   "exports": {
+    "total": "$2.78B",
+    "note": "Exports of goods and services, 2025 (Central Bank of Barbados, estimate; BDS$2 = US$1). Services earned $1.72B, of which travel $1.37B. The bars show the top goods in 2025 as Barbados reported them to UN Comtrade, out of $421.1M including re-exports.",
+    "items": [
+     [
+      "Refined petroleum",
+      122.19,
+      "$122M"
+     ],
+     [
+      "Rum and spirits",
+      45.07,
+      "$45.1M"
+     ],
+     [
+      "Medicines",
+      28.6,
+      "$28.6M"
+     ],
+     [
+      "Bread and biscuits",
+      17.03,
+      "$17.0M"
+     ],
+     [
+      "Jewellery",
+      14.61,
+      "$14.6M"
+     ]
+    ]
+   },
+   "imports": {
+    "total": "$3.07B",
+    "note": "Imports of goods and services, 2025 (Central Bank of Barbados, estimate). The bars show the top goods in 2025 as Barbados reported them to UN Comtrade, out of $2,294M; the United States supplied $869M.",
+    "items": [
+     [
+      "Refined petroleum",
+      364.83,
+      "$365M"
+     ],
+     [
+      "Cars",
+      116.06,
+      "$116.1M"
+     ],
+     [
+      "Medicines",
+      50.55,
+      "$50.6M"
+     ],
+     [
+      "Cranes",
+      35.99,
+      "$36.0M"
+     ],
+     [
+      "Furniture",
+      30.67,
+      "$30.7M"
+     ]
+    ]
+   },
+   "trade": "deficit",
+   "balance": "Trade deficit in goods and services of $294M in 2025, up from $165M in 2024 (Central Bank of Barbados)",
+   "fintech": [
+    [
+     "Central bank rail",
+     "BiMPay, live since 12 June 2026",
+     "Run by the Central Bank of Barbados, with six banks and three credit unions. It carried more than 5 million payments worth $4.25B (BDS$8.5 billion) by 7 December 2026; 97.4% of payments now go through."
+    ],
+    [
+     "Digital banks",
+     "Sagicor Bank",
+     "A full bank with no branches, open to customers since 2023. Its CEO said in March 2024 that it added more than 1,000 customers a month in its first year."
+    ],
+    [
+     "Mobile wallets",
+     "BiMPay Wallet and mMoney",
+     "The central bank’s wallet has more than 32,000 downloads and 18,800 people with a linked account. mMoney, a private wallet, was already used to pay bills in 2019."
+    ],
+    [
+     "Credit unions",
+     "Three on the rail",
+     "Public Workers’, City of Bridgetown and AffinityPlus are connected; smaller ones should join in phase two."
+    ],
+    [
+     "Gaps",
+     "No robo-adviser; few shops accept BiMPay",
+     "A wallet for merchants is the next step; phase two runs to May 2027."
+    ]
+   ],
+   "different": "In one night Barbados switched off its old batch transfers and moved every bank-to-bank payment to BiMPay, a free, instant rail run by the central bank.",
+   "regulation": {
+    "frac": 0.6,
+    "label": "6 out of 10",
+    "text": "The Central Bank licenses banks and payment firms (licensing framework September 2025, regulations February 2026). The Financial Services Commission licenses crypto firms under the Virtual Asset Service Providers Act, in force since 16 October 2026; firms already at work have three months to apply, and operating without a licence risks a fine of BDS$200,000 ($100,000)."
+   },
+   "stability": "Prime Minister Mia Mottley’s Labour Party won all 30 seats in February 2026, for the third time in a row. Public debt fell to 93.6% of GDP in September 2026, and Fitch kept its B+ rating with a positive outlook in October. World Bank political stability: +1.28 on a scale from −2.5 to +2.5 (2025).",
+   "business": "World Bank B-READY 2025: regulatory framework 61.7, public services 48.4, operational efficiency 65.6 out of 100. Utility services scored 83, market competition 42.",
+   "hub": {
+    "city": "Bridgetown",
+    "airport": "Bridgetown, Grantley Adams (BGI)",
+    "lon": -59.49,
+    "lat": 13.07
+   },
+   "airport": [
+    [
+     "2.42M",
+     "passengers in 2025, up 1.9%"
+    ],
+    [
+     "+0.2%",
+     "long-stay visitors, January–September 2026"
+    ],
+    [
+     "+70%",
+     "British Airways seats this winter"
+    ]
+   ],
+   "flightsNote": "Cities as counted in the film, from the airport’s Wikipedia table checked against Lounge Frog, FlightHop and Biirdee (late 2026). London covers Gatwick and Heathrow; New York covers JFK and Newark; Georgetown covers both of its airports. Left out: charters to Lagos and Düsseldorf, Paramaribo (via Georgetown), and Caracas and Porlamar (no current flights could be confirmed).",
+   "routes": [
+    {
+     "city": "Toronto",
+     "lon": -79.63,
+     "lat": 43.68,
+     "region": "North America"
+    },
+    {
+     "city": "Montréal",
+     "lon": -73.74,
+     "lat": 45.47,
+     "region": "North America"
+    },
+    {
+     "city": "Halifax",
+     "lon": -63.51,
+     "lat": 44.88,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Charlotte",
+     "lon": -80.94,
+     "lat": 35.21,
+     "region": "North America"
+    },
+    {
+     "city": "Miami",
+     "lon": -80.29,
+     "lat": 25.79,
+     "region": "North America"
+    },
+    {
+     "city": "Philadelphia",
+     "lon": -75.24,
+     "lat": 39.87,
+     "region": "North America"
+    },
+    {
+     "city": "Atlanta",
+     "lon": -84.43,
+     "lat": 33.64,
+     "region": "North America"
+    },
+    {
+     "city": "Boston",
+     "lon": -71.01,
+     "lat": 42.36,
+     "region": "North America"
+    },
+    {
+     "city": "New York",
+     "lon": -73.78,
+     "lat": 40.64,
+     "region": "North America"
+    },
+    {
+     "city": "Washington",
+     "lon": -77.46,
+     "lat": 38.94,
+     "region": "North America"
+    },
+    {
+     "city": "London",
+     "lon": -0.45,
+     "lat": 51.47,
+     "region": "Europe"
+    },
+    {
+     "city": "Frankfurt",
+     "lon": 8.57,
+     "lat": 50.03,
+     "region": "Europe"
+    },
+    {
+     "city": "Amsterdam",
+     "lon": 4.76,
+     "lat": 52.31,
+     "region": "Europe",
+     "seasonal": true
+    },
+    {
+     "city": "Birmingham",
+     "lon": -1.75,
+     "lat": 52.45,
+     "region": "Europe",
+     "seasonal": true
+    },
+    {
+     "city": "Glasgow",
+     "lon": -4.43,
+     "lat": 55.87,
+     "region": "Europe",
+     "seasonal": true
+    },
+    {
+     "city": "Manchester",
+     "lon": -2.27,
+     "lat": 53.35,
+     "region": "Europe",
+     "seasonal": true
+    },
+    {
+     "city": "Newcastle",
+     "lon": -1.69,
+     "lat": 55.04,
+     "region": "Europe",
+     "seasonal": true
+    },
+    {
+     "city": "St. John's",
+     "lon": -61.79,
+     "lat": 17.14,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Castries",
+     "lon": -60.99,
+     "lat": 14.02,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Fort-de-France",
+     "lon": -61,
+     "lat": 14.59,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Pointe-à-Pitre",
+     "lon": -61.53,
+     "lat": 16.27,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Dominica",
+     "lon": -61.3,
+     "lat": 15.55,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Kingstown",
+     "lon": -61.15,
+     "lat": 13.16,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "St. George's",
+     "lon": -61.79,
+     "lat": 12,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Tobago",
+     "lon": -60.83,
+     "lat": 11.15,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Port of Spain",
+     "lon": -61.34,
+     "lat": 10.6,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "St. Maarten",
+     "lon": -63.11,
+     "lat": 18.04,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "St. Kitts",
+     "lon": -62.72,
+     "lat": 17.31,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Tortola",
+     "lon": -64.54,
+     "lat": 18.44,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Georgetown",
+     "lon": -58.25,
+     "lat": 6.5,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Kingston",
+     "lon": -76.79,
+     "lat": 17.94,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Providenciales",
+     "lon": -72.27,
+     "lat": 21.77,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Panama City",
+     "lon": -79.38,
+     "lat": 9.07,
+     "region": "Latin America & Caribbean"
+    }
+   ],
+   "takeaways": [
+    "More than 5 million payments on BiMPay in under six months: a free, instant rail run by the central bank.",
+    "One bank with no branches, Sagicor Bank, and two local wallets, but no robo-adviser was found.",
+    "$1.37B earned from travel in 2025; the island still buys $294M more than it sells."
+   ],
+   "sources": [
+    [
+     "World Bank WDI 2025",
+     "https://data.worldbank.org/country/barbados"
+    ],
+    [
+     "World Bank / ITU 2024"
+    ],
+    [
+     "Central Bank of Barbados, BiMPay six months on",
+     "https://bimpay.bb/articles/bimpay-six-months-on-and-looking-ahead/view"
+    ],
+    [
+     "Central Bank of Barbados, BiMPay one month on",
+     "https://bimpay.bb/articles/full-statement-from-bimpay-one-month-press-conference/view"
+    ],
+    [
+     "Barbados Today, BiMPay in late July",
+     "https://barbadostoday.bb/2026/07/30/bimpay-transactions-pass-one-million-mark/amp/"
+    ],
+    [
+     "BIS, governor’s speech, October 2026",
+     "https://www.bis.org/speeches/20261103-credit-unionism-and-development-barbados"
+    ],
+    [
+     "Barbados Today, BiMPay phase two",
+     "https://barbadostoday.bb/2026/12/09/bimpay-phase-two-to-bring-merchants-govt-on-board-by-may/"
+    ],
+    [
+     "Rio Times, BiMPay",
+     "https://www.riotimesonline.com/barbados-bimpay-5-million-transactions-six-months"
+    ],
+    [
+     "Barbados Today, Sagicor Bank",
+     "https://barbadostoday.bb/2024/03/07/banking-on-sagicor/"
+    ],
+    [
+     "Fintech Futures, Sagicor Bank launch",
+     "https://www.fintechfutures.com/baas/barbados-challenger-sagicor-bank-launches-on-mbanq-s-baas-platform"
+    ],
+    [
+     "Sagicor eBrokerage",
+     "https://sagicor.com/en-AU/Latest-Offers/SAMI-Brokerage-Portal"
+    ],
+    [
+     "Bitt, bill payments with mMoney",
+     "https://www.bitt.com/blog/digital-bill-payments-are-now-accepted-in-barbados"
+    ],
+    [
+     "EBP Source, mMoney and SurePay, 2019",
+     "http://ebpsource.com/news_20191030.html"
+    ],
+    [
+     "Google Play, Sagicor Bank",
+     "https://play.google.com/store/apps/details?id=com.sagicor.app"
+    ],
+    [
+     "Google Play, Co-Optima (Public Workers’)",
+     "https://play.google.com/store/apps/details?id=com.softek.ofxclmobile.CoOptima"
+    ],
+    [
+     "Google Play, BiMPay",
+     "https://play.google.com/store/apps/details?id=bb.bimpay.prod"
+    ],
+    [
+     "Google Play, mMoney",
+     "https://play.google.com/store/apps/details?id=com.mmoney.wallet"
+    ],
+    [
+     "Central Bank of Barbados, rules for payment firms",
+     "https://www.centralbank.org.bb/news/general-press-release/new-regulatory-framework-for-payment-service-providers"
+    ],
+    [
+     "Official Gazette, 12 February 2026",
+     "https://www.barbadosparliament.com/uploads/gazette/Gazette_February_12_2026_Part_A_VOL_CLXI_No_20_with_S_Is_46_47.pdf"
+    ],
+    [
+     "Virtual Asset Service Providers Act, 2026",
+     "https://www.barbadosparliament.com/uploads/gazette/Gazette_October_16_2026_Part_A_CLXI_No_122_with_Act_25.pdf"
+    ],
+    [
+     "UN Comtrade",
+     "https://comtradeplus.un.org/"
+    ],
+    [
+     "Central Bank of Barbados, economic review to September 2026",
+     "https://cdn.centralbank.org.bb/documents/2026-10-28-12-26-09-Central-Bank-of-Barbados-Review-of-Barbados-Economy-January-to-September-2026.pdf"
+    ],
+    [
+     "Wikipedia, 2026 election",
+     "https://en.wikipedia.org/wiki/2026_Barbadian_general_election"
+    ],
+    [
+     "Barbados Today, election",
+     "https://barbadostoday.bb/2026/02/12/mottley-leads-blp-to-historic-third-clean-sweep-at-polls/"
+    ],
+    [
+     "Nation News, Fitch rating",
+     "https://nationnews.com/2026/10/08/fitch-keeps-b-rating-with-a-positive-outlook/"
+    ],
+    [
+     "World Bank WGI",
+     "https://www.worldbank.org/en/publication/worldwide-governance-indicators"
+    ],
+    [
+     "World Bank, Business Ready 2025",
+     "https://openknowledge.worldbank.org/server/api/core/bitstreams/77ab6e06-9934-435c-a84e-03a4c99bbe48/content"
+    ],
+    [
+     "Wikipedia (BGI)",
+     "https://en.wikipedia.org/wiki/Grantley_Adams_International_Airport"
+    ],
+    [
+     "Lounge Frog, routes from BGI",
+     "https://www.loungefrog.com/airports/bgi/routes"
+    ],
+    [
+     "FlightHop, BGI",
+     "https://www.flighthop.net/airport/BGI"
+    ],
+    [
+     "Biirdee, BGI",
+     "https://biirdee.com/airport/bgi"
+    ],
+    [
+     "NVEST Estates, British Airways seats",
+     "https://nvestestates.com/barbados-news-british-airways-adds-daily-gatwick-flights-as-barbados-air-capacity-rises-70/"
+    ]
+   ],
+   "video": "videos/day26.mp4",
+   "thumb": "thumbs/day26.jpg",
+   "grid": {
+    "bank": {
+     "s": "y",
+     "t": "Sagicor Bank"
+    },
+    "rail": {
+     "s": "y",
+     "t": "BiMPay"
+    },
+    "wallet": {
+     "s": "y",
+     "t": "BiMPay Wallet, mMoney"
+    },
+    "robo": {
+     "s": "n",
+     "t": "None"
     }
    }
   }
