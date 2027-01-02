@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "episodes": [
   {
    "n": 1,
@@ -11790,6 +11790,358 @@
     "wallet": {
      "s": "y",
      "t": "BiMPay Wallet, mMoney"
+    },
+    "robo": {
+     "s": "n",
+     "t": "None"
+    }
+   }
+  },
+  {
+   "n": 27,
+   "country": "Grenada",
+   "internetPct": 70.2,
+   "accent": "#CE1126",
+   "population": [
+    "117,303",
+    "World Bank, 2025"
+   ],
+   "gdp": [
+    "$12,449",
+    "World Bank, 2025"
+   ],
+   "gdpValue": 12449,
+   "headline": {
+    "exports": "Sunshine, flour and nutmeg",
+    "imports": "Fuel, cars and chicken",
+    "fintech": "Credit unions lead, wallets lag",
+    "politics": "A landslide, and a passport fight"
+   },
+   "exports": {
+    "total": "$823.2M",
+    "note": "Exports of goods and services, 2025 (World Bank). Services earned $755.7M, 89% of it travel; goods $67.4M. The bars show the top goods in 2024 as Grenada reported them to UN Comtrade, out of $43.4M.",
+    "items": [
+     [
+      "Wheat flour",
+      7.06,
+      "$7.1M"
+     ],
+     [
+      "Animal feed",
+      4.51,
+      "$4.5M"
+     ],
+     [
+      "Soft drinks",
+      4.06,
+      "$4.1M"
+     ],
+     [
+      "Nutmeg and mace",
+      3.63,
+      "$3.6M"
+     ],
+     [
+      "Paints",
+      2.53,
+      "$2.5M"
+     ]
+    ]
+   },
+   "imports": {
+    "total": "$1,010M",
+    "note": "Imports of goods and services, 2025 (World Bank). The bars show the top goods in 2024 as Grenada reported them to UN Comtrade, out of $635M; the United States supplied $242M.",
+    "items": [
+     [
+      "Refined petroleum",
+      103.97,
+      "$104M"
+     ],
+     [
+      "Cars",
+      28.76,
+      "$28.8M"
+     ],
+     [
+      "Poultry meat",
+      15.67,
+      "$15.7M"
+     ],
+     [
+      "Trucks and vans",
+      13.18,
+      "$13.2M"
+     ],
+     [
+      "Food preparations",
+      11.65,
+      "$11.6M"
+     ]
+    ]
+   },
+   "trade": "deficit",
+   "balance": "Trade deficit in goods and services of $186.5M in 2025, up from $157.0M in 2024 (World Bank)",
+   "fintech": [
+    [
+     "Central bank rail",
+     "DCash, then a fast payment system",
+     "The ECCB’s DCash digital currency pilot ended in January 2024; in February 2026 the Monetary Council shelved DCash 2.0 to build a regional fast payment system, which has no public start date yet."
+    ],
+    [
+     "Digital banks",
+     "None",
+     "No digital-only bank was found. Between 32% and 44% of bank customers are active online, and Republic Bank opened 1,246 accounts online in the year to September 2026, up from 178."
+    ],
+    [
+     "Mobile wallets",
+     "WiPay, for school grants",
+     "The regulator revoked WiPay’s licence in July 2024; weeks later the education minister said it did not need one, and it paid school grants by QR code in 2025. No everyday local wallet was found."
+    ],
+    [
+     "Credit unions",
+     "Ten, with 94,993 members",
+     "Members in March 2026, in a country of 117,303 people. The largest, Ariza, had 28,640 members and EC$704M in assets at the end of 2025, and makes 48.0% of all credit union loans."
+    ],
+    [
+     "Gaps",
+     "No robo-adviser; few ways to pay in shops",
+     "Fewer than half of local merchants have a card terminal (Ministry of Finance, August 2026)."
+    ]
+   ],
+   "different": "Grenada has had a crypto law since 2021, but the Ministry of Finance said in August 2026 that not one firm is registered under it. Everyday finance still runs through ten credit unions.",
+   "regulation": {
+    "frac": 0.5,
+    "label": "5 out of 10",
+    "text": "The ECCB licenses banks and, under the Payment System and Services Act passed in May 2025, payment firms; GARFIN supervises credit unions and crypto firms. Detailed crypto rules came out in May 2024, but no firm is registered. A first credit bureau started in August 2025."
+   },
+   "stability": "Prime Minister Dickon Mitchell’s NDC won 14 of 15 seats in the snap election of 5 November 2026. Public debt fell to 67.3% of GDP in March 2026. In November he asked the EU to let citizenship sales run to 2032. World Bank political stability: +1.24 on a scale from −2.5 to +2.5 (2025).",
+   "business": "World Bank regulatory quality 2025: 55 out of 100, slightly lower than in 2024 (56). The World Bank’s B-READY survey plans to cover Grenada in its 2026 edition.",
+   "hub": {
+    "city": "St. George’s",
+    "airport": "St. George’s, Maurice Bishop (GND)",
+    "lon": -61.79,
+    "lat": 12
+   },
+   "airport": [
+    [
+     "140,602",
+     "overnight visitors, January–August 2026, up 9.9%"
+    ],
+    [
+     "115K",
+     "passengers a year on the Miami route, roughly"
+    ],
+    [
+     "1 stop",
+     "to London, in Barbados or Saint Lucia"
+    ]
+   ],
+   "flightsNote": "Cities as counted in the film, from the airport’s Wikipedia table checked against flyfrom, FlightConnections, FlightHop and FlightMapper (January 2027). Castries covers both Saint Lucia airports. British Airways and Virgin Atlantic fly to London with a stop, so London is not counted; Carriacou is domestic. Georgetown is listed by Wikipedia, flyfrom and FlightHop, but not by FlightConnections. Left out: Frankfurt and Boston (no current flights could be confirmed).",
+   "routes": [
+    {
+     "city": "Toronto",
+     "lon": -79.63,
+     "lat": 43.68,
+     "region": "North America"
+    },
+    {
+     "city": "Miami",
+     "lon": -80.29,
+     "lat": 25.79,
+     "region": "North America"
+    },
+    {
+     "city": "Atlanta",
+     "lon": -84.43,
+     "lat": 33.64,
+     "region": "North America"
+    },
+    {
+     "city": "New York",
+     "lon": -73.78,
+     "lat": 40.64,
+     "region": "North America"
+    },
+    {
+     "city": "Charlotte",
+     "lon": -80.94,
+     "lat": 35.21,
+     "region": "North America",
+     "seasonal": true
+    },
+    {
+     "city": "Bridgetown",
+     "lon": -59.49,
+     "lat": 13.07,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Port of Spain",
+     "lon": -61.34,
+     "lat": 10.6,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Kingstown",
+     "lon": -61.15,
+     "lat": 13.16,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Castries",
+     "lon": -60.99,
+     "lat": 14.02,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "St. John's",
+     "lon": -61.79,
+     "lat": 17.14,
+     "region": "Latin America & Caribbean"
+    },
+    {
+     "city": "Georgetown",
+     "lon": -58.25,
+     "lat": 6.5,
+     "region": "Latin America & Caribbean"
+    }
+   ],
+   "takeaways": [
+    "94,993 credit union members in a country of 117,303 people; the largest, Ariza, holds EC$704M.",
+    "No date yet for the regional fast payment system; still no digital-only bank and no robo-adviser.",
+    "$755.7M of services sold abroad in 2025, mostly travel; goods exports were $67.4M."
+   ],
+   "sources": [
+    [
+     "World Bank WDI 2025",
+     "https://data.worldbank.org/country/grenada"
+    ],
+    [
+     "World Bank / ITU 2024"
+    ],
+    [
+     "Ariza Credit Union, Annual Report 2025",
+     "https://cdnc.heyzine.com/flip-book/pdf/71c9a6cd2aaa82f3123d1937b9b3661f954d8048-10.pdf"
+    ],
+    [
+     "CCCU, Annual Report 2025",
+     "https://caribccu.coop/wp-content/uploads/2026/06/CCCU-Annual-Report-2025_FINAL_V4C.pdf"
+    ],
+    [
+     "Ministry of Finance, Medium-Term Fiscal Framework 2027–2029",
+     "https://www.finance.gd/docs/2026/MTFF_2027_2029_AUG7_2026i.pdf"
+    ],
+    [
+     "Republic Bank (Grenada), Annual Report 2026",
+     "https://a.storyblok.com/f/293364336220928/x/6fae1253a3/republic-bank-grenada-limited-annual-report-2026-final-upload.pdf"
+    ],
+    [
+     "NOW Grenada, WiPay’s licence",
+     "https://nowgrenada.com/2024/08/education-minister-wipay-does-not-need-a-licence-to-operate-in-grenada/"
+    ],
+    [
+     "Our Today, WiPay and school grants",
+     "https://our.today/wipay-group-to-play-major-role-in-grenadian-national-grant-system/"
+    ],
+    [
+     "Google Play, Grenada Co-operative Bank",
+     "https://play.google.com/store/apps/details?id=com.grenada.mobile.android.ui"
+    ],
+    [
+     "Google Play, Ariza",
+     "https://play.google.com/store/apps/details?id=com.arizacu.mobilebanking.live"
+    ],
+    [
+     "Google Play, Communal",
+     "https://play.google.com/store/apps/details?id=com.communalcu.mobilebanking.live"
+    ],
+    [
+     "Google Play, Grenville",
+     "https://play.google.com/store/apps/details?id=com.msd_tt.MSDMobileBanking.GREN"
+    ],
+    [
+     "Discover Montserrat, ECCB suspends DCash 2.0",
+     "https://discovermni.com/2026/02/16/eccb-suspends-dcash-2-0-to-prioritise-regional-fast-payment-system/"
+    ],
+    [
+     "ECCB, 113th Monetary Council communiqué",
+     "https://discovermni.com/2026/07/13/communique-of-the-113th-meeting-of-the-monetary-council-of-the-eastern-caribbean-central-bank/"
+    ],
+    [
+     "Senate minutes, 27 May 2025",
+     "https://grenadaparliament.gd/wp-content/uploads/2025/06/SENATE-MIN-27-MAY-2025.pdf"
+    ],
+    [
+     "Payment System and Services Bill, 2025",
+     "https://grenadaparliament.gd/wp-content/uploads/2025/05/Payment-System-and-Services-Bill-2025.pdf"
+    ],
+    [
+     "Laws of Grenada, Acts of 2025",
+     "https://laws.gov.gd/index.php/acts/1374-2025"
+    ],
+    [
+     "NOW Grenada, crypto rules published",
+     "https://nowgrenada.com/tag/virtual-assets-business-act/"
+    ],
+    [
+     "UN Comtrade",
+     "https://comtradeplus.un.org/"
+    ],
+    [
+     "Wikipedia, 2026 election",
+     "https://en.wikipedia.org/wiki/2026_Grenadian_general_election"
+    ],
+    [
+     "NOW Grenada, the EU and citizenship sales",
+     "https://nowgrenada.com/2026/11/pm-responds-to-eu-demands-for-oecs-countries-to-wind-up-cbi-programmes/"
+    ],
+    [
+     "World Bank WGI",
+     "https://www.worldbank.org/en/publication/worldwide-governance-indicators"
+    ],
+    [
+     "World Bank, B-READY covered economies",
+     "https://www.worldbank.org/en/businessready/about-us/covered-economies"
+    ],
+    [
+     "The Caribbean Edit, arrivals to August 2026",
+     "https://thecaribbeanedit.com/grenada-celebrates-tourism-awareness-month/"
+    ],
+    [
+     "Wikipedia (GND)",
+     "https://en.wikipedia.org/wiki/Maurice_Bishop_International_Airport"
+    ],
+    [
+     "flyfrom, GND",
+     "https://flyfrom.app/from/GND"
+    ],
+    [
+     "FlightConnections, GND",
+     "https://www.flightconnections.com/flights-from-grenada-gnd"
+    ],
+    [
+     "FlightHop, GND",
+     "https://www.flighthop.net/airport/GND"
+    ],
+    [
+     "FlightMapper, London to Grenada",
+     "https://info.flightmapper.net/route/YY_LGW_GND"
+    ]
+   ],
+   "video": "videos/day27.mp4",
+   "thumb": "thumbs/day27.jpg",
+   "grid": {
+    "bank": {
+     "s": "n",
+     "t": "None"
+    },
+    "rail": {
+     "s": "p",
+     "t": "DCash, then a fast rail"
+    },
+    "wallet": {
+     "s": "p",
+     "t": "WiPay, for grants"
     },
     "robo": {
      "s": "n",
